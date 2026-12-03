@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/xuanshou2.htm</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>浏览网页错误</strBackError>
+    <strDescrErr>没找到关于最强选手“王峰”的页面</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\WangFeng.html</strNew1>
+    <strNew2>王峰成中国战队队长</strNew2>
+    <strNew3>精英王峰再战最强大脑舞台</strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将此页面另存到考生文件夹下，文件名为“WangFeng”，保存类型为“网页，仅HTML（*.htm；*.html）”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\Photo.jpg</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将该页面上有王峰人像的图像另存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\Photo.jpg</strNew1>
+    <strNew2>26436</strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存图片错误</strBackError>
+    <strDescrErr>没有将页面中的图片正确保存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveFileSize</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

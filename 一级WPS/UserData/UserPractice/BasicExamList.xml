@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<roots>
+  <Exam Count="10">
+    <Text1 NO="1">基本操作第1题</Text1>
+    <Text2 NO="2">基本操作第2题</Text2>
+    <Text3 NO="3">基本操作第3题</Text3>
+    <Text4 NO="4">基本操作第4题</Text4>
+    <Text5 NO="5">基本操作第5题</Text5>
+    <Text6 NO="6">基本操作第6题</Text6>
+    <Text7 NO="7">基本操作第7题</Text7>
+    <Text8 NO="8">基本操作第8题</Text8>
+    <Text9 NO="9">基本操作第9题</Text9>
+    <Text10 NO="10">基本操作第10题</Text10>
+  </Exam>
+</roots>

@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>wj@mail.cumtb.edu.cn</strNew1>
+    <strNew2>lm@sina.com</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>收件人地址填写错误</strBackError>
+    <strDescrErr>没有给王军同学（wj@mail.cumtb.edu.cn）发送E-mail，同时将该邮件抄送给李明老师（lm@sina.com）</strDescrErr>
+    <strPoint>SendEmail_Address</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>王军：您好！现将资料发送给您，请查收。赵华</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容设置为“王军：您好！现将资料发送给您，请查收。赵华”</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>\ncre_kswjj\14600001\</strNew1>
+    <strNew2>jsjxkjj.txt</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>插入附件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下的jsjxkjj.txt文件作为附件一同发送</strDescrErr>
+    <strPoint>RecepEmail_InstAnnex</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>资料</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>邮件主题编写错误</strBackError>
+    <strDescrErr>没有将回复邮件的主题编写为“资料”</strDescrErr>
+    <strPoint>SendEmail_Theme</strPoint>
+  </ScorePoint>  
+</ArrayOfScorePoint>

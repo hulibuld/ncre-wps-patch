@@ -1,0 +1,341 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J13|J4|J32|J40|J100|J150|J190|J250|J272</strNew1>
+    <strNew2>435|420|390.5|416.5|377.5|388.5|357.5|409.5|403.5</strNew2>
+    <strNew3>435|420|390.5|416.5|377.5|388.5|357.5|409.5|403.5</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应在J3:J272区域计算每个学生的“总分”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K13|K4|K32|K40|K100|K150|K190|K250|K272</strNew1>
+    <strNew2>87.00|84.00|78.10|83.30|75.50|77.70|71.50|81.90|80.70</strNew2>
+    <strNew3>87.00|84.00|78.10|83.30|75.50|77.70|71.50|81.90|80.70</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应在K3:K272区域计算每个学生的“平均分”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K13|K4|K32|K40|K100|K150|K190|K250|K272</strNew1>
+    <strNew2>0.00</strNew2>
+    <strNew3>0.00</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将K3:K272区域的数值格式设置为保留2位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>TableStyleLight18</strNew1>
+    <strNew2>A1:A272</strNew2>
+    <strNew3>A2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>表格样式设置错误</strBackError>
+    <strDescrErr>应对数据区域应用表格样式“表样式浅色18”</strDescrErr>
+    <strKey>Biaoge_AutoForamt</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>6</strStart>
+    <strEnd>EDEDED</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1|2|6|11</strNew1>
+    <strNew2>10</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应将A:K列的列宽统一设置为10字符</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应设置A:D列数据“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A3</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应设置A:D列数据“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>B10</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应设置A:D列数据“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>C20</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应设置A:D列数据“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>D30</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1:11</strNew2>
+    <strNew3>Center</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将A1单元格中的表格名称“高一年级考试成绩表”居于表格中央</strDescrErr>
+    <strKey>CheckAppointedCellAcrossColumnMerge</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>K1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>隶书</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将A1单元格字体设置为：隶书</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>18</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A1单元格中字号设置为：18号字</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>K2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>H2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将标题行设置为“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将标题行设置为“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>G2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将标题行设置为“水平居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>K2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellis</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>红色</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将“成绩”工作表所有单科成绩在60分以下的数值显示为红色</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>60</strStart>
+    <strEnd>E3:I272</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellis</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>加粗</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将“成绩”工作表所有单科成绩在60分以下的数值显示为粗体</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart>60</strStart>
+    <strEnd>E3:I272</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Landscape</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>纸张方向设置错误</strBackError>
+    <strDescrErr>应将“成绩”工作表设置为“横向”打印输出</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartOrientation</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>_xlnm.Print_Titles</strNew1>
+    <strNew2>!$1:$2</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>打印标题行设置错误</strBackError>
+    <strDescrErr>应设置打印标题行为第一行和第2行</strDescrErr>
+    <strKey>CheckAppointedWorksheetPartIsSetPrintTitles</strKey>
+    <strSheet>成绩</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>成绩</strNew1>
+    <strNew2>A2:K272</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用数据透视表统计各班级的数学平均分，放置数据透视表的位置为“数学成绩统计”工作表的A1单元</strDescrErr>
+    <strKey>CheckAppointedPivotTable</strKey>
+    <strSheet>数学成绩统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>ColumnFields</strNew1>
+    <strNew2>班级</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用数据透视表统计各班级的数学平均分，“列”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>数学成绩统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>数学</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用数据透视表统计各班级的数学平均分，“值”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>数学成绩统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B3|C3|E3|G3|H3</strNew1>
+    <strNew2>0.00</strNew2>
+    <strNew3>0.00</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将数据透视表的数学平均分设置为保留2位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>数学成绩统计</strSheet>
+    <strStart>0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

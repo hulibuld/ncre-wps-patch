@@ -1,0 +1,354 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>会员消费记录</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>工作表重命名错误</strBackError>
+    <strDescrErr>应将Sheet1表重命名为“会员消费记录”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>会员消费记录</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>0070C0</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>工作表标签颜色设置错误</strBackError>
+    <strDescrErr>应将“会员消费记录”工作表标签颜色设置为标准色“蓝色”</strDescrErr>
+    <strKey>CheckWorkSheetPartTabColor</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>季度销售表</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>工作表重命名错误</strBackError>
+    <strDescrErr>应将“Sheet2”工作表重命名为“季度销售表”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>00B050</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>工作表标签颜色设置错误</strBackError>
+    <strDescrErr>应将“季度销售表”工作表标签颜色设置为标准色“绿色”</strDescrErr>
+    <strKey>CheckWorkSheetPartTabColor</strKey>
+    <strSheet>Sheet2|季度销售表</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1:H1区域合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>H1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>微软雅黑</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“微软雅黑”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>14</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将合并后的A1单元格文字设置为“14号”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将合并后的A1单元格文字设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>C2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3>false</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格文字颜色设置错误</strBackError>
+    <strDescrErr>应将合并后的A1单元格文字字体颜色设置为：主题颜色“巧克力黄，着色2”</strDescrErr>
+    <strKey>CheckAppointedCellArrayDatasColor</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1|3|6|8</strNew1>
+    <strNew2>13</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应将A:H区域各列宽统一设置为13字符</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>F3|F32</strNew1>
+    <strNew2>0.95|0.95</strNew2>
+    <strNew3>0.95|0.98</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应根据K1:L4区域中会员等级与折扣的关系，在F3:F32区域中使用IF函数计算折扣</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>True</strStart>
+    <strEnd>if</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>H3|H32</strNew1>
+    <strNew2>1772.7|525.35</strNew2>
+    <strNew3>1737.55|481.18</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应在H3:H32区域中使用公式计算折后金额（折后金额=折扣*消费金额）</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>H3|H4|H20|H32</strNew1>
+    <strNew2>0.00</strNew2>
+    <strNew3>#,##0.00</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将H3:H32区域的结果显示为两位小数的数字格式</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>#,##0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>表样式浅色10</strNew1>
+    <strNew2>A2:H32</strNew2>
+    <strNew3>A2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>表格样式应用错误</strBackError>
+    <strDescrErr>应为A2:H32区域套用预设表格样式“表样式浅色10”，为仅套用表格样式而不转换为表格</strDescrErr>
+    <strKey>Biaoge_AutoForamt</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>5</strStart>
+    <strEnd>5</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>top10</strNew1>
+    <strNew2>10</strNew2>
+    <strNew3>9C6500^FFEB9C</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应在H3:H32区域中应用预设条件格式“项目选取规则”，值最大前10项自动标记格式“黄填充色深黄色文本”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>0|1</strStart>
+    <strEnd>H3:H32</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>top10</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>FFC7CE</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应在H3:H32区域中应用预设条件格式“项目选取规则”，值最小前5项自动标记格式“浅红色填充”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>0|1</strStart>
+    <strEnd>H3:H32</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B9|B10|E14|E15|B25|B26|E26|E27</strNew1>
+    <strNew2>北京店|人民店|白银|铂金|新门店|新业店|黄金|白银</strNew2>
+    <strNew3>北京店|人民店|白银|铂金|新门店|新业店|黄金|白银</strNew3>
+    <strfen>1</strfen>
+    <strBackError>排列错误</strBackError>
+    <strDescrErr>应在“会员消费记录”工作表中对A2:H32区域进行多条件排序，以“门店”字段为主关键字进行升序排列，以“会员等级”为次关键字进行降序排列</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>折线图</strNew1>
+    <strNew2>Standard</strNew2>
+    <strNew3>第一季度</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应以A1:E6区域为数据源，插入预设图表类型“带数据标记的折线图”</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart>新业店</strStart>
+    <strEnd>$B$1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>本年度各门店季度销售额</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应修改图表标题为“本年度各门店季度销售额”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>右侧</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图例位置错误</strBackError>
+    <strDescrErr>应设置图例位置调整到图表右侧</strDescrErr>
+    <strKey>Biaoge_TLWeiZhi</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>主要</strNew2>
+    <strNew3>是</strNew3>
+    <strfen>1</strfen>
+    <strBackError>坐标轴网格线设置错误</strBackError>
+    <strDescrErr>应在图表中添加“主轴主要垂直网格线”</strDescrErr>
+    <strKey>CheckAppointedChartValueAxisIsNotShowMajorAndMinorGridlines</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>无图例项表示</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>数据表设置错误</strBackError>
+    <strDescrErr>应在图表中添加“无图例项标示”的“数据表”</strDescrErr>
+    <strKey>Biaoge_ChartDataTable</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Y</strNew1>
+    <strNew2>最小值</strNew2>
+    <strNew3>100000</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>坐标轴边界最小值设置错误</strBackError>
+    <strDescrErr>应将纵坐标轴边界最小值设置为100000</strDescrErr>
+    <strKey>CheckAppointedChartcalibration</strKey>
+    <strSheet>季度销售表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>$A$1:$H$32</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>打印区域设置错误</strBackError>
+    <strDescrErr>应将“会员消费记录”工作表的A1:H32区域设置为打印区域</strDescrErr>
+    <strKey>CheckWorkSheetPrintArea</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Landscape</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>纸张方向设置错误</strBackError>
+    <strDescrErr>应将“会员消费记录”工作表设置为“横向”打印输出</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartOrientation</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>打印设置错误</strBackError>
+    <strDescrErr>应设置将“会员消费记录”工作表在打印页面中水平居中</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartPrintOptionsIsHorizontalCentered</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>垂直居中</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>打印设置错误</strBackError>
+    <strDescrErr>应设置将“会员消费记录”工作表在打印页面中垂直居中</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartPrintOptionsIsHorizontalCentered</strKey>
+    <strSheet>Sheet1|会员消费记录</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

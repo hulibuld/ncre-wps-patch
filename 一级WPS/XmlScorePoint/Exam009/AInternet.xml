@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.htm</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>浏览网页错误</strBackError>
+    <strDescrErr>没有打开模拟网站“HTTP://LOCALHOST/index.htm”</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\NingJing.html</strNew1>
+    <strNew2>女人何苦为难女人</strNew2>
+    <strNew3>宫心计</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有找到关于最强评审“宁静”的页面，将此页面另存到考生文件夹下，文件名为“NingJing”，保存类型为“网页，仅HTML（*.htm；*.html）”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\Photo.jpg</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存图片错误</strBackError>
+    <strDescrErr>没有将该页面上有宁静人像的图像另存到考生文件夹下，文件命名为“Photo”，保存类型为“JPEG(*.JPG)”</strDescrErr>
+    <strPoint>WebPage_SaveContentPic</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\Photo.jpg</strNew1>
+    <strNew2>46903</strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存图片错误</strBackError>
+    <strDescrErr>没有将页面中的图片正确保存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveFileSize</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

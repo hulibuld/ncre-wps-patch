@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是 </strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下COFF\JIN文件夹中的文件MONEY.TXT设置成隐藏和只读属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\COFF\JIN\MONEY.TXT</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下DOSION文件夹中的文件HDLS.SEL复制到同一文件夹中，文件命名为AEUT.SEL</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\DOSION\HDLS.SEL</strOld>
+    <strNow>\DOSION\AEUT.SEL</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在SORRY文件夹下建立WINBJ文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld>\SORRY</strOld>
+    <strNow>\SORRY\WINBJ</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有删除WORD2文件夹下的A-EXCEL.MAP文件</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\WORD2\A-EXCEL.MAP</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件或文件夹重命名错误</strBackError>
+    <strDescrErr>没有将考生文件夹下STORY文件夹中的文件夹ENGLISH重命名为CHUN</strDescrErr>
+    <strKey>Base_Chongmm</strKey>
+    <strOld>\STORY\ENGLISH</strOld>
+    <strNow>\STORY\CHUN</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

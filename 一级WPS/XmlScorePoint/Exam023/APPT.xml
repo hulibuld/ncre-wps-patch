@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>微软雅黑</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的标题占位符设置字体为：微软雅黑</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>44</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的标题占位符设置为字号44</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>黑体</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符设置字体为：黑体</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>28</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符设置为字号28</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为“标题和内容”版式的内容占位符设置“擦除”动画</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartPlacehoAnimat</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Office 主题</strShape>
+    <strOld>标题和内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>001B36|EDF8FE|477AB1|51848E|7B9B57|8B8D8C|8B7396|E89A53|0080FF|FF00FF</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>配色方案设置错误</strBackError>
+    <strDescrErr>应为幻灯片设置配色方案为“龙腾四海”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeByColorScheme</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld></strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>仅标题</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第4页幻灯片的版式修改为“仅标题”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2>7</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入表格错误</strBackError>
+    <strDescrErr>应在第4张幻灯片文字改为5行7列的表格</strDescrErr>
+    <strKey>Huandengpian_InsertTable</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1|2|3|5</strNew1>
+    <strNew2>1|1|3|7</strNew2>
+    <strNew3>四季|春|小满|大寒</strNew3>
+    <strfen>1</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应参考考生文件夹下的“第四张幻灯片”图片，在第4张幻灯片中表格对应单元格中输入正确内容</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>立春|立夏|立秋|立冬</strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>插入图片顺序错误</strBackError>
+    <strDescrErr>应在表格下方顺序插入“立春”、“立夏”、“立秋”和“立冬”四张图片，设置“立春”等四张图片，垂直居中对齐，并横向分布片</strDescrErr>
+    <strKey>CheckAppointedPictureOrderPlacingLocation</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“淡出”切换效果，效果选项为“平滑”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“淡出”切换效果，效果选项为“平滑”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>27</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“淡出”切换效果，效果选项为“平滑”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>18</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>9</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片表格设置动画为“向内溶解”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片“立春”等四张图片均设置为“擦除”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>表格 |图片|图片|图片|图片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画顺序设置错误</strBackError>
+    <strDescrErr>应设置动画顺序为表格、立春、立夏、立秋和立冬</strDescrErr>
+    <strKey>Huandengpian_Bofang</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>表格 |图片|图片|图片|图片</strNew1>
+    <strNew2>Picture</strNew2>
+    <strNew3>afterEffect</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画开始方式设置错误</strBackError>
+    <strDescrErr>应设置立春、立夏、立秋和立冬的动画“开始”为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlidePartElementAnimationNodeType</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>中速</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画播放设置错误</strBackError>
+    <strDescrErr>应设置立春、立夏、立秋和立冬的动画速度为“中速”</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>立春</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片的“立春”图片插入超链接，链接到第5张幻灯片</strDescrErr>
+    <strKey>Huandengpian_PictureChaoLianJie</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>立夏</strNew1>
+    <strNew2>11</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片的“立夏”图片插入超链接，链接到第11张幻灯片</strDescrErr>
+    <strKey>Huandengpian_PictureChaoLianJie</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>立秋</strNew1>
+    <strNew2>17</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片的“立秋”图片插入超链接，链接到第17张幻灯片</strDescrErr>
+    <strKey>Huandengpian_PictureChaoLianJie</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>立冬</strNew1>
+    <strNew2>23</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片的“立冬”图片插入超链接，链接到第23张幻灯片</strDescrErr>
+    <strKey>Huandengpian_PictureChaoLianJie</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>谢谢鉴赏</strNew1>
+    <strNew2 />
+    <strNew3>标题</strNew3>
+    <strfen>1</strfen>
+    <strBackError>标题内容输入错误</strBackError>
+    <strDescrErr>应在第29张幻灯片的“单击此处编辑标题”中输入“谢谢鉴赏”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>29</strSlider>
+    <strShape />
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>节气歌</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>背景音乐添加错误</strBackError>
+    <strDescrErr>应在第1张幻灯片中添加背景音乐“节气歌.mp3”</strDescrErr>
+    <strKey>CheckAppointedSlidePartAudioName</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>MediaCall</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>背景音乐播放设置错误</strBackError>
+    <strDescrErr>应在第1张幻灯片中设置背景音乐“放映时隐藏”</strDescrErr>
+    <strKey>Huandengpian_DonghHiddenDurProjec</strKey>
+    <strSlider>1</strSlider>
+    <strShape>showWhenStopped="0</strShape>
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

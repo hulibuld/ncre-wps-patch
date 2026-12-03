@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第2张幻灯片的版式改为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>随着奥运会开幕的日</strNew1>
+    <strNew2>23</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第2张幻灯片的文本设置为23磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将第四张幻灯片的上图移到第一张幻灯片的内容区域</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在第一张幻灯片前插入一张新幻灯片，幻灯片版式为“标题幻灯片”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>“红旗-7”防空导弹</strNew1>
+    <strNew2>“红旗—7”防空导弹</strNew2>
+    <strNew3>标题</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片主标题区域输入““红旗-7”防空导弹”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>防范对奥运会的干扰和破坏</strNew1>
+    <strNew2>防范对奥运会的干扰和破坏</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片副标题区域输入“防范对奥运会的干扰和破坏”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>防空导弹</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>内容对齐错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片主标题内容居中对齐</strDescrErr>
+    <strKey>Huandengpian_ZitiDuiqfs</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>防范对奥运会的干扰和破坏</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>内容对齐错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片副标题内容居中对齐</strDescrErr>
+    <strKey>Huandengpian_ZitiDuiqfs</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>竖版</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片版式改为“竖排”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应第三张幻灯片文本动画设置为“进入/盒状”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第四张幻灯片版式改为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>防范对奥运会的干扰和破坏</strNew1>
+    <strNew2>防范对奥运会的干扰和破坏</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片副标题区域输入“防范对奥运会的干扰和破坏”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>复制图片错误</strBackError>
+    <strDescrErr>应将第5张幻灯片的图片复制到第4张幻灯片右侧内容区</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>8</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>红旗-7</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>1</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第二张幻灯片的文本“红旗-7”上设置超链接，链接对象是本文档的第四张幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />0
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3>型防空导弹是</strNew3>
+    <strfen>1</strfen>
+    <strBackError>删除幻灯片错误</strBackError>
+    <strDescrErr>没有删除第五张幻灯片</strDescrErr>
+    <strKey>CheckAppointedPPTIsContainAppointedCountSlides</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

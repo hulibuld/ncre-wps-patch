@@ -1,0 +1,211 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1单元格中的文字“近十年国家财政各项税收情况统计”在A1:K1区域内合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>K1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1</strNew1>
+    <strNew2></strNew2>
+    <strNew3>7030A0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格底纹设置错误</strBackError>
+    <strDescrErr>应为合并后的单元格填充“紫色”</strDescrErr>
+    <strKey>Danyuange_diwenYans</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“黑体”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>20</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“20（磅）”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1</strNew1>
+    <strNew2>FFFF00</strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格颜色设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“黄色”</strDescrErr>
+    <strKey>Danyuange_diwenYans</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A5|A6|A7|A8|A9|A10|A11|A12|A13|A14</strNew1>
+    <strNew2>2002年|2003年|2004年|2005年|2006年|2007年|2008年|2009年|2010年|2011年</strNew2>
+    <strNew3>2002年|2003年|2004年|2005年|2006年|2007年|2008年|2009年|2010年|2011年</strNew3>
+    <strfen>1</strfen>
+    <strBackError>输入内容错误</strBackError>
+    <strDescrErr>应将数据列表按年度由低到高（2002年、2003年、2004年……）排序，注意平均值和合计值不能参加排序</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>false</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B5|C8|D10|F12|H14|J18</strNew1>
+    <strNew2>#,##0.00</strNew2>
+    <strNew3>,##0.00</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将数据区域B5:J18的数字格式设为数值、保留两位小数、使用千位分隔符</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>0,000.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K5|K8|K10|K12|K14</strNew1>
+    <strNew2>0.00%</strNew2>
+    <strNew3>0.00%</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将增长率所在区域K5:K14的数字格式设为百分比、保留两位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>0.00%</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>I5|I6|I7|I8|I9|I10|I11|I12|I13|I14</strNew1>
+    <strNew2>17,636.45|20,017.31|24,165.68|28,778.54|34,804.35|45,621.97|54,223.79|59,521.59|73,210.79|89,738.39</strNew2>
+    <strNew3>17,636.45|20,017.31|24,165.68|28,778.54|34,804.35|45,621.97|54,223.79|59,521.59|73,210.79|89,738.39</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应计算每年各项税收总额的合计值，结果填入I5:I14区域的相应单元格中</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B17|C17|D17|E17|F17|G17|H17|I17</strNew1>
+    <strNew2>14,331.83|6,629.74|2,979.41|1,415.24|3,066.41|8,344.81|8,004.46|44,771.89</strNew2>
+    <strNew3>14,331.83|6,629.74|2,979.41|1,415.24|3,066.41|8,344.81|8,004.46|44,771.89</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应计算各个税种的历年平均值，结果填入B17:I17区域的相应单元格中</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B18|C18|D18|E18|F18|G18|H18|I18</strNew1>
+    <strNew2>143,318.29|66,297.37|29,794.06|14,152.40|30,664.11|83,448.05|80,044.58|447,718.86</strNew2>
+    <strNew3>143,318.29|66,297.37|29,794.06|14,152.40|30,664.11|83,448.05|80,044.58|447,718.86</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应计算各个税种的历年合计值，结果填入B18:I18区域的相应单元格中</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J6|J7|J8|J9|J10|J11|J12|J13|J14</strNew1>
+    <strNew2>2,380.86|4,148.37|4,612.86|6,025.81|10,817.62|8,601.82|5,297.80|13,689.20|16,527.60</strNew2>
+    <strNew3>2,380.86|4,148.37|4,612.86|6,025.81|10,817.62|8,601.82|5,297.80|13,689.20|16,527.60</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应运用公式“比上年增长值=本年度税收总额-上年度税收总额”，分别计算2003年——2011年的税收总额逐年增长值，填入J列相应单元格中</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K6|K7|K8|K9|K10|K11|K12|K13|K14</strNew1>
+    <strNew2>0.1350|0.2072|0.1909|0.2094|0.3108|0.1885|0.0977|0.2300|0.2258</strNew2>
+    <strNew3>0.1350|0.2072|0.1909|0.2094|0.3108|0.1885|0.0977|0.2300|0.2258</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应运用公式“比上年增长率=比上年增长值÷上年度税收总额”，分别计算2003年——2011年的税收总额逐年增长率，填入K列相应单元格中</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>297</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应基于数据区域A4:H14创建一个“堆积柱形图”，以年度为分类X轴</strDescrErr>
+    <strKey>CheckAppointedChartStyle</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>近十年各项税收比较</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应设置图表标题为“近十年各项税收比较”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A20</strNew1>
+    <strNew2>K48</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表位置设置错误</strBackError>
+    <strDescrErr>应移动并适当调整图表大小将其放置在A20:K48区域内</strDescrErr>
+    <strKey>CheckDrawingLocationPosition</strKey>
+    <strSheet>税收情况统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

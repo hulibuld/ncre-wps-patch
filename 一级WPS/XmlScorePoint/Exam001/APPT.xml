@@ -1,0 +1,195 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在第一张幻灯片之前插入一张版式为“标题幻灯片”的新幻灯片</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>北京古迹旅游简介</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片的主标题处输入文字“北京古迹旅游简介”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>北京市旅游发展委员会</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片的副标题处输入文字“北京市旅游发展委员会”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>空白</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将最后一张幻灯片版式更改为“空白”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>祝大家旅途愉快</strNew1>
+    <strNew2>任意</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将第7张幻灯片中的文字转换为艺术字，艺术字样式任选</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>祝大家旅途愉快</strNew1>
+    <strNew2>黑体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第7张幻灯片艺术字字体设置为黑体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>7</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>祝大家旅途愉快</strNew1>
+    <strNew2>80</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第7张幻灯片艺术字字号大小设置为80磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>7</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>49</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第二张幻灯片中文本的动画效果设置为“进入/回旋”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>天坛</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>1</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为其中的“天坛”一词添加超链接，链接到第六张幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />0
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片的版式设为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片“gugong.jpg”插入到右侧的内容框中</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将该图片的动画效果设置为“进入/百叶窗”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“水平百叶窗”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“水平百叶窗”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“水平百叶窗”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

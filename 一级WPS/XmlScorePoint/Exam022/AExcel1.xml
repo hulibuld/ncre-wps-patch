@@ -1,0 +1,263 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>固定资产统计表-A018</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表重命名错误</strBackError>
+    <strDescrErr>应将工作表标签由“Sheet1”更改为“固定资产统计表-A018”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1</strNew1>
+    <strNew2>固定资产统计表</strNew2>
+    <strNew3>固定资产统计表</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入行错误</strBackError>
+    <strDescrErr>应在表格的第1行前插入一行，并在A1单元格中输入文字“固定资产统计表”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为A1单元格文字设置为：黑体</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>16</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A1单元格文字设置为：16号</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1^0.05</strNew1>
+    <strNew2 />
+    <strNew3>false</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格文字颜色设置错误</strBackError>
+    <strDescrErr>应将A1单元格文字字体颜色设置为：黑色，文本1，浅色5%</strDescrErr>
+    <strKey>CheckAppointedCellArrayDatasColor</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1:I1单元格合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>H1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>20.25|21|20.5</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格行高设置错误</strBackError>
+    <strDescrErr>应将工作表第1行的行高设置为“最适合的行高”</strDescrErr>
+    <strKey>CheckAppointedRangeRowHeight</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>宋体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应设置A2:I27所有单元格中的文字为：宋体</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A2|B3|C4|D5|E6|F7|G8|H9|I27</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>10</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应设置A2:I27所有单元格中的文字为：10号字</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A2|B3|C4|D5|E6|F7|G8|H9|I27</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应设置A2:I27所有单元格水平和垂直居中对齐</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>A2</strStart>
+    <strEnd>I27</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2>21.5</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应为E列设置“最适合的列宽”</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>13.5|14|24</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格行高设置错误</strBackError>
+    <strDescrErr>应将H列的行高设置为“最适合的行高”</strDescrErr>
+    <strKey>CheckAppointedRangeRowHeight</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>cellis</strNew1>
+    <strNew2>cellis</strNew2>
+    <strNew3>9C0006^FFC7CE</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将“使用状况”为“停用”的单元格设置为“浅红填充色深红色文本”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>停用</strStart>
+    <strEnd>I3:I27|I3:I31</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>E9|E10|E12|E13|E27</strNew1>
+    <strNew2>专用设备|专用设备|通用设备|通用设备|家具、用具、装具及动植物</strNew2>
+    <strNew3>专用设备|专用设备|通用设备|通用设备|家具、用具、装具及动植物</strNew3>
+    <strfen>1</strfen>
+    <strBackError>排序错误</strBackError>
+    <strDescrErr>应将数据以“资产国际大类”作为分类依据（降序排列）</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>F11|G11|F26|G26|F30|G30</strNew1>
+    <strNew2>8|1420340|14|410475|3|2159</strNew2>
+    <strNew3>8|1420340|14|410475|3|2159</strNew3>
+    <strfen>1</strfen>
+    <strBackError>分类汇总错误</strBackError>
+    <strDescrErr>应统计各个资产大类的设备数量之和、设备价值之和，要求“汇总结果显示在数据下方”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|固定资产统计表-A018|固定资产统计表—A018|固定资产统计表一A018</strSheet>
+    <strStart>true</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>固定资产分类统计图-A018</strNew1>
+    <strNew2>Sheet2</strNew2>
+    <strNew3>左侧</strNew3>
+    <strfen>1</strfen>
+    <strBackError>新建工作表位置错误</strBackError>
+    <strDescrErr>应新建一个名为“固定资产分类统计图-A018”的工作表放置到“Sheet2”表前面</strDescrErr>
+    <strKey>CheckTheFirstWorkSheetPartName</strKey>
+    <strSheet>固定资产分类统计图-A018</strSheet>
+    <strStart>true</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>饼图</strNew1>
+    <strNew2></strNew2>
+    <strNew3>数量</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应以分类汇总的2级结果为数据源插入“饼图”（样式为第1行第1个）</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>固定资产分类统计图-A018|固定资产分类统计图—A018|固定资产分类统计图一A018</strSheet>
+    <strStart>专用设备 汇总</strStart>
+    <strEnd>家具、用具、装具及动植物 汇总</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>固定资产分类统计</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应修改图表标题为“固定资产分类统计”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>固定资产分类统计图-A018|固定资产分类统计图—A018|固定资产分类统计图一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>饼图</strNew1>
+    <strNew2>数据标签内</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图标数据标签位置设置错误</strBackError>
+    <strDescrErr>应将数据标签显示在数据标签内</strDescrErr>
+    <strKey>CheckAppointedChartDataLabelPosition</strKey>
+    <strSheet>固定资产分类统计图-A018|固定资产分类统计图—A018|固定资产分类统计图一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>专用设备汇总81|通用设备汇总14410|家具、用具、装具及动植物汇总32^专用设备 汇总 8  1,420,340 ,通用设备 汇总 14  410,475 ,家具、用具、装具及动植物 汇总 3  2,159^专用设备 汇总 8  1,420,340.00 ,通用设备 汇总 14  410,475.00 ,家具、用具、装具及动植物 汇总 3  2,159.00^专用设备汇总|1,420,340.00|通用设备汇总|410,475.00 |家具、用具、装具及动植物 汇总|2,159.00</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表值设置错误</strBackError>
+    <strDescrErr>应参考考生文件夹下的“图表样例”修改图表值</strDescrErr>
+    <strKey>CheckAppointedChartValue</strKey>
+    <strSheet>固定资产分类统计图-A018|固定资产分类统计图—A018|固定资产分类统计图一A018</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>包含</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

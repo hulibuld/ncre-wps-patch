@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>Zhangfr@ncre.cn</strNew1>
+    <strNew2></strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>收件人地址填写错误</strBackError>
+    <strDescrErr>没有向同事张富仁先生发一个邮件</strDescrErr>
+    <strPoint>SendEmail_Address</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>风景照片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>邮件主题编写错误</strBackError>
+    <strDescrErr>没有将邮件的主题编写为“风景照片”</strDescrErr>
+    <strPoint>SendEmail_Theme</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>近期去西藏旅游了，现把在西藏旅游时照的一幅风景照片寄给你，请欣赏</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容设置为“张先生：近期去西藏旅游了，现把在西藏旅游时照的一幅风景照片寄给你，请欣赏。”</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>\ncre_kswjj\14600001\</strNew1>
+    <strNew2>布达拉宫.jpg</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>插入附件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下的图片文件“布达拉宫.jpg”作为附件一起发出</strDescrErr>
+    <strPoint>RecepEmail_InstAnnex</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

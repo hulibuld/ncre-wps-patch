@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/jiemu.html</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有浏览“节目介绍”页面</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\JIEMU.jpg</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>2</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将页面中的图片保存到考生文件夹下，命名为“JIEMU.jpg”</strDescrErr>
+    <strPoint>WebPage_SaveCotePic</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\JIEMU.jpg</strNew1>
+    <strNew2>15318</strNew2>
+    <strNew3></strNew3>
+    <strfen>2</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将页面中的图片正确保存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveFileSize</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,302 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1:G1单元格内容合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>G1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“黑体”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>24</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“24磅”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将A2:G2列标题设置居中</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将A2:G2列标题设置居中</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>D2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将A2:G2列标题设置居中</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>G2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>12</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A2:G2列标题单元格文字设置为“12磅”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>12</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A2:G2列标题单元格文字设置为“12磅”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>G2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>F2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>C2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G3|G4|G32|G40</strNew1>
+    <strNew2>5264.36|5231.61|10192.00|9733.22</strNew2>
+    <strNew3>5264.36|5231.61|10192.00|9733.22</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有计算各员工的总酬金</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G3|G4|G32|G40</strNew1>
+    <strNew2>0.00_</strNew2>
+    <strNew3>#,##0.00</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将总酬金保留小数点2位</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>#,##0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G54</strNew1>
+    <strNew2>9067</strNew2>
+    <strNew3>9067.2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有在G54单元格中计算企业职工的酬金平均值</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G54</strNew1>
+    <strNew2>0_</strNew2>
+    <strNew3>#,##0_</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将G54单元格设置为：保留0位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>#,##0_</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G55</strNew1>
+    <strNew2>453361</strNew2>
+    <strNew3>453361</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有在G55单元格中计算企业职工的总酬金</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G55</strNew1>
+    <strNew2>0_</strNew2>
+    <strNew3>#,##0_</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将G55单元格设置为：保留0位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>#,##0_</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>RowFields</strNew1>
+    <strNew2>部门</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在J8单元格使用数据透视表计算企业各部门的员工人数，“行”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>部门</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在J8单元格使用数据透视表计算企业各部门的员工人数，“值”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>饼图</strNew1>
+    <strNew2></strNew2>
+    <strNew3>汇总</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应根据数据透视表统计出的各部门员工人数，使用饼图来显示各部门员工所占百分比的汇总图</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart>$K$9</strStart>
+    <strEnd>$K$15</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>凯恩公司各部门员工百分比汇总图</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应设置图表标题为“凯恩公司各部门员工百分比汇总图”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>靠上</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表标题位置错误</strBackError>
+    <strDescrErr>应设置图表标题在图表上方</strDescrErr>
+    <strKey>Biaoge_TBBTWeiZhi</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>饼图</strNew1>
+    <strNew2>数据标签内</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图标数据标签位置设置错误</strBackError>
+    <strDescrErr>应将数据标签以百分比形式显示在数据标签内</strDescrErr>
+    <strKey>CheckAppointedChartDataLabelPosition</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>右侧</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图例位置错误</strBackError>
+    <strDescrErr>应设置图例显示在右边</strDescrErr>
+    <strKey>Biaoge_TLWeiZhi</strKey>
+    <strSheet>员工酬金统计</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

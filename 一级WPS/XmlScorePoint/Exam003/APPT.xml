@@ -1,0 +1,207 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>新员工入职培训</strNew1>
+    <strNew2>新员工入职培训</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有将第一、二张幻灯片位置互换</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>许可经营项目</strNew1>
+    <strNew2>许可经营项目</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有将第一、二张幻灯片位置互换</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>空白</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在演示文稿的最后插入一张版式为“空白”的幻灯片</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>欢迎新同事</strNew1>
+    <strNew2>任意</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将第6张幻灯片中插入艺术字，艺术字样式任选，艺术字内容为“欢迎新同事”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>欢迎新同事</strNew1>
+    <strNew2>隶书</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第6张幻灯片艺术字字体设置为隶书</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>6</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>欢迎新同事</strNew1>
+    <strNew2>96</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第6张幻灯片艺术字字号大小设置为96磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>6</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片的版式设为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片文件“pic.png”插入到右侧的内容框中</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为该图片设置“进入”的“飞入”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>员工须知</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有将第四张幻灯片的标题改为“员工须知”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第四张幻灯片的版式设为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>工资制度福利制度</strNew1>
+    <strNew2>工资制度</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有将“工资制度”（不含）以后的文本内容移动到右侧的文本框中</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>拆分</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>55</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为右侧文本框设置“进入”的“展开”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>cover</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为向左“插入”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>cover</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为向左“插入”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>cover</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为向左“插入”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

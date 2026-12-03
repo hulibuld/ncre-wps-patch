@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RootLocal>
+  <Version NO="9.0.0.0" remark="本地版本号" />
+  <ServerDownloadUrl url="http://www.ncre8.net/resdown/WPSUpdate/update.zip" remark="升级地址" />
+  <ApplicationName name="NCREOneProject" remark="应用程序名称" />
+</RootLocal>

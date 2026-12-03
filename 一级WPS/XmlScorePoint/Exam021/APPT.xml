@@ -1,0 +1,363 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>顶峰</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>母版主题设置错误</strBackError>
+    <strDescrErr>应设置“幻灯片母版”视图主题为“顶峰”</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>顶峰</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>微软雅黑</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应为“标题和内容”版式的标题设置字体为：微软雅黑</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>顶峰</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>44</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将母版中的标题占位符设置为字号44</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>顶峰</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>Text1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将母版中的标题占位符设置字体颜色为：黑色，文本1</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>顶峰</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>24</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将母版中的内容占位符设置为字号24</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>顶峰</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>Text1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将母版中的内容占位符设置字体颜色为：黑色，文本1，浅色15%</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>都江堰是成都非常著名的景点</strNew1>
+    <strNew2>高度</strNew2>
+    <strNew3>14.5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容占位符设置错误</strBackError>
+    <strDescrErr>没有设置“标题和内容”版式中内容区文本框的高度为14.5cm</strDescrErr>
+    <strKey>Huandengpian_WordArtSize</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>都江堰是成都非常著名的景点</strNew1>
+    <strNew2>宽度</strNew2>
+    <strNew3>25</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容占位符设置错误</strBackError>
+    <strDescrErr>没有设置“标题和内容”版式中内容占位符的宽度为25cm，“相对于幻灯片”水平居中</strDescrErr>
+    <strKey>Huandengpian_WordArtSize</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>有色纸1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应为全部幻灯片设置背景为“有色纸1”纹理填充</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>60000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景透明度设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片背景纹理设置为：透明度为60%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>都</strNew1>
+    <strNew2>楷体</strNew2>
+    <strNew3>Latin</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>应设置第2张幻灯片的文本字体为：楷体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>都</strNew1>
+    <strNew2>36</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>应设置第2张幻灯片的文本字号为36</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>都</strNew1>
+    <strNew2>首行</strNew2>
+    <strNew3>2.54</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>应设置第2张幻灯片的文本首行缩进2字符</strDescrErr>
+    <strKey>Huandengpian_ZitiSpecialIndent</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>四川省辖地级市</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>段前</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本行距设置错误</strBackError>
+    <strDescrErr>应把第2张幻灯片的文本部分内容设置为：段前5磅</strDescrErr>
+    <strKey>GetAppointedTextParagraphParagraphSpaceBeforeAfter</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>四川省辖地级市</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>段后</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本行距设置错误</strBackError>
+    <strDescrErr>应把第2张幻灯片的文本部分内容设置为：段前5磅</strDescrErr>
+    <strKey>GetAppointedTextParagraphParagraphSpaceBeforeAfter</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>四川省辖地级市</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本行距设置错误</strBackError>
+    <strDescrErr>应把第2张幻灯片的文本部分内容设置为：2倍行距</strDescrErr>
+    <strKey>GetAppointedTextParagraphParagraphSpace</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在第4页幻灯片插入考生文件夹下的图片“熊猫.png”</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第4页幻灯片中插入的图片尺寸设置为：高6厘米</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宽度</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第4页幻灯片中插入的图片尺寸设置为：宽6厘米</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>12</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第4页幻灯片中的图片“相对于幻灯片”右对齐，相对于左上角，垂直12cm</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>9</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为图片添加“向内溶解”动画，与上一动画同时发生</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>中速</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画速度设置错误</strBackError>
+    <strDescrErr>应设置第4页幻灯片中图片的动画速度为：中速2秒</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>编号</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片编号设置错误</strBackError>
+    <strDescrErr>应为除了标题幻灯片以外所有的幻灯片添加幻灯片编号</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>sldnum</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>日期</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片日期设置错误</strBackError>
+    <strDescrErr>应为除了标题幻灯片以外所有的幻灯片设置自动更新的日期</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>datetime1</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>morph</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“平滑”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>morph</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“平滑”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>10</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>morph</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“平滑”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>18</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为5秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为5秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为5秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>16</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

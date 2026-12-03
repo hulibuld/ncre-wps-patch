@@ -1,0 +1,351 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>角度</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>母版主题设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置主题为“角度”</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>微软雅黑</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字字体为：微软雅黑</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>40</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字字号为：40号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>b="1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字形设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字字形为：加粗字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatBold</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>Accent5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字颜色为：茶色，着色5，深色50%</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>Accent5|1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置内容占位符文字颜色为：茶色，着色5，深色25%</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>咖啡杯</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式插入图片设置错误</strBackError>
+    <strDescrErr>应在母版视图中插入“咖啡杯”图片</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemePicture</strKey>
+    <strSlider>1</strSlider>
+    <strShape></strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>角度</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>咖啡杯</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式图片位置设置错误</strBackError>
+    <strDescrErr>应在母版视图中，设置“咖啡杯”图片的位置为水平25厘米，垂直10厘米，均相对于左上角</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemePicturePosition</strKey>
+    <strSlider>1</strSlider>
+    <strShape>X^25|Y^10</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>编织物</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片背景设置为“编织”纹理填充</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>90000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景透明度设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片背景纹理设置为：透明度为90%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>编号</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片编号设置错误</strBackError>
+    <strDescrErr>应为除了标题幻灯片以外所有的幻灯片添加幻灯片编号</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>sldnum</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>日期</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片日期设置错误</strBackError>
+    <strDescrErr>应给第4页幻灯片设置固定日期2021-6-10</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>datetime1</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第5页幻灯片版式改为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在右侧占位符中插入“咖啡豆”图片</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>咖啡豆</strNew1>
+    <strNew2>圆角矩形</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片裁剪错误</strBackError>
+    <strDescrErr>应将“咖啡豆”图片裁剪为：圆角矩形</strDescrErr>
+    <strKey>CheckAppointedPictureIsSetEffectInAppointedSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3>Center</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图片位置错误</strBackError>
+    <strDescrErr>应将第5张幻灯片中的图片位置设置为：相对于幻灯片水平和垂直居中对齐</strDescrErr>
+    <strKey>Huandengpian_AlignPictureCenter</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>咖啡豆</strNew1>
+    <strNew2>填充-茶色，着色5，轮廓-背景1，清晰阴影-着色5</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在图片下方插入样式为“填充-茶色，着色5，轮廓-背景1，清晰阴影-着色5”的艺术字，内容为“咖啡豆”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>咖啡豆</strNew1>
+    <strNew2>紧密倒影，接触</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将艺术字的文本效果设置为：紧密倒影，接触</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>咖啡豆</strNew1>
+    <strNew2>40</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将艺术字的字号设置为：40</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>31</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应设置第3页幻灯片中的图片添加“翻转式由远及近”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Picture</strNew2>
+    <strNew3>withEffect</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画开始方式设置错误</strBackError>
+    <strDescrErr>应设置第3页幻灯片中的图片动画的开始方式为“之前”</strDescrErr>
+    <strKey>CheckAppointedSlidePartElementAnimationNodeType</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>非常快</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画速度设置错误</strBackError>
+    <strDescrErr>应设置第3页幻灯片中的图片动画的速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wipe</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片添加“擦除”切换效果，效果选项为向左</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片切换速度为“5s”</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wipe</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有幻灯片添加“擦除”切换效果，效果选项为向左</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片切换速度为“5s”</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wipe</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有幻灯片添加“擦除”切换效果，效果选项为向左</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片切换速度为“5s”</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Kiosk</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片放映方式设置错误</strBackError>
+    <strDescrErr>应设置幻灯片放映类型为“展台自动循环放映（全屏幕）”</strDescrErr>
+    <strKey>Huandengpian_FYFangS</strKey>
+    <strSlider />
+    <strShape />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

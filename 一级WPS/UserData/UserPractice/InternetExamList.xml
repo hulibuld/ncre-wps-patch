@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<roots>
+  <Exam Count="10">
+    <Text1 NO="1">上网第1题</Text1>
+    <Text2 NO="2">上网第2题</Text2>
+    <Text3 NO="3">上网第3题</Text3>
+    <Text4 NO="4">上网第4题</Text4>
+    <Text5 NO="5">上网第5题</Text5>
+    <Text6 NO="6">上网第6题</Text6>
+    <Text7 NO="7">上网第7题</Text7>
+    <Text8 NO="8">上网第8题</Text8>
+    <Text9 NO="9">上网第9题</Text9>
+    <Text10 NO="10">上网第10题</Text10>
+  </Exam>
+</roots>

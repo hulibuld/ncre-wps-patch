@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>未收取邮件</strBackError>
+    <strDescrErr>没有将邮件收取</strDescrErr>
+    <strPoint>RecepEmail_SMTP</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>xiaoqiang@mail.ncre.edu.cn</strNew1>
+    <strNew2></strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>接收邮件错误</strBackError>
+    <strDescrErr>没有接收并阅读由xiaoqiang@mail.ncre.edu.cn发来的E-mail</strDescrErr>
+    <strPoint>RecepEmail_Openread</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>小强</strNew1>
+    <strNew2>xiaoqiang@mail.ncre.edu.cn</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>保存联系人错误</strBackError>
+    <strDescrErr>没有将此邮件地址保存到通讯录中，姓名输入“小强”</strDescrErr>
+    <strPoint>RecepEmail_AddressBook</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>小强</strNew1>
+    <strNew2>xiaoqiang@mail.ncre.edu.cn</strNew2>
+    <strNew3>小学同学</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>建立联系人分组错误</strBackError>
+    <strDescrErr>没有新建一个联系人分组，分组名字为“小学同学”，将小强加入此分组中</strDescrErr>
+    <strPoint>RecepEmail_AddressBookGroup</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

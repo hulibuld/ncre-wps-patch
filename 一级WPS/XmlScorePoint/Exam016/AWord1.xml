@@ -1,0 +1,423 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面上边距</strNew1>
+    <strNew2>2.8厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的上页边距设置为2.8厘米（28毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面下边距</strNew1>
+    <strNew2>2.8厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的下页边距设置为2.8厘米（28毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面左边距</strNew1>
+    <strNew2>3.5厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的左页边距设置为3.5厘米（35毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面右边距</strNew1>
+    <strNew2>3.5厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的右页边距设置为3.5厘米（35毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2>议</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将文档的第一行文字内容设为居中格式</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2>议</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第一行文字内容的字体设置为：黑体</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>36</strNew1>
+    <strNew2>议</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第一行文字内容的字号设置为：36</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>FF0000</strNew1>
+    <strNew2>公</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有将第一行文字内容的字体颜色设置为红色</strDescrErr>
+    <strKey>Wenben_yanse</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>司</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>加宽</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字符间距设置错误</strBackError>
+    <strDescrErr>没有将标题“中华世纪坛”字符间距为“加宽”、值为：0.2厘米</strDescrErr>
+    <strKey>Wenben_Wenzijianju</strKey>
+    <strStar>0.2</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2>题</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题六的文本设置为楷体</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>三号</strNew1>
+    <strNew2>时</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题六的文本设置为三号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2>目</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题六的文本设置为楷体</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>三号</strNew1>
+    <strNew2>参</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题六的文本设置为三号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2>具</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题六的文本设置为楷体</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>彰</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>能</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>勉</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为首行缩进2个字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>公司总结表彰大会</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为首行缩进2个字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>工会活动楼</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将标题一到标题五下的内容设置为首行缩进2个字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>奖励上半年业绩突出的先进个人</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>5</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有将标题六下的五行内容转换成5行4列表格</strDescrErr>
+    <strKey>Biaoge_LieShu</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>没有整个表格内容为“水平居中”格式</strDescrErr>
+    <strKey>Biaoge_DanYuanGedq</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-5-4</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>隶书</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>没有将表格标题行内容设置为隶书</strDescrErr>
+    <strKey>Biaoge_WenZhizt</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-1-4</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>三号</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>没有将表格标题行内容设置为三号</strDescrErr>
+    <strKey>Biaoge_WenZhizh</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-1-4</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>没有将部门标题列下内容设置为楷体</strDescrErr>
+    <strKey>Biaoge_WenZhizt</strKey>
+    <strStar>1-2-1</strStar>
+    <strEnd>1-5-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>没有将部门标题列下内容设置为小四号</strDescrErr>
+    <strKey>Biaoge_WenZhizh</strKey>
+    <strStar>1-2-1</strStar>
+    <strEnd>1-5-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>威</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将“凯斯威科技股份有限公司”内容设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>斯</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>加宽</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字符间距设置错误</strBackError>
+    <strDescrErr>没有将“凯斯威科技股份有限公司”内容字符间距设置为：加宽0.05厘米</strDescrErr>
+    <strKey>Wenben_Wenzijianju</strKey>
+    <strStar>0.05</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>右对齐</strNew1>
+    <strNew2>凯</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将“凯斯威科技股份有限公司”内容设置为：右对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>股</strNew1>
+    <strNew2>Right</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本缩进设置错误</strBackError>
+    <strDescrErr>没有将“凯斯威科技股份有限公司”内容设置为：文本之后缩进1个字符</strDescrErr>
+    <strKey>CheckAppointedParagraphIndentInChar</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>月</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将“2018年7月3日”内容设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>月</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>加宽</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字符间距设置错误</strBackError>
+    <strDescrErr>没有将“2018年7月3日”内容字符间距设置为：加宽0.05厘米</strDescrErr>
+    <strKey>Wenben_Wenzijianju</strKey>
+    <strStar>0.05</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>右对齐</strNew1>
+    <strNew2>月</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将“2018年7月3日”内容设置为：右对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>月</strNew1>
+    <strNew2>Right</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文本缩进设置错误</strBackError>
+    <strDescrErr>没有将“2018年7月3日”内容设置为：文本之后缩进3.5个字符</strDescrErr>
+    <strKey>CheckAppointedParagraphIndentInChar</strKey>
+    <strStar>3.5</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段前</strNew1>
+    <strNew2>1行</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将“2018年7月3日”内容段前间距设置为：1行</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>月</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>90000</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>母版插入图片错误</strBackError>
+    <strDescrErr>应将“Office主题”母版背景填充为考生文件夹下的图片“向日葵1.png”，透明度为90%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>20000</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>母版插入图片错误</strBackError>
+    <strDescrErr>应“标题幻灯片”版式背景填充为考生文件夹下的图片“向日葵2.png”，透明度为20%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>algn="r</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字对齐设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式中的标题占位符中的文字设置为右对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlideParagraphAlignment</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>algn="r</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字对齐设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式中的内容（副标题）占位符中的文字设置为右对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlideParagraphAlignment</strKey>
+    <strSlider>1</strSlider>
+    <strShape>SubTitle|subTitle|内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>background1|bg1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式中的标题占位符设置字体颜色为：白色，背景1</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>background1|bg1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式中的内容（副标题）占位符设置字体颜色为：白色，背景1</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>SubTitle|subTitle|内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>报名</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>process1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>SmartArt图形插入设置错误</strBackError>
+    <strDescrErr>应在第4页幻灯片中插入名为“基本流程”的智能图形，并将正文内容移入其中</strDescrErr>
+    <strKey>CheckAppointedSlidePartSmartArtPointTypeLayout</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>simple5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>SmartArt样式设置错误</strBackError>
+    <strDescrErr>应为第4页幻灯片的智能图形套用图形样式库中的最后一种样式进行美化</strDescrErr>
+    <strKey>CheckAppointedSlidePartSmartQuickStyle</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>colorful4</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>SmartArt颜色设置错误</strBackError>
+    <strDescrErr>应为第4页幻灯片的智能图形更改颜色设置为：彩色/彩色范围 - 个性色2至3</strDescrErr>
+    <strKey>CheckAppointedSlidePartSmartArtColor</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>竖排标题与文本</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片版式修改为预设的“竖排标题与文本”版式</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3>向日葵3</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在第5页幻灯片左侧区域插入考生文件夹下的图片“向日葵3.png”</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1></strNew1>
+    <strNew2>半倒影，接触</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片效果错误</strBackError>
+    <strDescrErr>应为第5页幻灯片中的图片添加预设的“半倒影，接触”倒影图片效果</strDescrErr>
+    <strKey>CheckAppointedPictureIsSetEffectInAppointedSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>14</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中插入的图片图片的高度设置为14厘米（横纵比保持不变）</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宽度</strNew1>
+    <strNew2>10.7</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中插入的图片图片的高度设置为14厘米（横纵比保持不变）</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中的图片位置水平4厘米（相对于左上角）</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>2.5</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中的图片垂直2.5厘米（相对于左上角）</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Q1|A1|Q2|A2</strNew1>
+    <strNew2>垂直</strNew2>
+    <strNew3>左对齐</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>形状对齐设置错误</strBackError>
+    <strDescrErr>应将第7页幻灯片中设置四个形状为左对齐且纵向间距相等</strDescrErr>
+    <strKey>Huandengpian_ShapeWeiZhi</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>8</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为形状Q1、A1、Q2、A2添加动画，自左侧依次飞入出现，单击时开始播放</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>7</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>享受种植的乐趣</strNew1>
+    <strNew2>填充-橙色，着色4，软边缘</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在第8页幻灯片中插入预设样式“填充-橙色，着色4，软边缘”的艺术字，内容填写“享受种植的乐趣”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>提醒工作人员派发种子</strNew1>
+    <strNew2></strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>备注设置错误</strBackError>
+    <strDescrErr>没有在第8页幻灯片中的备注面板中输入内容“提醒工作人员派发种子”</strDescrErr>
+    <strKey>Huandengpian_BeiZhuNeir</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为第1张幻灯片添加“淡出”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为第2张幻灯片添加“淡出”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>fade</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为第8张幻灯片添加“淡出”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>dissolve</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为其余幻灯片添加“溶解”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>dissolve</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为其余幻灯片添加“溶解”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

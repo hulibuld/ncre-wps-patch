@@ -1,0 +1,291 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>生日会</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>母版名称错误</strBackError>
+    <strDescrErr>应将“Office主题”母版重命名为“生日会”</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>生日会</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>40</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将母版中的标题占位符设置为字号40</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>生日会</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>accent6</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将母版中的标题占位符设置字体颜色为“热情的粉红,着色6”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>生日会</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>algn="ctr</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字对齐设置错误</strBackError>
+    <strDescrErr>应将母版中的标题占位符内容段落对齐设置为：居中对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlideParagraphAlignment</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>生日会</strNew1>
+    <strNew2>仅标题</strNew2>
+    <strNew3>schemeclrval="accent6</strNew3>
+    <strfen>1</strfen>
+    <strBackError>版式背景设置错误</strBackError>
+    <strDescrErr>应将母版背景填充预设主题颜色“热情的粉红,着色6,浅色80%”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemebackgroundColor</strKey>
+    <strSlider>2</strSlider>
+    <strShape>lumoffval="80000</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>生日会</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>schemeclrval="bg1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>版式背景设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式背景单独填充预设主题颜色“白色,背景1”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemebackgroundColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>schemeclrval="bg1</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>21</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为三个组合图形添加预设进入动画“轮子”，辐射状为“2轮辐图案”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>快速</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画速度设置错误</strBackError>
+    <strDescrErr>应设置第4页幻灯片中的三个组合图形的动画的速度为“快速”</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>GroupShape</strNew2>
+    <strNew3>clickEffect</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画开始方式设置错误</strBackError>
+    <strDescrErr>应设置第4页幻灯片中的“组合1”的动画开始方式为“单击时”</strDescrErr>
+    <strKey>CheckAppointedSlidePartElementAnimationNodeTypeTwo</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>GroupShape</strNew2>
+    <strNew3>afterEffect</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画开始方式设置错误</strBackError>
+    <strDescrErr>应设置第4页幻灯片中的“组合2”和“组合3”开始方式均为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlidePartElementAnimationNodeTypeTwo</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在第5页幻灯片插入考生文件夹下的图片“蛋糕.png”</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>9</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中插入的图片尺寸设置为：高9厘米</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宽度</strNew1>
+    <strNew2>10</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中插入的图片尺寸设置为：宽10厘米</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>11.93</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中的图片位置相对于幻灯片水平居中</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>5.03</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第5页幻灯片中的图片位置相对于幻灯片垂直居中</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1></strNew1>
+    <strNew2>发光/热情的粉红,11pt发光,着色6</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片效果错误</strBackError>
+    <strDescrErr>应为第5页幻灯片中的图片添加预设“发光”图片效果“热情的粉红,11pt发光,着色6”</strDescrErr>
+    <strKey>CheckAppointedPictureIsSetEffectInAppointedSlidePart</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>让我们一起唱响生日歌</strNew1>
+    <strNew2>图案填充-浅色下对角线，轮廓-着色5</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在图片下方插入预设艺术字样式“图案填充-浅色下对角线，轮廓-着色5”，输入文本“让我们一起唱响生日歌”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>让我们一起唱响生日歌</strNew1>
+    <strNew2>44</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片艺术字字号大小设置为44磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>让我们一起唱响生日歌</strNew1>
+    <strNew2>True</strNew2>
+    <strNew3>加粗</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片艺术设置为：加粗</strDescrErr>
+    <strKey>Huandengpian_Zixing</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>让我们一起唱响生日歌</strNew1>
+    <strNew2>TextDoubleWave1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>艺术字字号设置错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片艺术文本效果设置为“转换/弯曲/双波形1”</strDescrErr>
+    <strKey>Huandengpian_WordArtformShape</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>末尾幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第8张幻灯片更改为“末尾幻灯片”版式</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为全部幻灯片统一添加“百叶窗”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为全部幻灯片统一添加“百叶窗”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Blinds</strNew1>
+    <strNew2>drumroll</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换声音设置错误</strBackError>
+    <strDescrErr>应为第5张幻灯片添加预设切换声音“鼓声”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

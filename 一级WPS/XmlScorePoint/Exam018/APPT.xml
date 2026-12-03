@@ -1,0 +1,351 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片与标题</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第2页幻灯片的版式修改为“图片与标题”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在第2页幻灯片的左侧图片区域插入“海棠1.jpg”</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>9.40</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应在“锁定纵横比”前提下，将图片的缩放比设为85%</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宽度</strNew1>
+    <strNew2>14.98</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应在“锁定纵横比”前提下，将图片的缩放比设为85%</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第2页幻灯片中的图片位置相对于“左上角”、水平为2厘米</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>4.8</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应将第2页幻灯片中的图片位置相对于“左上角”、垂直为4.8厘米</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>隶书</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将其他版式的“标题样式”的格式设置为：隶书”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>44</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将其他版式的“标题样式”的格式设置为：44号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题​​​​</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>楷体</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将其他版式的“文本样式”的格式设置为：楷体”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>28</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将其他版式的“文本样式”的格式设置为：28号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>图片与标题</strNew2>
+    <strNew3>隶书</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将其他版式的“标题样式”的格式设置为：隶书”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>图片与标题</strNew2>
+    <strNew3>44</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将其他版式的“标题样式”的格式设置为：44号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题​​​​</strNew1>
+    <strNew2>图片与标题</strNew2>
+    <strNew3>楷体</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将其他版式的“文本样式”的格式设置为：楷体”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>图片与标题</strNew2>
+    <strNew3>28</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将其他版式的“文本样式”的格式设置为：28号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>14</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>应第5张幻灯片中的表格的行高统一调整为2厘米</strDescrErr>
+    <strKey>Huandengpian_TableHeight</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>6</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>应第5张幻灯片中的表格的第1列的列宽调整为6厘米</strDescrErr>
+    <strKey>Huandengpian_TableLineWidth</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>18</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>应第5张幻灯片中的表格的第2列的列宽调整为18厘米</strDescrErr>
+    <strKey>Huandengpian_TableLineWidth</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>仿宋</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格字体错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格内容设置中文字体为“仿宋”，西文字体为“Times New Roman”</strDescrErr>
+    <strKey>Huandengpian_TableZhiTi</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>24</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格字号错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格内容字号设置为：24号字</strDescrErr>
+    <strKey>Huandengpian_TableZhiHao</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>Times New Roman</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格字体错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格内容设置中文字体为“仿宋”，西文字体为“Times New Roman”</strDescrErr>
+    <strKey>Huandengpian_TableZhiTi</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>7</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>24</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格字号错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格内容字号设置为：24号字</strDescrErr>
+    <strKey>Huandengpian_TableZhiHao</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格位置错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格位置相对于“左上角”，水平为5厘米</strDescrErr>
+    <strKey>Huandengpian_TablePosition</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>4.2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格位置错误</strBackError>
+    <strDescrErr>没有将第5张幻灯片的表格位置相对于“左上角”，垂直为4.2厘米</strDescrErr>
+    <strKey>Huandengpian_TablePosition</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>20</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第2页幻灯片中的图片设置“扇形展开”进入效果</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>慢速</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画速度设置错误</strBackError>
+    <strDescrErr>应设置第2页幻灯片中的图片动画的速度为“慢速(3秒)”</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第5页幻灯片中的图片设置“圆形扩展”进入效果</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>非常慢</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画速度设置错误</strBackError>
+    <strDescrErr>应设置第5页幻灯片中的图片动画的速度为“非常慢(5秒)”</strDescrErr>
+    <strKey>Huandengpian_DonghDuration</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>海棠2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应设置“海棠2.jpg”为所有幻灯片的背景</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>70000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>背景透明度设置错误</strBackError>
+    <strDescrErr>应设置“海棠2.jpg”图片背景为：透明度为70%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

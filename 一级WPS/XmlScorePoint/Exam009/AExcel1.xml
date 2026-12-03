@@ -1,0 +1,224 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将工作表sheet1的A1:J1单元格合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>J1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>应设置A2:J26单元格的内容水平、垂直均居中</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>A2</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>应设置A2:J26单元格的内容水平、垂直均居中</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>J26</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1|2|3|4|5|9|10</strNew1>
+    <strNew2>9</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格列宽设置错误</strBackError>
+    <strDescrErr>应设设置A:J列的列宽为9字符</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G3|G4|G8|G9|G10|G18|G19|G25|G26</strNew1>
+    <strNew2>3567|2834|3562|3079|3767|3113|3591|3412|3326</strNew2>
+    <strNew3>3567|2834|3562|3079|3767|3113|3591|3412|3326</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应利用求和公式计算“应发工资”（应发工资=基本工资+岗位津贴+房屋补贴+饭补+奖金）</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J3|J4|J8|J9|J10|J18|J19|J25|J26</strNew1>
+    <strNew2>3031.8|2408.9|3027.7|2617.6|3201.8|2646.2|3052.4|2900.2|2827.1</strNew2>
+    <strNew3>3031.8|2408.9|3027.7|2617.6|3201.8|2646.2|3052.4|2900.2|2827.1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应计算“实发工资”（实发工资=应发工资-住房基金-所得税）</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>十二月份工资表</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表命名错误</strBackError>
+    <strDescrErr>应将工作表命名为“十二月份工资表”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>十二月份工资表</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J4|J6|J10|J18|J20|J26</strNew1>
+    <strNew2>￥#,##0.0</strNew2>
+    <strNew3>￥###0.0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应设置J3:J26区域的单元格数字格式为货币（￥），保留1位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>￥0.0</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|A6|A8|A10|A18|A26</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A1:J26的外框线为双细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J2|J6|J8|J10|J18|J26</strNew1>
+    <strNew2>Right</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A1:J26的外框线为双细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A26|B26|C26|D26|E26|J26</strNew1>
+    <strNew2>Bottom</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A1:J26的外框线为双细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>I4|I6|I8|I10|I18|I26</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A1:J26的内框线为单细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A26|B26|C26|D26|E26|J26</strNew1>
+    <strNew2>Top</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A1:J26的内框线为单细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|B2|C2|D2|E2|I2|J2</strNew1>
+    <strNew2>||||||</strNew2>
+    <strNew3>FFFF00|FFFF00|FFFF00|FFFF00|FFFF00|FFFF00|FFFF00</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格底纹设置错误</strBackError>
+    <strDescrErr>应设置表格A2:J2底纹填充为黄色</strDescrErr>
+    <strKey>Danyuange_diwenYans</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart>True</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>柱形图</strNew1>
+    <strNew2>Clustered</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应选取“姓名”列（A2:A26）和“实发工资”列（J2:J26）的单元格内容，建立“簇状柱形图”，系列产生在“列”</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>十二月份工资</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.0</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应设置图表标题为“十二月份工资”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A28</strNew1>
+    <strNew2>J45</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表位置设置错误</strBackError>
+    <strDescrErr>应移动并适当调整图表大小将其放置在A28:J45单元格区域内</strDescrErr>
+    <strKey>CheckDrawingLocationPosition</strKey>
+    <strSheet>Sheet1|十二月份工资表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

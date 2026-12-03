@@ -1,0 +1,423 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>plan</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有设置第一张幻灯片版式为“标题幻灯片”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>秋季养生保健</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片的主标题处输入文字“秋季养生保健”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>秋季养生保健</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片的副标题处输入文字“社区卫生服务中心”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>社区卫生服务中心</strNew1>
+    <strNew2>黑体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片副标题设置为黑体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>社区卫生服务中心</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3 />
+    <strfen>0.3</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片副标题字号大小设置为28磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>是从立秋之日起</strNew1>
+    <strNew2>24</strNew2>
+    <strNew3 />
+    <strfen>0.3</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有第2张幻灯片内容区文字设置为24磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>是从立秋之日起</strNew1>
+    <strNew2>高度</strNew2>
+    <strNew3>11</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>文本框大小设置错误</strBackError>
+    <strDescrErr>没有第2张幻灯片内容区文本框的高度设置为11厘米</strDescrErr>
+    <strKey>Huandengpian_WordArtSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>是从立秋之日起</strNew1>
+    <strNew2>宽度</strNew2>
+    <strNew3>30</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>文本框大小设置错误</strBackError>
+    <strDescrErr>没有第2张幻灯片内容区文本框的宽度设置为30厘米</strDescrErr>
+    <strKey>Huandengpian_WordArtSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>是从立秋之日起</strNew1>
+    <strNew2>巧克力黄，着色1，浅色40%</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>文本框填充颜色设置错误</strBackError>
+    <strDescrErr>没有第2张幻灯片内容区文本框的填充颜色为“巧克力黄，着色1，浅色40%”，形状效果为柔化边缘25磅</strDescrErr>
+    <strKey>Huandengpian_WordArtFillColor</strKey>
+    <strSlider>2</strSlider>
+    <strShape></strShape>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.2</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有设置第3张幻灯片版式为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片文件“图片1.jpg”插入到第三张幻灯片右侧的内容区</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Ellipse</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>裁剪图片错误</strBackError>
+    <strDescrErr>应将图片按照椭圆形状进行裁剪</strDescrErr>
+    <strKey>CheckAppointedPicturePresetGeometryInAppointedSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>椭圆形</strNew1>
+    <strNew2>发光/发光变体-巧克力黄，8 pt发光，着色1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片效果错误</strBackError>
+    <strDescrErr>应将图片效果为“发光-发光变体-巧克力黄，8 pt发光，着色1”</strDescrErr>
+    <strKey>CheckAppointedPictureIsSetEffectInAppointedSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第3张幻灯片左侧文本添加“进入-华丽型”中的“字幕式”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Emphasis</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第3张幻灯片侧图片添加“强调-基本型”中的“陀螺旋”动画、速度“快速”、“逆时针”“旋转两周”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>7</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入表格错误</strBackError>
+    <strDescrErr>应在第4张幻灯片内容区插入7行2列表格</strDescrErr>
+    <strKey>Huandengpian_InsertTable</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>任意</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格样式错误</strBackError>
+    <strDescrErr>应为第4张幻灯片表格设置一个合适的表格样式</strDescrErr>
+    <strKey>Huandengpian_TableYangShi</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>3</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>表格列宽错误</strBackError>
+    <strDescrErr>应为第4张幻灯片表格设置第1列列宽为3厘米</strDescrErr>
+    <strKey>Huandengpian_TableLineWidth</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>2</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>26</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>表格列宽错误</strBackError>
+    <strDescrErr>应为第4张幻灯片表格设置第2列列宽为26厘米</strDescrErr>
+    <strKey>Huandengpian_TableLineWidth</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>鱼名</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应在第4张幻灯片中第1行第1列内容为“鱼名”</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>功效</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应在第4张幻灯片中第1行第2列内容为“功效”</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>常吃带鱼还可滋润肌肤</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应参考考生文件夹下SC.docx文档的内容，按鲫鱼、带鱼、青鱼、鲤鱼、草鱼、泥鳅的顺序从上到下将适当内容填入表格其余6行</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>7</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>其滑涎有抗菌消炎的作用</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应参考考生文件夹下SC.docx文档的内容，按鲫鱼、带鱼、青鱼、鲤鱼、草鱼、泥鳅的顺序从上到下将适当内容填入表格其余6行</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>鱼名</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第4张幻灯片设置表格文字全部设置为水平居中对齐</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>鱼名</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第4张幻灯片设置表格文字全部设置为垂直居中对齐</strDescrErr>
+    <strKey>CheckAppointedTableCellAnchorPropertyInAppointedSlidePartTable</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>可补五脏</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第4张幻灯片设置表格文字全部设置为垂直居中对齐</strDescrErr>
+    <strKey>CheckAppointedTableCellAnchorPropertyInAppointedSlidePartTable</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>有补气养胃</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第4张幻灯片设置表格文字全部设置为水平居中对齐</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>空白</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第七张幻灯片版式为“空白”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>祝身体安康</strNew1>
+    <strNew2>填充-海洋绿，着色5，轮廓-背景1，清晰阴影-着色5</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在第7张幻灯片中插入预设样式为“填充-海洋绿，着色5，轮廓-背景1，清晰阴影-着色5”的艺术字“祝身体安康”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>祝身体安康</strNew1>
+    <strNew2>阴影-透视-靠下</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在第7张幻灯片中设置艺术字形状效果设置为“阴影-透视-靠下”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>49</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为艺术字添加“进入-温和型”中的“回旋”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>7</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>金山</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应将该页幻灯片的背景设置为“金山”纹理填充</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Kiosk</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片放映方式设置错误</strBackError>
+    <strDescrErr>应设置幻灯片放映类型为“展台自动循环放映(全屏幕)”</strDescrErr>
+    <strKey>Huandengpian_FYFangS</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Pull</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将幻灯片的切换方式全部设置为“抽出”，效果选项为“从右下”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

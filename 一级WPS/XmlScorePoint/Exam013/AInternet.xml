@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.html</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>浏览网页错误</strBackError>
+    <strDescrErr>没有浏览“绍兴名人”页面</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\QIUJIN.txt</strNew1>
+    <strNew2>原名秋闺瑾</strNew2>
+    <strNew3>字璇卿</strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将此页面内容以文本文件的格式保存到考生文件夹下，命名为“QIUJIN.txt”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\QIUJIN.jpg</strNew1>
+    <strNew2>12285</strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存图片错误</strBackError>
+    <strDescrErr>没有将页面中秋瑾的照片保存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveFileSize</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\QIUJIN.jpg</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存图片名称错误</strBackError>
+    <strDescrErr>没有将页面中秋瑾的照片保存到考生文件夹下，命名为“QIUJIN.jpg”</strDescrErr>
+    <strPoint>WebPage_SaveCotePic</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,327 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面上边距</strNew1>
+    <strNew2>2厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应设置页边距的上页边距为2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面下边距</strNew1>
+    <strNew2>2厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应设置页边距的下页边距为2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面左边距</strNew1>
+    <strNew2>2厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应设置页边距的左页边距为2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面右边距</strNew1>
+    <strNew2>2厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应设置页边距的右页边距为2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页眉距边界</strNew1>
+    <strNew2>1.2厘米</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>距边界设置错误</strBackError>
+    <strDescrErr>应设置页眉距边界为1.2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页脚距边界</strNew1>
+    <strNew2>1.2厘米</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>距边界设置错误</strBackError>
+    <strDescrErr>应设置页脚距边界为1.2厘米</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>渐变填充-钢蓝</strNew1>
+    <strNew2>京</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>艺术字效果设置错误</strBackError>
+    <strDescrErr>应将标题“京剧”设置为艺术字，样式为“渐变填充-钢蓝”</strDescrErr>
+    <strKey>Wenben_WenBenxg</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>京</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>加宽</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字符间距设置错误</strBackError>
+    <strDescrErr>应将标题“京剧”字符间距加宽3磅</strDescrErr>
+    <strKey>Wenben_Wenzijianju</strKey>
+    <strStar>3</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>文本框</strNew1>
+    <strNew2>京剧</strNew2>
+    <strNew3>上下型</strNew3>
+    <strfen>1</strfen>
+    <strBackError>环绕方式设置错误</strBackError>
+    <strDescrErr>应将艺术字环绕方式为“上下型环绕”</strDescrErr>
+    <strKey>CheckAppointedDrawingIsSetWrapSquare</strKey>
+    <strStar>3</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>华文楷体</strNew1>
+    <strNew2>粹</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>应设置正文的中文字体为“华文楷体”</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小三</strNew1>
+    <strNew2>梅</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>应设置正文的中文字号为“小三”</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>Times New Roman</strNew1>
+    <strNew2>粹</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>应设置正文的西文字体为“Times New Roman”</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>Ascii</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小三</strNew1>
+    <strNew2>7</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>应设置正文的西文字号为“小三”</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+ <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>固定值</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>行距设置错误</strBackError>
+    <strDescrErr>应将正文的行距设置为固定值22磅</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>0</strEnd>
+    <strOld>秦腔</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有设置正文的首行缩进为：2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>胡</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段后</strNew1>
+    <strNew2>3磅</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将正文的段落间距设置为：段后3磅</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>念</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>京剧现在的角色分为生</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>着重号</strNew3>
+    <strfen>1</strfen>
+    <strBackError>着重号设置错误</strBackError>
+    <strDescrErr>没有给第四段落中的文字“京剧现在的角色分为生、旦、净、丑四种”加上着重号</strDescrErr>
+    <strKey>Wenben_zhiFuxg</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>念</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>vList4</strNew1>
+    <strNew2>生</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>智能图形样式设置错误</strBackError>
+    <strDescrErr>没有在正文最后插入智能图形“垂直图片列表”</strDescrErr>
+    <strKey>CheckISSmartArtLayout</strKey>
+    <strStar />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>vList4</strNew1>
+    <strNew2>0</strNew2>
+    <strNew3>生|旦|净|丑</strNew3>
+    <strfen>1</strfen>
+    <strBackError>智能图形内容添加错误</strBackError>
+    <strDescrErr>没有为智能图形添加四个项目对应的文字“生”、“旦”、“净”、“丑”</strDescrErr>
+    <strKey>CheckAppointedShapeContentInSmartArt</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>生.jpg|旦.jpg|净.jpg|丑.jpg</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>智能图形图片插入错误</strBackError>
+    <strDescrErr>没有为智能图形的4个项目分别插入“生.jpg”、“旦.jpg”、“净.jpg”、“丑.jpg”四张图片</strDescrErr>
+    <strKey>GetShapeCollectionInSmartArtData</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>图示</strNew1>
+    <strNew2></strNew2>
+    <strNew3>上下型</strNew3>
+    <strfen>1</strfen>
+    <strBackError>环绕方式设置错误</strBackError>
+    <strDescrErr>应将智能图形的文字环绕方式设为“上下型环绕”</strDescrErr>
+    <strKey>CheckAppointedDrawingIsSetWrapSquare</strKey>
+    <strStar>3</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>drawing</strNew1>
+    <strNew2>图示</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>对齐方式设置错误</strBackError>
+    <strDescrErr>应设置智能图形相对于页面的对齐方式为“水平居中”</strDescrErr>
+    <strKey>CheckAppointedSmartArtDrawAlign</strKey>
+    <strStar>Center</strStar>
+    <strEnd>positionHrelativeFrom="page</strEnd>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>中国国粹-京剧|中国国粹—京剧|</strNew3>
+    <strfen>1</strfen>
+    <strBackError>页眉内容错误</strBackError>
+    <strDescrErr>应为为文档添加页眉，页眉处插入内容“中国国粹-京剧”</strDescrErr>
+    <strKey>CheckAppointedSectionHeaderReferenceIsContainAppointedText</strKey>
+    <strStar />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>中国国粹</strNew3>
+    <strfen>1</strfen>
+    <strBackError>页眉内容对齐方式错误</strBackError>
+    <strDescrErr>应设置页眉内容靠左对齐</strDescrErr>
+    <strKey>CheckAppointedTypeHeaderReferenceJustification</strKey>
+    <strStar>Left</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1 />
+    <strNew2>第1页</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>页码样式设置错误</strBackError>
+    <strDescrErr>没有在页脚处插入页码“第1页”</strDescrErr>
+    <strKey>Yemian_FootePosition</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>First|Even|Default</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>底端居中</strNew1>
+    <strNew2 />
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入页码位置错误</strBackError>
+    <strDescrErr>没有在页脚的居中位置添加预设页码</strDescrErr>
+    <strKey>Yemian_FootePosition</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>First|Even|Default</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1磅</strNew1>
+    <strNew2>蓝色</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>页面边框设置错误</strBackError>
+    <strDescrErr>没有为整篇文档添加页面边框，设置页面边框为1磅的实线，蓝色</strDescrErr>
+    <strKey>Yemian_BianKuan</strKey>
+    <strStar />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

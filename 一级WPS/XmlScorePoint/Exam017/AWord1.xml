@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>黄山</strNew1>
+    <strNew2>17</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文字替换错误</strBackError>
+    <strDescrErr>没有将文中“黄岳”全部替换为“黄山”</strDescrErr>
+    <strKey>Wenben_tihuan</strKey>
+    <strStar>1</strStar>
+    <strEnd>0</strEnd>
+    <strOld>黄岳</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2>绝</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将文档的第一行文字内容设置为居中</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>微软雅黑</strNew1>
+    <strNew2>怪</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将文档的第一行文字内容字体设置为：微软雅黑</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小二</strNew1>
+    <strNew2>温</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将文档的第一行文字内容字号设置为：小二号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段后</strNew1>
+    <strNew2>1行</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将文档的第一行文字内容的段后间距设置为1行</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>松</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>渐变填充-钢蓝</strNew1>
+    <strNew2>松</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有为文档的第一行文字内容添加“文字效果”中的“渐变填充-钢蓝”艺术字效果</strDescrErr>
+    <strKey>Wenben_WenBenxg</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>段落</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2>雄</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有把“黄山雄踞于安徽南部......全人类的瑰宝。”三段文字设置为仿宋</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>壑</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有把“黄山雄踞于安徽南部......全人类的瑰宝。”三段文字设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有把“黄山雄踞于安徽南部......全人类的瑰宝。”三段文字设置为首行缩进2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>嵘</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有把“黄山雄踞于安徽南部......全人类的瑰宝。”三段文字设置为首行缩进2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>瀑</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>黄山云海</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>没有在正文第一段的右上角插入“黄山云海.JPG”图片</strDescrErr>
+    <strKey>Duanluo_PictureName</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>Width</strNew2>
+    <strNew3>5.44</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>没有将图片大小调整为：宽度为5.44厘米</strDescrErr>
+    <strKey>CheckAppointedDrawingSize</strKey>
+    <strStar>0</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>Height</strNew2>
+    <strNew3>3.6</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>没有将图片大小调整为：高度为3.6厘米</strDescrErr>
+    <strKey>CheckAppointedDrawingSize</strKey>
+    <strStar>0</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>wraptight </strNew2>
+    <strNew3>四周型</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图片环绕设置错误</strBackError>
+    <strDescrErr>没有设置图片的文字环绕方式为四周型</strDescrErr>
+    <strKey>CheckAppointedDrawingIsSetWrapSquare</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文字转表格设置错误</strBackError>
+    <strDescrErr>没有把最后四段文本转换成4行2列的表格，选择制表符作为文字分隔位置</strDescrErr>
+    <strKey>Biaoge_LieShu</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>3.5厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有设置表格第一列列宽设置为3.5厘米</strDescrErr>
+    <strKey>Biaoge_Liekuan</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-4-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>11.5厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有设置表格第二列列宽设置为11.5厘米</strDescrErr>
+    <strKey>Biaoge_Liekuan</strKey>
+    <strStar>1-1-2</strStar>
+    <strEnd>1-4-2</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>隶书</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>没有将表格的第一列文字设置为：隶书</strDescrErr>
+    <strKey>Biaoge_WenZhizt</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-4-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>初号</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>没有将表格的第一列文字设置为：初号</strDescrErr>
+    <strKey>Biaoge_WenZhizh</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-4-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>没有将表格的第二列文字设置为：楷体</strDescrErr>
+    <strKey>Biaoge_WenZhizt</strKey>
+    <strStar>1-1-2</strStar>
+    <strEnd>1-4-2</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>没有将表格的第二列文字设置为：小四号</strDescrErr>
+    <strKey>Biaoge_WenZhizh</strKey>
+    <strStar>1-1-2</strStar>
+    <strEnd>1-4-2</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>底端居右</strNew1>
+    <strNew2>第1页</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入页码设置错误</strBackError>
+    <strDescrErr>没有为文档设置页码，在页码对话框中选择：样式为“第1页”、位置为“底端居右”</strDescrErr>
+    <strKey>Yemian_FootePosition</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>First|Even|Default</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>Decimal</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入页码错误</strBackError>
+    <strDescrErr>没有设置页码起始页码为：1</strDescrErr>
+    <strKey>CheckAppointedSectionFooterPageNumberType</strKey>
+    <strStar></strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

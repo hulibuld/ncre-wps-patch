@@ -1,0 +1,328 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>true</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格文字加粗错误</strBackError>
+    <strDescrErr>应在“基础数据”工作表中，将A1:G1设置“加粗”</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>G1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1|B1|C1|D1|E1|F1|G1</strNew1>
+    <strNew2>true</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格自动换行错误</strBackError>
+    <strDescrErr>应在“基础数据”工作表中，将A1:G1设置为“自动换行”</strDescrErr>
+    <strKey>CheckAppointedCellArrayWordWrap</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>14</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应在“基础数据”工作表中，将A1:G1字号设置为“14”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>A1|B1|C1|D1|E1|F1|G1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>||||||</strNew1>
+    <strNew2>0|0|0|0|0|0|0</strNew2>
+    <strNew3>false</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格颜色设置错误</strBackError>
+    <strDescrErr>应在“基础数据”工作表中，将A1:G1单元格填充色为“白色，背景1，深色5%”</strDescrErr>
+    <strKey>CheckAppointedCellArrayDatasColor</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>A1|B1|C1|D1|E1|F1|G1</strStart>
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1|B1|C1|D1|E1|F1|G1</strNew1>
+    <strNew2>Bottom</strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格外侧框线设置错误</strBackError>
+    <strDescrErr>应在“基础数据”工作表中，为A1:G1单元格设置外侧框线，并对B列应用“最适合的列宽”</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G7|G8|G13|G17|G18|G24|G30</strNew1>
+    <strNew2>#,##0.0_</strNew2>
+    <strNew3>#,##0.0_</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将G2:G30的数据格式设置为“数值”，小数位数为1位、勾选“使用千位分隔符”</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>#,##0.0_</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellis</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>钢蓝，着色5</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式将“纳税人名称”所在列，内容为“昆山科技开发公司”的单元格，字体颜色显示为“钢蓝，着色5”</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>昆山科技开发公司</strStart>
+    <strEnd>B2:B30</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>F32</strNew1>
+    <strNew2>公式计算结果：</strNew2>
+    <strNew3>公式计算结果:</strNew3>
+    <strfen>1</strfen>
+    <strBackError>输入内容错误</strBackError>
+    <strDescrErr>应在F32输入内容“公式计算结果：”，并将F32:F33设置“合并单元格”，且F列设置最适合的列宽</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>false</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G32</strNew1>
+    <strNew2>472039</strNew2>
+    <strNew3>472039</strNew3>
+    <strfen>1</strfen>
+    <strBackError>公式计算错误</strBackError>
+    <strDescrErr>应在G32使用SUBTOTAL函数，统计出G2:G30中的最大值</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>True</strStart>
+    <strEnd>SUBTOTAL</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G33</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3>28</strNew3>
+    <strfen>1</strfen>
+    <strBackError>公式计算错误</strBackError>
+    <strDescrErr>应在G33使用COUNTIF函数，统计出G2:G30中大于1的单元格数目</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart>True</strStart>
+    <strEnd>COUNTIF</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>D</strNew1>
+    <strNew2>2009年</strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>自动筛选错误</strBackError>
+    <strDescrErr>应将A1:G30应用自动筛选，点击D1单元格的自动筛选按钮，仅筛选“2009年”这一项</strDescrErr>
+    <strKey>Biaoge_Shaix</strKey>
+    <strSheet>基础数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld></strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>堆积折线图</strNew1>
+    <strNew2>Stacked</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表类型错误</strBackError>
+    <strDescrErr>应在“上月数据”工作表中更改图表类型为“堆积折线图”</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>bg2</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>图表填充颜色错误</strBackError>
+    <strDescrErr>应将整个图表的“填充颜色”设置为主题颜色“灰色-25%，背景2”</strDescrErr>
+    <strKey>CheckAppointedChartStyleChartAreaColor</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>b="1</strNew2>
+    <strNew3>报关数量</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图表标题字形设置错误</strBackError>
+    <strDescrErr>应将图表标题的字体以粗体显示</strDescrErr>
+    <strKey>Biaoge_TBBTBold</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>X</strNew1>
+    <strNew2>accent2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图表坐标轴文本颜色错误</strBackError>
+    <strDescrErr>应将水平轴的“文本颜色”设置为主题颜色的“巧克力黄，着色2”</strDescrErr>
+    <strKey>CheckAppointedChartTextColor</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Y</strNew1>
+    <strNew2>accent4</strNew2>
+    <strNew3>75000</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图表坐标轴文本颜色错误</strBackError>
+    <strDescrErr>应将垂直轴的“文本颜色”设置为主题颜色的“橙色，着色4，深色25%”</strDescrErr>
+    <strKey>CheckAppointedChartTextColor</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>顶部</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图例设置错误</strBackError>
+    <strDescrErr>应添加图表元素“图例”，显示在“顶部”</strDescrErr>
+    <strKey>Biaoge_TLWeiZhi</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A3|A4|A5|A6|A7|A8|A25|A26|A27|A28</strNew1>
+    <strNew2>1|2|3|4|5|6|23|24|25|26</strNew2>
+    <strNew3>1|2|3|4|5|6|23|24|25|26</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>插入列内容错误</strBackError>
+    <strDescrErr>应在A列左侧插入一列，A3单元格输入“1”，向下拖动填充到A28单元格。</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2:D28</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格样式区域错误</strBackError>
+    <strDescrErr>应选择B2单元格，在表格工具选项卡选择“调整表格大小”，设置为“$A$2:$D$28”</strDescrErr>
+    <strKey>Biaoge_AutoForamtAutoFilter</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2</strNew1>
+    <strNew2>ID</strNew2>
+    <strNew3>ID</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>输入单元格内容错误</strBackError>
+    <strDescrErr>应在A2单元格输入内容为“ID”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>AboveAverage</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>筛选设置错误</strBackError>
+    <strDescrErr>应点击D2单元格的自动筛选按钮，筛选高于平均值</strDescrErr>
+    <strKey>Biaoge_AutoForamtAutoFilterScreening</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>$A$2:$D$28</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>打印区域设置错误</strBackError>
+    <strDescrErr>应设置打印区域为A2:D28</strDescrErr>
+    <strKey>CheckWorkSheetPrintArea</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距居中方式设置错误</strBackError>
+    <strDescrErr>应将页边距的居中方式设置“水平”</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartPrintOptionsIsHorizontalCentered</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>上边距</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应将页边距的上边距设为“2厘米”</strDescrErr>
+    <strKey>CheckAppointedWorkSheetAlignabove</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>下边距</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>应将页边距的下边距设为“5厘米”</strDescrErr>
+    <strKey>CheckAppointedWorkSheetAlignabove</strKey>
+    <strSheet>上月数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.html</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>2</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有浏览“杜甫”页面</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\DFDBZ.txt</strNew1>
+    <strNew2>风急天高猿啸哀</strNew2>
+    <strNew3>阴阳割昏晓</strNew3>
+    <strfen>3</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有查找“代表作”的页面内容并将它以文本文件的格式保存到考生文件夹下，命名为“DFDBZ.txt”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

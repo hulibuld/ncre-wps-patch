@@ -1,0 +1,195 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应设置第一张幻灯片的主标题“实验室管理制度”文字为进入时“百叶窗”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应设置第一张幻灯片的副标题“物理化学实验室”文字为进入时“飞入”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>实验室管理细则</strNew1>
+    <strNew2>钢蓝，着色1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>文本填充设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本填充选择“钢蓝，着色1”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>实验室环境与安全制度</strNew1>
+    <strNew2>钢蓝，着色1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>文本填充设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本填充选择“钢蓝，着色1”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>物理化学实验物品管理</strNew1>
+    <strNew2>钢蓝，着色1</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本填充设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本填充选择“钢蓝，着色1”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>实验室管理细则</strNew1>
+    <strNew2>阴影、右下斜偏移</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本效果设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本效果选择“阴影、右下斜偏移”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>实验室环境与安全制度</strNew1>
+    <strNew2>阴影、右下斜偏移</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本效果设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本效果选择“阴影、右下斜偏移”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>物理化学实验物品管理</strNew1>
+    <strNew2>阴影、右下斜偏移</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本效果设置错误</strBackError>
+    <strDescrErr>应对第二张幻灯片的“实验室管理细则”文本进行艺术字设置，文本效果选择“阴影、右下斜偏移”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>实验室管理细则</strNew1>
+    <strNew2>54</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本字号设置错误</strBackError>
+    <strDescrErr>应把第三张幻灯片的标题字号设置为：54号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>出入实验室需进行登记备案</strNew1>
+    <strNew2>黑体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文本字体设置错误</strBackError>
+    <strDescrErr>应把第三张幻灯片的文本部分字体设置为：黑体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>3</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>出入实验室需进行登记备案</strNew1>
+    <strNew2>20</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本字号设置错误</strBackError>
+    <strDescrErr>应把第三张幻灯片的文本部分字号设置为：20号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>非实验室工作人员未经许可谢绝进入实验室</strNew1>
+    <strNew2>首行</strNew2>
+    <strNew3>1.481666</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文本首行缩进设置错误</strBackError>
+    <strDescrErr>应把第三张幻灯片的文本部分设置为：首行缩进2个字符</strDescrErr>
+    <strKey>Huandengpian_ZitiSpecialIndent</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应在第四张幻灯片的右边需插入一张图片（名称为“安全标志.JPG”）</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>物理仪器设备的损坏赔偿化学药品的储存保管</strNew1>
+    <strNew2>化学药品的储存保管化学药品的流向登记化学药品的回收记录化学药品的报废处理化学药品的定期检查</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>移动内容错误</strBackError>
+    <strDescrErr>没有把第五张幻灯片左边一栏中的有关“化学药品...”的5条内容移到右边一栏</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>拆分</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>物理仪器设备的维护保养</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本字号设置错误</strBackError>
+    <strDescrErr>应第五张幻灯片左边的文本部分字号设置为：28号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>化学药品的储存保管</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文本字号设置错误</strBackError>
+    <strDescrErr>应第五张幻灯片右边的文本部分字号设置为：28号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,328 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1:K1单元格内容合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>K1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>微软雅黑</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“微软雅黑”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>24</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应为合并后的A1单元格文字设置为“24号”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题文字设置为“黑体”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>16</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题文字设置为“16号”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>B2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>C2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题文字设置为“黑体”</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>D2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>16</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题文字设置为“16号”</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>E2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将A2:K2各列标题设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>K2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J3|J4|J32|J100</strNew1>
+    <strNew2>73.5|78.7|83.8|84.8</strNew2>
+    <strNew3>73.5|78.7|83.8|84.8</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有使用函数计算J3:J114各位同学的平均成绩</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J3|J4|J32|J100</strNew1>
+    <strNew2>0.0</strNew2>
+    <strNew3>#,##0.0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将平均成绩设置为保留1位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>￥#,##0.0</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>cellis</strNew1>
+    <strNew2>cellis</strNew2>
+    <strNew3>FF0000</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将平均分大于等于88分的其平均分单元格底纹设置成红色</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart><![CDATA[>88<]]></strStart>
+    <strEnd>J3:J115</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K3|K4|K32|K100</strNew1>
+    <strNew2>441|472|503|509</strNew2>
+    <strNew3>441|472|503|509</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有使用函数计算K3:K114各位同学的总成绩</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>True</strStart>
+    <strEnd>非空</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|A6|A8|A10|A18|A26</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>Thick</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应为A2:K114区域添加外框线为粗实线的边框</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J2|J6|J8|J10|J18|J26</strNew1>
+    <strNew2>Right</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应为A2:K114区域添加內框线为细实线的边框</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J115</strNew1>
+    <strNew2>80.4</strNew2>
+    <strNew3>80.4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有在J115单元格计算年级的平均成绩</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>J115</strNew1>
+    <strNew2>0.0</strNew2>
+    <strNew3>#,##0.0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将年级平均成绩设置为保留1位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>￥#,##0.0</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K115</strNew1>
+    <strNew2>482</strNew2>
+    <strNew3>482.4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>没有在K115单元格计算年级的总成绩平均值</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>K115</strNew1>
+    <strNew2>0_</strNew2>
+    <strNew3>#,##0_</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将年级的总成绩平均值设置为保留1位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>,##0_</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>ColumnFields</strNew1>
+    <strNew2>性别</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在P12单元格使用数据透视表统计高二各班的男女生人数，“列”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>RowFields</strNew1>
+    <strNew2>班级</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在P12单元格使用数据透视表统计高二各班的男女生人数，“行”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>性别</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在P12单元格使用数据透视表统计高二各班的男女生人数，“值”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>P12</strNew1>
+    <strNew2>S18</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表位置错误</strBackError>
+    <strDescrErr>应在P12单元格插入数据透视表</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableLocation</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>柱形图</strNew1>
+    <strNew2>Clustered</strNew2>
+    <strNew3>性别</strNew3>
+    <strfen>1</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应根据数据透视表统计出的各班男女生人数，使用簇状柱形图显示各班级男女生人数</strDescrErr>
+    <strKey>Biaoge_Yangs</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart>班级</strStart>
+    <strEnd>$S$17</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>215</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图表样式设置错误</strBackError>
+    <strDescrErr>应为簇状柱形图设置样式为：样式12</strDescrErr>
+    <strKey>CheckAppointedChartStyle</strKey>
+    <strSheet>高二年级成绩表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

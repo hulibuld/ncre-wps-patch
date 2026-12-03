@@ -1,0 +1,289 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>员工信息表</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表重命名错误</strBackError>
+    <strDescrErr>应将sheet1表重命名为“员工信息表”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>员工信息表</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>center</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>应将“员工信息表”工作表中的A1:K1单元格设置文本内容为“居中对齐”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>true</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格文字加粗错误</strBackError>
+    <strDescrErr>应将“员工信息表”工作表中的A1:K1单元格设置文本内容字体“加粗”</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>000000|000000|000000|000000|000000</strNew1>
+    <strNew2>FFFFFF|FFFFFF|FFFFFF|FFFFFF|FFFFFF</strNew2>
+    <strNew3>false</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格颜色设置错误</strBackError>
+    <strDescrErr>应将“员工信息表”工作表中的A1:K1单元格背景颜色设置为主题颜色“黑色，文本1”、字体颜色设置为主题颜色“白色、背景1”</strDescrErr>
+    <strKey>CheckAppointedCellArrayDatasColor</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>A1|D1|F1|H1|K1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>25</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格行高设置错误</strBackError>
+    <strDescrErr>应“员工信息表”工作表中的A1:K1单元格的行高为25磅</strDescrErr>
+    <strKey>CheckAppointedRangeRowHeight</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>C22|E22|H22|J22|K22|C31|E31|H28|J26|K24</strNew1>
+    <strNew2>王恒|研发部|大专|12000|在职|何春|人事行政综合部|本科|4500|离职</strNew2>
+    <strNew3>王恒|研发部|大专|12000|在职|何春|人事行政综合部|本科|4500|离职</strNew3>
+    <strfen>1</strfen>
+    <strBackError>删除重复项错误</strBackError>
+    <strDescrErr>应将A2:K31单元格重复的员工信息删除</strDescrErr>
+    <strKey>Biaoge_DeleteWenzi</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>false</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>E2|E3|E4|E5|E6|E7|E8|E9|E10|E11|E12|E13|E14</strNew1>
+    <strNew2>财务部|财务部|人事行政综合部|人事行政综合部|人事行政综合部|人事行政综合部|市场部|市场部|市场部|市场部|市场部|研发部|研发部</strNew2>
+    <strNew3>财务部|财务部|人事行政综合部|人事行政综合部|人事行政综合部|人事行政综合部|市场部|市场部|市场部|市场部|市场部|研发部|研发部</strNew3>
+    <strfen>1</strfen>
+    <strBackError>表格排序错误</strBackError>
+    <strDescrErr>应将剩余员工信息按照“部门名称”进行“升序”排序</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>false</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>AboveAverage</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式将“工资”所在列高于平均值的单元格设置为“浅红填充色深红色文本”</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>0</strStart>
+    <strEnd>J2:J21</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellIs</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式将“当前状态”所在列内容为“离职”的单元格设置为“黄填充色深黄色文本”</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>search|离职</strStart>
+    <strEnd>K2:K21</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B23|B33</strNew1>
+    <strNew2>20</strNew2>
+    <strNew3>20</strNew3>
+    <strfen>1</strfen>
+    <strBackError>公式计算错误</strBackError>
+    <strDescrErr>应使用“COUNT函数”计算公司员工总数</strDescrErr>
+    <strKey>Biaoge_DifferentCellWenzi</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>True</strStart>
+    <strEnd>COUNT</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>D23|D33</strNew1>
+    <strNew2>197000</strNew2>
+    <strNew3>197000</strNew3>
+    <strfen>1</strfen>
+    <strBackError>公式计算错误</strBackError>
+    <strDescrErr>应使用“SUM函数”计算所有员工的工资总额</strDescrErr>
+    <strKey>Biaoge_DifferentCellWenzi</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>True</strStart>
+    <strEnd>SUM</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>F23|F33</strNew1>
+    <strNew2>9850</strNew2>
+    <strNew3>9850</strNew3>
+    <strfen>1</strfen>
+    <strBackError>公式计算错误</strBackError>
+    <strDescrErr>应计算所有员工的“平均薪资”</strDescrErr>
+    <strKey>Biaoge_DifferentCellWenzi</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>员工信息表</strNew1>
+    <strNew2>A1:K21</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应将A1:K21生成数据透视表，放置在“统计表”工作表中</strDescrErr>
+    <strKey>CheckAppointedPivotTable</strKey>
+    <strSheet>统计表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>RowFields</strNew1>
+    <strNew2>部门名称</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用透视表统计各部门员工当前状态的人数分布情况，“行”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>统计表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>ColumnFields</strNew1>
+    <strNew2>当前状态</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用透视表统计各部门员工当前状态的人数分布情况，“列”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>统计表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>当前状态</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用透视表统计各部门员工当前状态的人数分布情况，“值”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>统计表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A3|A4|A5|A6</strNew1>
+    <strNew2>研发部|市场部|人事行政综合部|财务部</strNew2>
+    <strNew3>研发部|市场部|人事行政综合部|财务部</strNew3>
+    <strfen>1</strfen>
+    <strBackError>排序错误</strBackError>
+    <strDescrErr>应透视表中的“部门名称”列按“降序”排序，排序依据为“计数项：当前状态”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>统计表</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Landscape</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表方向设置错误</strBackError>
+    <strDescrErr>应将“员工信息表”工作表设置为“横向”</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartOrientation</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>120</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表缩放比例设置错误</strBackError>
+    <strDescrErr>应将“员工信息表”工作表设置缩放比例为“120%”，打印在“A5纸”上</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartPageSetupIsSetFitToHeight</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>$A$1:$K$21</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>打印区域设置错误</strBackError>
+    <strDescrErr>应将A1:K21区域设置为打印区域</strDescrErr>
+    <strKey>CheckWorkSheetPrintArea</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>9</strNew1>
+    <strNew2>隐藏</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>隐藏列设置错误</strBackError>
+    <strDescrErr>应在“员工信息表”工作表中，隐藏“联系电话”所在列</strDescrErr>
+    <strKey>CheckAppointedWorksheetDataColmIsHidden</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>true</strNew1>
+    <strNew2>true</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>保护工作表设置错误</strBackError>
+    <strDescrErr>应将当前工作表设置成默认禁止编辑</strDescrErr>
+    <strKey>CheckAppointedProtectionWorksheet</strKey>
+    <strSheet>sheet1|员工信息表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>panwd@ncre.cn</strNew1>
+    <strNew2>wangjl@ncre.cn</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>收件人地址填写错误</strBackError>
+    <strDescrErr>没有向科研组成员发一个讨论项目进度的通知的邮件，并抄送部门经理汪某某</strDescrErr>
+    <strPoint>SendEmail_Address</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>通知</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>邮件主题编写错误</strBackError>
+    <strDescrErr>没有将邮件的主题编写为“通知”</strDescrErr>
+    <strPoint>SendEmail_Theme</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>定于本月3日在本公司大楼五层会议室召开</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容设置为“各位成员：定于本月3日在本公司大楼五层会议室召开AC-2项目有关进度的讨论会，请全体出席。”</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

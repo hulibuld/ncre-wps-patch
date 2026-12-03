@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.htm</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>2</strfen>
+    <strBackError>浏览网页错误</strBackError>
+    <strDescrErr>没有打开模拟网站“HTTP://LOCALHOST/index.htm”</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\Allnames.docx</strNew1>
+    <strNew2>佟丽娅</strNew2>
+    <strNew3>孟非</strNew3>
+    <strfen>3</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将首页上所有最强评审的姓名作为Word文档的内容，每个姓名之间用逗号分开，并将此Word文档保存到考生文件夹下，文件命名为“Allnames.docx”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>
