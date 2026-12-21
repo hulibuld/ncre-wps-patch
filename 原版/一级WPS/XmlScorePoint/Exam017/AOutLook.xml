@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>zhangqiang@ncre.com</strNew1>
+    <strNew2>值班表</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>接收邮件错误</strBackError>
+    <strDescrErr>没有接收并阅读来自同事小张的邮件(zhangqiang@ncre.com)，主题为：“值班表”</strDescrErr>
+    <strPoint>RecepEmail_Openread</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2>\ncre_kswjj\14600001\</strNew2>
+    <strNew3>值班表.docx</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存附件错误</strBackError>
+    <strDescrErr>没有将邮件中的附件“值班表.docx”保存到考生文件夹下</strDescrErr>
+    <strPoint>RecepEmail_DownAnnex</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>值班表已收到，会按时值班，谢谢</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容设置为“值班表已收到，会按时值班，谢谢！”</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下TIUIN文件夹中的文件ZHUCE.BAS删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\TIUIN\ZHUCE.BAS</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下VOTUNA文件夹中的文件BOYABLE.DOC复制到同一文件夹下，并命名为SYAD.DOC</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\VOTUNA\BOYABLE.DOC</strOld>
+    <strNow>\VOTUNA\SYAD.DOC</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下SHEART文件夹中新建一个文件夹RESTICK</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\SHEART\RESTICK</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2>否</strNew2>
+    <strNew3>否</strNew3>
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下BENA文件夹中的文件PRODUCT.WRI设置为只读属性，并撤销存档属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\BENA\PRODUCT.WRI</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件或文件夹重命名错误</strBackError>
+    <strDescrErr>没有将考生文件夹下HWAST文件夹中的文件XIAN.FPT重命名为YANG.FPT</strDescrErr>
+    <strKey>Base_Chongmm</strKey>
+    <strOld>\HWAST\XIAN.FPT</strOld>
+    <strNow>\HWAST\YANG.FPT</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

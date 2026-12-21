@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将工作表sheet1的A1:I1单元格合并居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>I1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1|2|3|4|5|9</strNew1>
+    <strNew2>8.82</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格列宽设置错误</strBackError>
+    <strDescrErr>应设设置A:I列的列宽为2厘米</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>销售清单</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>工作表命名错误</strBackError>
+    <strDescrErr>应将工作表命名为“销售清单”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>销售清单</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>H4|H6|H10|H18|H19|H20</strNew1>
+    <strNew2>￥#,##0.0</strNew2>
+    <strNew3>￥#,##0.0</strNew3>
+    <strfen>2</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应设置H3:H20区域的单元格数字格式为货币（￥），保留1位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart>￥#,##0.0</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|B2|C2|D2|G2|I2</strNew1>
+    <strNew2>Top</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A2:I20的外框线为双细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A20|B20|C20|D20|G20|I20</strNew1>
+    <strNew2>Bottom</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置表格A2:I20的外框线为双细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A20|B20|C20|D20|G20|I20</strNew1>
+    <strNew2>Top</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应设置数据区域A2:I20的上框线为单细线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|B4|C6|D8|E10|F12|G14|H16|I20</strNew1>
+    <strNew2>||||||||</strNew2>
+    <strNew3>00B0F0|00B0F0|00B0F0|00B0F0|00B0F0|00B0F0|00B0F0|00B0F0|00B0F0</strNew3>
+    <strfen>2</strfen>
+    <strBackError>单元格底纹设置错误</strBackError>
+    <strDescrErr>应将A2:I20单元格区域填充为“浅蓝色”</strDescrErr>
+    <strKey>Danyuange_diwenYans</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart>True</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>216</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>图表类型设置错误</strBackError>
+    <strDescrErr>应选取“类别”列（B2:B20）和“销售额”列（H2:H20）的单元格内容，建立“簇状条形图”，系列产生在“列”</strDescrErr>
+    <strKey>CheckAppointedChartStyle</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>电器销售额</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>图表标题设置错误</strBackError>
+    <strDescrErr>应设置图表标题为“电器销售额”</strDescrErr>
+    <strKey>CheckAppointedChartTitle</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A21</strNew1>
+    <strNew2>I40</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>图表位置设置错误</strBackError>
+    <strDescrErr>应移动并适当调整图表大小，将其放置在A21:I40单元格区域内</strDescrErr>
+    <strKey>CheckDrawingLocationPosition</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>右侧</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>图表图例设置错误</strBackError>
+    <strDescrErr>应设置图表图例靠右显示</strDescrErr>
+    <strKey>Biaoge_TLWeiZhi</strKey>
+    <strSheet>Sheet1|销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

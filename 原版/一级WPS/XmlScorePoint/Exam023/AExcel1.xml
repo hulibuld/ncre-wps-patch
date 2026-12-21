@@ -1,0 +1,315 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A1</strNew1>
+    <strNew2>家电商城销售清单</strNew2>
+    <strNew3>家电商城销售清单</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>插入行错误</strBackError>
+    <strDescrErr>应在表格的第1行前插入一行，并在A1单元格中输入文字“家电商城销售清单”</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将A1:J1单元格合并为一个单元格，设置文字水平居中</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>J1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>微软雅黑</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应为A1单元格文字字体设置为：微软雅黑</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>14</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A1单元格文字字号设置为：14号</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G3|G4|G5|G6|G7</strNew1>
+    <strNew2>0|0|0|0|0</strNew2>
+    <strNew3>0.069|0|0.13|0.14|0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>应计算“降价幅度”列的内容</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>3</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>I3|I4|I5|I6|I7</strNew1>
+    <strNew2>8097|7398|10396|12897|7998</strNew2>
+    <strNew3>8097|7398|10396|12897|7998</strNew3>
+    <strfen>1</strfen>
+    <strBackError>计算错误</strBackError>
+    <strDescrErr>“销售额”列的内容计算错误</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>True</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>G3|G4|G32|G36|G48|G59</strNew1>
+    <strNew2>0.00%</strNew2>
+    <strNew3>0.00%</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应设置“降价幅度”列内容的单元格格式为“百分比”、小数位数“2”</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>0.00%</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>D3|D40|F32|F36|I48|I59</strNew1>
+    <strNew2>￥#,##0</strNew2>
+    <strNew3>¥#,##0_</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应设置“市场定价”、“成交单价”、“销售额”列内容的单元格格式为“货币”、小数位数“0”</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>￥0,000</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应设置A2:J59单元格的文字或数据在该单元格中水平和垂直均居中对齐</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>A2</strStart>
+    <strEnd>J59</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1|2|3|5|9|10</strNew1>
+    <strNew2>8.82</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应设置A:J列的列宽为2厘米</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A6|B20|C8|D10|E18|H53|J59</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应为A2:J59区域的所有单元格设置“所有框线”</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>|||||||</strNew1>
+    <strNew2>8|8|8|8|8|8|8|8</strNew2>
+    <strNew3>false</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格颜色设置错误</strBackError>
+    <strDescrErr>应为数据的标题行（A2:J2）设置“矢车菊蓝，着色5，浅色60%”的填充颜色</strDescrErr>
+    <strKey>CheckAppointedCellArrayDatasColor</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>A2|B2|C2|D2|E2|F2|G2|J2</strStart>
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>家电商城销售清单</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>工作表重命名错误</strBackError>
+    <strDescrErr>应将工作表命名为“家电商城销售清单”</strDescrErr>
+    <strKey>CheckIsExistAppointedNameWorksheetPart</strKey>
+    <strSheet>家电商城销售清单</strSheet>
+    <strStart>1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A10|A11|A27|A28|A51|A52</strNew1>
+    <strNew2>2023/5/1|2023/5/2|2023/5/3|2023/5/4|2023/5/6|2023/5/7</strNew2>
+    <strNew3>45047|45048|45049|45050|45052|45053</strNew3>
+    <strfen>2</strfen>
+    <strBackError>分类汇总错误</strBackError>
+    <strDescrErr>应将数据区域按照“日期”的“升序”为主要关键字和“类别”的“降序”为次要关键字进行排序</strDescrErr>
+    <strKey>Biaoge_Tongji</strKey>
+    <strSheet>Sheet1|家电商城销售清单</strSheet>
+    <strStart>false</strStart>
+    <strEnd></strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>家电商城销售清单</strNew1>
+    <strNew2>A2:J59</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应利用数据区域生成数据透视表，并放置在新建的名为“销售分析”工作表</strDescrErr>
+    <strKey>CheckAppointedPivotTable</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A3</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>数据透视表位置错误</strBackError>
+    <strDescrErr>应数据透视表在新建的名为“销售分析”工作表A3单元格</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableLocation</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>RowFields</strNew1>
+    <strNew2>日期</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在数据透视表体现出五月份前7天各个类别的销售总金额1</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>销售额</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在数据透视表体现出五月份前7天各个类别的销售总金额2</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>ColumnFields</strNew1>
+    <strNew2>类别</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在数据透视表体现出五月份前7天各个类别的销售总金额3</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>top10</strNew1>
+    <strNew2>1|2|3</strNew2>
+    <strNew3>FF0000^</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式设置冰箱7天中销量前2名的数据为“粗体”、“标准红色”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart>5|6</strStart>
+    <strEnd>B5:B11|B5:B12</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>top10</strNew1>
+    <strNew2>1|2|3</strNew2>
+    <strNew3>FF0000^</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式设置彩电7天中销量前2名的数据为“粗体”、“标准红色”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart>5|6</strStart>
+    <strEnd>C5:C11|C5:C12</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>top10</strNew1>
+    <strNew2>1|2|3</strNew2>
+    <strNew3>FF0000^</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应利用条件格式设置空调7天中销量前2名的数据为“粗体”、“标准红色”</strDescrErr>
+    <strKey>Biaoge_CondiFormatColor</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart>5|6</strStart>
+    <strEnd>D5:D11|D5:D12</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应设置透视表A3:E12区域所有单元格均为“水平居中”</strDescrErr>
+    <strKey>Danyuange_Alignment</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart>A3|B4|C5|D6|E12</strStart>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>B5|C6|D8|E12</strNew1>
+    <strNew2>￥#,##0</strNew2>
+    <strNew3>¥#,##0_</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应设置透视表B5:E12区域所有单元格格式为：保留0位小数、货币符号</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>销售分析</strSheet>
+    <strStart>￥0,000</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

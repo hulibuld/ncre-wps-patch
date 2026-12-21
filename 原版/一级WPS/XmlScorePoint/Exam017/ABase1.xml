@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下GPOP\PUT文件夹中新建一个名为HUX的文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\GPOP\PUT\HUX</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下MICRO文件夹中的文件XSAK.BAS删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\MICRO\XSAK.BAS</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下COOK\FEW文件夹中的文件ARAD.WPS复制到考生文件夹下ZUME文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\COOK\FEW\ARAD.WPS</strOld>
+    <strNow>\ZUME\ARAD.WPS</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>否</strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下ZOOM文件夹中的文件MACRO.OLD设置成隐藏属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\ZOOM\MACRO.OLD</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件或文件夹重命名错误</strBackError>
+    <strDescrErr>将考生文件夹下BEI文件夹中的文件SOFT.BAS重命名为BUAA.BAS</strDescrErr>
+    <strKey>Base_Chongmm</strKey>
+    <strOld>\BEI\SOFT.BAS</strOld>
+    <strNow>\BEI\BUAA.BAS</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,388 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>盘子</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式插入图片设置错误</strBackError>
+    <strDescrErr>应在母版视图中的“标题幻灯片”版式中插入“盘子”图片</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemePicture</strKey>
+    <strSlider>1</strSlider>
+    <strShape></strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>盘子</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式图片大小设置错误</strBackError>
+    <strDescrErr>应设置“盘子”图片的大小为：3.5cm*3.5cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemePictureSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>X^35|Y^35</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>微软雅黑</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字字体为：微软雅黑</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>44</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字字号为：44号字</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>text1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应在母版视图中设置标题文字颜色为：黑色，文本1，浅色5%</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>楷体</strNew3>
+    <strfen>0.2</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符设置字体为：楷体</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>28</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符设置为字号28</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>text1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式内容占位符文字颜色为：黑色，文本1，浅色35%</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>2</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>华文行楷</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第二级设置字体为：华文行楷</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>2</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>24</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第二级设置为字号24</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>隶书</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第三级设置字体为：隶书</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>3</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>20</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第三级设置为字号20</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>3</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>仿宋</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第四级设置字体为：仿宋</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>4</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>18</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题和内容”版式中的内容占位符第四级设置为字号18</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>4</strSlider>
+    <strShape>body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>27.8</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符大小设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的标题占位符宽度为27.8厘米</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderSizW</strKey>
+    <strSlider>1</strSlider>
+    <strShape>标题</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>27.8</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符大小设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的内容占位符宽度为27.8厘米</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderSizW</strKey>
+    <strSlider>1</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>3.03</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符位置设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的标题占位符相对于幻灯片水平居中对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftPosition</strKey>
+    <strSlider>1</strSlider>
+    <strShape>标题</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>3.03</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符位置设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的内容占位符相对于幻灯片水平居中对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftPosition</strKey>
+    <strSlider>1</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>0.82</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符垂直位置设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的标题占位符的位置相对于左上角，垂直为0.82cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftVertiPosition</strKey>
+    <strSlider>1</strSlider>
+    <strShape>标题</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>标题和内容</strNew2>
+    <strNew3>3.12</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符垂直位置设置错误</strBackError>
+    <strDescrErr>应设置“标题和内容”版式中的标题占位符的位置相对于左上角，垂直为3.12cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftVertiPosition</strKey>
+    <strSlider>1</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>6</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应在“标题和内容”版式中，内容占位符动画为“飞入”，文本属性为“按字母”，动画属性为“自右下部”，开始为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartPlacehoAnimat</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Office 主题</strShape>
+    <strOld>标题和内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应在“标题和内容”版式中，内容占位符第二级动画为“百叶窗”，开始为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartPlacehoAnimat</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Office 主题</strShape>
+    <strOld>标题和内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应在“标题和内容”版式中，内容占位符第三级动画为“擦除”，开始为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartPlacehoAnimat</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Office 主题</strShape>
+    <strOld>标题和内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应在“标题和内容”版式中，内容占位符第四级动画为“菱形”，开始为“之后”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartPlacehoAnimat</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Office 主题</strShape>
+    <strOld>标题和内容</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>水</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应为全部幻灯片设置背景为“水”纹理填充</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>纹理</strNew1>
+    <strNew2>65000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景透明度设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片背景纹理设置为：透明度为65%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>鲁菜</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>list1</strNew3>
+    <strfen>0.5
+</strfen>
+    <strBackError>SmartArt图形插入设置错误</strBackError>
+    <strDescrErr>应在第三张幻灯片中插入“智能图形”中的“垂直框列表”，并按考生文件夹中的“第三张幻灯片”图片填入内容</strDescrErr>
+    <strKey>CheckAppointedSlidePartSmartArtPointTypeLayout</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>cut</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“切出”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>cut</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“切出”切换效果</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>15</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>15</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为15秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>15</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为15秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>12</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Kiosk</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片放映方式设置错误</strBackError>
+    <strDescrErr>应设置幻灯片放映类型为“展台自动循环放映（全屏幕）”</strDescrErr>
+    <strKey>Huandengpian_FYFangS</strKey>
+    <strSlider />
+    <strShape />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下TURO文件夹中的文件POWER.DOC删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\TURO\POWER.DOC</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下KIU文件夹中新建一个名为MING的文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\KIU\MING</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下INDE文件夹中的文件GONG.TXT设置为只读和隐藏属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\INDE\GONG.TXT</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下SOUP\HYR文件夹中的文件ASER.FOR复制到考生文件夹下PEAG文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\SOUP\HYR\ASER.FOR</strOld>
+    <strNow>\PEAG\ASER.FOR</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>创建快捷方式错误</strBackError>
+    <strDescrErr>没有在考生文件夹下为TURO文件夹下的READ.EXE文件创建名为“READ”的快捷方式</strDescrErr>
+    <strKey>Base_Kuaijfs</strKey>
+    <strOld>\TURO\READ.EXE</strOld>
+    <strNow>\READ.lnk</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

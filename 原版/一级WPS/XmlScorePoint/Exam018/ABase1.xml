@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下CCTVA文件夹中新建一个文件夹LEDER</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\CCTVA\LEDER</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件或文件夹重命名错误</strBackError>
+    <strDescrErr>没有将考生文件夹下HIGER\YION文件夹中的文件ARIP.BAT重命名为FAN.BAT</strDescrErr>
+    <strKey>Base_Chongmm</strKey>
+    <strOld>\HIGER\YION\ARIP.BAT</strOld>
+    <strNow>\HIGER\YION\FAN.BAT</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是 </strNew1>
+    <strNew2>否</strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下GOREST\TREE文件夹中的文件LEAF.MAP设置为只读属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\GOREST\TREE\LEAF.MAP</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下BOP\YIN文件夹中的文件FILE.WRI复制到考生文件夹下SHEET文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\BOP\YIN\FILE.WRI</strOld>
+    <strNow>\SHEET\FILE.WRI</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下XEN\FISHER文件夹中的文件夹EAT-A删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\XEN\FISHER\EAT-A</strOld>
+    <strNow />
+  </ScorePoint>
+</ArrayOfScorePoint>

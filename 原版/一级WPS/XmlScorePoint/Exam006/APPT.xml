@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第一张幻灯片的标题和文本设置“擦除”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片pic1.jpg插入到第二张标题幻灯片的右下角</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Emphasis</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将该图片的动画效果自定义为“强调/陀螺旋”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>消防安全知识培训</strNew1>
+    <strNew2>消防安全知识培训</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在最后将第一、二张幻灯片位置互换</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题和内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第五张幻灯片的版式设为“标题和内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第5张幻灯片中的表格动画效果自定义为“进入/棋盘”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>冷却灭火</strNew1>
+    <strNew2>任意</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>项目编号错误</strBackError>
+    <strDescrErr>没有为后四段列示的4张灭火方式（自“冷却灭火”开始至结束）应用编号，并向右增加一级缩进量</strDescrErr>
+    <strKey>Huandengpian_buAutoNum</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>窒息灭火</strNew1>
+    <strNew2>任意</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>项目编号错误</strBackError>
+    <strDescrErr>没有为后四段列示的4张灭火方式（自“冷却灭火”开始至结束）应用编号，并向右增加一级缩进量</strDescrErr>
+    <strKey>Huandengpian_buAutoNum</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>抑制灭火</strNew1>
+    <strNew2>任意</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>项目编号错误</strBackError>
+    <strDescrErr>没有为后四段列示的4张灭火方式（自“冷却灭火”开始至结束）应用编号，并向右增加一级缩进量</strDescrErr>
+    <strKey>Huandengpian_buAutoNum</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>7</strNew1>
+    <strNew2>7</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>删除幻灯片错误</strBackError>
+    <strDescrErr>没有将第七张幻灯片删除</strDescrErr>
+    <strKey>CheckAppointedPPTIsContainAppointedCountSlides</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

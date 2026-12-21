@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>未收取邮件</strBackError>
+    <strDescrErr>没有将邮件收取</strDescrErr>
+    <strPoint>RecepEmail_SMTP</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>xuexq@mail.neea.edu.cn</strNew1>
+    <strNew2></strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>接收邮件错误</strBackError>
+    <strDescrErr>没有接收来自xuexq@mail.neea.edu.cn的邮件</strDescrErr>
+    <strPoint>RecepEmail_Openread</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2>\ncre_kswjj\14600001\</strNew2>
+    <strNew3>shenbao.doc</strNew3>
+    <strfen>1</strfen>
+    <strBackError>保存附件错误</strBackError>
+    <strDescrErr>没有将随信发来的附件以文件名shenbao.doc保存到考生文件夹下</strDescrErr>
+    <strPoint>RecepEmail_DownAnnex</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>xuexq@mail.neea.edu.cn</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>收件人地址填写错误</strBackError>
+    <strDescrErr>没有回复该邮件</strDescrErr>
+    <strPoint>SendEmail_Address</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>工作答复</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>邮件主题编写错误</strBackError>
+    <strDescrErr>没有将回复邮件的主题编写为“工作答复”</strDescrErr>
+    <strPoint>SendEmail_Theme</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>你好，我们一定会认真审核并推荐，谢谢</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容编写为"你好，我们一定会认真审核并推荐，谢谢！"</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

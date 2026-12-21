@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在演示文稿的开始处插入一张幻灯片，版式设置为“标题幻灯片”，作为文稿的第一张幻灯片</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>我爱祖国我爱北京</strNew1>
+    <strNew2>我爱祖国我爱北京</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片标题中输入“我爱祖国我爱北京”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>我爱祖国我爱北京</strNew1>
+    <strNew2>幼圆</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题设置为幼圆</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>我爱祖国我爱北京</strNew1>
+    <strNew2>48</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题字号大小设置为48磅</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>我爱祖国我爱北京</strNew1>
+    <strNew2>True</strNew2>
+    <strNew3>加粗</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题设置为加粗</strDescrErr>
+    <strKey>Huandengpian_Zixing</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>9</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第五张幻灯片标题和文本的动画方案设置为“向内溶解”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片版式改变为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>zoom</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片的切换方式均设置为“形状”，效果选项为“盒状展开”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片“yr1.jpg”插入到第三张幻灯片的图片区中</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>10.16</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应设置图片尺寸“高度10.16厘米”、“锁定纵横比”</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>15</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应设置图片位置相对于左上角而言水平“15厘米””</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>垂直</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应设置图片位置相对于左上角而言垂直“3厘米”</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

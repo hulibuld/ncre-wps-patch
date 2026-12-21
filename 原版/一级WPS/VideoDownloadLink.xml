@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<VideoLinkList count="25">
+  <Exam1 name="exam1">
+    <Base name="第1套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=1</Base>
+    <Word name="第1套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=2</Word>
+    <Excel name="第1套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=3</Excel>
+    <PPT name="第1套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=4</PPT>
+    <Internet name="第1套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=5</Internet>
+  </Exam1>
+  <Exam2 name="exam2">
+    <Base name="第2套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=6</Base>
+    <Word name="第2套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=7</Word>
+    <Excel name="第2套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=8</Excel>
+    <PPT name="第2套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=9</PPT>
+    <Internet name="第2套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=10</Internet>
+  </Exam2>
+  <Exam3 name="exam3">
+    <Base name="第3套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=11</Base>
+    <Word name="第3套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=12</Word>
+    <Excel name="第3套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=13</Excel>
+    <PPT name="第3套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=14</PPT>
+    <Internet name="第3套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=15</Internet>
+  </Exam3>
+  <Exam4 name="exam4">
+    <Base name="第4套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=16</Base>
+    <Word name="第4套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=17</Word>
+    <Excel name="第4套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=18</Excel>
+    <PPT name="第4套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=19</PPT>
+    <Internet name="第4套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=20</Internet>
+  </Exam4>
+  <Exam5 name="exam5">
+    <Base name="第5套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=21</Base>
+    <Word name="第5套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=22</Word>
+    <Excel name="第5套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=23</Excel>
+    <PPT name="第5套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=24</PPT>
+    <Internet name="第5套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=25</Internet>
+  </Exam5>
+  <Exam6 name="exam6">
+    <Base name="第6套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=26</Base>
+    <Word name="第6套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=27</Word>
+    <Excel name="第6套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=28</Excel>
+    <PPT name="第6套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=29</PPT>
+    <Internet name="第6套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=30</Internet>
+  </Exam6>
+  <Exam7 name="exam7">
+    <Base name="第7套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=31</Base>
+    <Word name="第7套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=32</Word>
+    <Excel name="第7套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=33</Excel>
+    <PPT name="第7套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=34</PPT>
+    <Internet name="第7套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=35</Internet>
+  </Exam7>
+  <Exam8 name="exam8">
+    <Base name="第8套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=36</Base>
+    <Word name="第8套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=37</Word>
+    <Excel name="第8套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=38</Excel>
+    <PPT name="第8套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=39</PPT>
+    <Internet name="第8套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=40</Internet>
+  </Exam8>
+  <Exam9 name="exam9">
+    <Base name="第9套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=41</Base>
+    <Word name="第9套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=42</Word>
+    <Excel name="第9套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=43</Excel>
+    <PPT name="第9套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=44</PPT>
+    <Internet name="第9套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=45</Internet>
+  </Exam9>
+  <Exam10 name="exam10">
+    <Base name="第10套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=46</Base>
+    <Word name="第10套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=47</Word>
+    <Excel name="第10套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=48</Excel>
+    <PPT name="第10套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=49</PPT>
+    <Internet name="第10套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=50</Internet>
+  </Exam10>
+  <Exam11 name="exam11">
+    <Base name="第11套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=51</Base>
+    <Word name="第11套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=52</Word>
+    <Excel name="第11套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=53</Excel>
+    <PPT name="第11套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=54</PPT>
+    <Internet name="第11套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=55</Internet>
+  </Exam11>
+  <Exam12 name="exam12">
+    <Base name="第12套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=56</Base>
+    <Word name="第12套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=57</Word>
+    <Excel name="第12套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=58</Excel>
+    <PPT name="第12套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=59</PPT>
+    <Internet name="第12套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=60</Internet>
+  </Exam12>
+  <Exam13 name="exam13">
+    <Base name="第13套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=61</Base>
+    <Word name="第13套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=62</Word>
+    <Excel name="第13套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=63</Excel>
+    <PPT name="第13套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=64</PPT>
+    <Internet name="第13套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=65</Internet>
+  </Exam13>
+  <Exam14 name="exam14">
+    <Base name="第14套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=66</Base>
+    <Word name="第14套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=67</Word>
+    <Excel name="第14套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=68</Excel>
+    <PPT name="第14套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=69</PPT>
+    <Internet name="第14套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=70</Internet>
+  </Exam14>
+  <Exam15 name="exam15">
+    <Base name="第15套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=71</Base>
+    <Word name="第15套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=72</Word>
+    <Excel name="第15套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=73</Excel>
+    <PPT name="第15套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=74</PPT>
+    <Internet name="第15套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=75</Internet>
+  </Exam15>
+  <Exam16 name="exam16">
+    <Base name="第16套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=76</Base>
+    <Word name="第16套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=77</Word>
+    <Excel name="第16套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=78</Excel>
+    <PPT name="第16套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=79</PPT>
+    <Internet name="第16套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=80</Internet>
+  </Exam16>
+  <Exam17 name="exam17">
+    <Base name="第17套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=81</Base>
+    <Word name="第17套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=82</Word>
+    <Excel name="第17套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=83</Excel>
+    <PPT name="第17套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=84</PPT>
+    <Internet name="第17套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=85</Internet>
+  </Exam17>
+  <Exam18 name="exam18">
+    <Base name="第18套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=86</Base>
+    <Word name="第18套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=87</Word>
+    <Excel name="第18套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=88</Excel>
+    <PPT name="第18套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=89</PPT>
+    <Internet name="第18套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=90</Internet>
+  </Exam18>
+  <Exam19 name="exam19">
+    <Base name="第19套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=41</Base>
+    <Word name="第19套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=91</Word>
+    <Excel name="第19套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=92</Excel>
+    <PPT name="第19套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=93</PPT>
+    <Internet name="第19套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=45</Internet>
+  </Exam19>
+  <Exam20 name="exam20">
+    <Base name="第20套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=46</Base>
+    <Word name="第20套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=94</Word>
+    <Excel name="第20套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=95</Excel>
+    <PPT name="第20套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=96</PPT>
+    <Internet name="第20套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=50</Internet>
+  </Exam20>
+  <Exam21 name="exam21">
+    <Base name="第21套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=1</Base>
+    <Word name="第21套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=97</Word>
+    <Excel name="第21套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=98</Excel>
+    <PPT name="第21套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=99</PPT>
+    <Internet name="第21套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=5</Internet>
+  </Exam21>
+  <Exam22 name="exam22">
+    <Base name="第22套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=6</Base>
+    <Word name="第22套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=100</Word>
+    <Excel name="第22套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=101</Excel>
+    <PPT name="第22套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=102</PPT>
+    <Internet name="第22套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=10</Internet>
+  </Exam22>
+  <Exam23 name="exam23">
+    <Base name="第23套基本操作题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=11</Base>
+    <Word name="第23套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=103</Word>
+    <Excel name="第23套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=104</Excel>
+    <PPT name="第23套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=105</PPT>
+    <Internet name="第23套上网题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=15</Internet>
+  </Exam23>
+  <Exam24 name="exam24">
+    <Base name="第24套基本操作题.mp4"></Base>
+    <Word name="第24套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=106</Word>
+    <Excel name="第24套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=107</Excel>
+    <PPT name="第24套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=108</PPT>
+    <Internet name="第24套上网题.mp4"></Internet>
+  </Exam24>
+  <Exam25 name="exam25">
+    <Base name="第25套基本操作题.mp4"></Base>
+    <Word name="第25套WPS文字题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=109</Word>
+    <Excel name="第25套WPS表格题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=110</Excel>
+    <PPT name="第25套WPS演示题.mp4">https://www.bilibili.com/video/BV13g41177LV?p=111</PPT>
+    <Internet name="第25套上网题.mp4"></Internet>
+  </Exam25>
+</VideoLinkList>

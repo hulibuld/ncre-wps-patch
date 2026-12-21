@@ -1,0 +1,267 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>渐变</strNew1>
+    <strNew2>012D86</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景颜色错误</strBackError>
+    <strDescrErr>没有设置幻灯片背景颜色为渐变色推荐中的“深蓝-午夜蓝渐变”，应用到所有幻灯片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>渐变</strNew1>
+    <strNew2>012D86</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景颜色错误</strBackError>
+    <strDescrErr>没有设置幻灯片背景颜色为渐变色推荐中的“深蓝-午夜蓝渐变”，应用到所有幻灯片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>渐变</strNew1>
+    <strNew2>012D86</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景颜色错误</strBackError>
+    <strDescrErr>没有设置幻灯片背景颜色为渐变色推荐中的“深蓝-午夜蓝渐变”，应用到所有幻灯片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>渐变</strNew1>
+    <strNew2>90000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景透明度设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片渐变色设置为：透明度为90%，应用到所有幻灯片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>渐变</strNew1>
+    <strNew2>90000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景透明度设置错误</strBackError>
+    <strDescrErr>应将全部幻灯片渐变色设置为：透明度为90%，应用到所有幻灯片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>桅杆疏影缀浦江</strNew1>
+    <strNew2>44</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第一张幻灯片的主标题“桅杆疏影缀浦江  船艇浮动靓申城”的字体大小设置为44号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>届中国国际船艇及其技术设备展览会</strNew1>
+    <strNew2>方正舒体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第一张幻灯片的副标题“记第17届中国国际船艇及其技术设备展览会”的字体设置为：方正舒体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>SubTitle</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>届中国国际船艇及其技术设备展览会</strNew1>
+    <strNew2>24</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第一张幻灯片的副标题“记第17届中国国际船艇及其技术设备展览会”的字体设置为：24号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>据统计本届展会展位面积达</strNew1>
+    <strNew2>首行</strNew2>
+    <strNew3>1.799166</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文本首行缩进设置错误</strBackError>
+    <strDescrErr>应把第二张幻灯片的文本部分内容首行缩进2个字符</strDescrErr>
+    <strKey>Huandengpian_ZitiSpecialIndent</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>超过国内观众增长数</strNew1>
+    <strNew2>华文行楷</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第二张幻灯片的文本部分字体设置为：华文行楷</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>2</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>超过国内观众增长数</strNew1>
+    <strNew2>24</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第二张幻灯片的文本部分字号设置为：24号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第二张幻灯片文本部分进入时添加“百叶窗”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>港澳台侨委员会副主任陈明义</strNew1>
+    <strNew2>28</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片的文本部分内容字号设置为：28号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>今年的展览会推出了众多</strNew1>
+    <strNew2>首行</strNew2>
+    <strNew3>1.5169444</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本首行缩进设置错误</strBackError>
+    <strDescrErr>应把第四张幻灯片的左栏文本部分内容设置为：首行缩进2个字符</strDescrErr>
+    <strKey>Huandengpian_ZitiSpecialIndent</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>今年的展览会推出了众多</strNew1>
+    <strNew2>1.5</strNew2>
+    <strNew3>1.481666</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文本行距设置错误</strBackError>
+    <strDescrErr>应把第四张幻灯片的左栏文本部分内容设置为：行距为1.5倍</strDescrErr>
+    <strKey>GetAppointedTextParagraphParagraphSpace</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>示方式上增加了许多现场互动与</strNew1>
+    <strNew2>华文隶书</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有第四张幻灯片的左栏文本部分内容字体设置为：华文隶书</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>示方式上增加了许多现场互动与</strNew1>
+    <strNew2>20</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有第四张幻灯片的左栏文本部分内容字号设置为：20号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>13</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第四张幻灯片的左侧文本设置为：进入时添加“十字形扩展”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>10</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第四张幻灯片的右侧图片设置为：进入时添加“百叶窗”动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>谢谢</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第五张幻灯片中输入“谢谢”并</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>等于</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>谢谢</strNew1>
+    <strNew2>微软雅黑</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第五张幻灯片的“谢谢”内容字体设置为：微软雅黑</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>5</strSlider>
+    <strShape>Body</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>谢谢</strNew1>
+    <strNew2>60</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第五张幻灯片的“谢谢”内容字号设置为：60号</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

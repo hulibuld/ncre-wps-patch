@@ -1,0 +1,327 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>不忘初心牢记使命</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>母版名称错误</strBackError>
+    <strDescrErr>应将幻灯片母版的名称从“Office主题”重命名为“不忘初心牢记使命”，并对幻灯片母版进行“保护母版”</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心牢记使命</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>24</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式的标题占位符，设置字号为24</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>ctrTitle|CenteredTitle</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心牢记使命</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>accent5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应为“标题幻灯片”版式的标题设置字体颜色为“珊瑚红-着色5”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>ctrTitle|CenteredTitle</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心牢记使命</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>36</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“标题幻灯片”版式的副标题占位符设置字号为36</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>subTitle</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心牢记使命</strNew1>
+    <strNew2>标题幻灯片</strNew2>
+    <strNew3>渐变填充-番茄红</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将“标题幻灯片”版式的副标题设置文本艺术效果：“渐变填充-番茄红”</strDescrErr>
+    <strKey>Huandengpian_SlideLayoutWordArt</strKey>
+    <strSlider>3</strSlider>
+    <strShape>subTitle</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>12目录.png</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>版式背景图片设置错误</strBackError>
+    <strDescrErr>应使用考生文件夹下的“目录.png”图片作为“仅标题”版式的背景图片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心牢记使命</strNew1>
+    <strNew2>仅标题</strNew2>
+    <strNew3>C00000</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应将“仅标题”版式的标题占位符设置文字颜色为“标准色-深红”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>2</strSlider>
+    <strShape>ctrTitle|CenteredTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>编号</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片编号设置错误</strBackError>
+    <strDescrErr>应为演示文稿的所有幻灯片在右下角添加幻灯片编号</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>sldnum</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>日期</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片日期设置错误</strBackError>
+    <strDescrErr>应给第4页幻灯片设置固定日期2021-6-10</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>2021-6-10</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>应将第6张幻灯片版式更改为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>不忘初心是什么</strNew1>
+    <strNew2>横向</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片文字方向错误</strBackError>
+    <strDescrErr>应将第6张幻灯片设置文字方向为“横排”</strDescrErr>
+    <strKey>Huandengpian_TextDirection</strKey>
+    <strSlider>6</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入表格错误</strBackError>
+    <strDescrErr>应在第6张幻灯片左侧内容占位符插入一个3行1列的表格</strDescrErr>
+    <strKey>Huandengpian_InsertTable</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>不忘初心，就是不能忘记党从哪里来，这是立党之本。</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应在第6张幻灯片中把第1个文本框中的文本分别剪切粘贴到表格的第1行，确保不要有空行</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>2</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>不忘初心，就是不能忘记党的历史使命，这是固党之基。</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应在第6张幻灯片中把第2个文本框中的文本分别剪切粘贴到表格的第2行，确保不要有空行</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>不忘初心，就是不能忘记我党发展98年的宝贵经验，这是党的力量之源。</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>表格内容错误</strBackError>
+    <strDescrErr>应在第6张幻灯片中把第3个文本框中的文本剪切粘贴到表格的第3行，确保不要有空行</strDescrErr>
+    <strKey>Huandengpian_TableNeiRong</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>中度样式2-强调6</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格样式错误</strBackError>
+    <strDescrErr>应在第6张幻灯片设置表格样式为“中度样式2-强调6”</strDescrErr>
+    <strKey>Huandengpian_TableYangShi</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>立党之本</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第6张幻灯片设置第一行单元格的文本对齐方式为“居中”</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>6</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>2</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>固党之基</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第6张幻灯片设置第一行单元格的文本对齐方式为“居中”</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>6</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>3</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>力量之源</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐错误</strBackError>
+    <strDescrErr>应在第6张幻灯片设置第一行单元格的文本对齐方式为“居中”</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>6</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宣传片</strNew1>
+    <strNew2>ppaction://media</strNew2>
+    <strNew3>videoFile</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>插入视频错误</strBackError>
+    <strDescrErr>应在第6张幻灯片中将考生文件夹下的“宣传片.mp4”视频，插入到右侧内容占位符中</strDescrErr>
+    <strKey>CheckAppointedVideo</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第8张幻灯片的文本占位符设置“飞入”的进入-基本型动画</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>8</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Emphasis</strNew1>
+    <strNew2>32</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第8张幻灯片的右侧图片设置“跷跷板”的强调-温和型动画，动画播放顺序设置为：播放完文本占位符动画后图片自动播放</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>8</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wedge </strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应对演示文稿的任意幻灯片设置幻灯片切换效果为“形状”，并选择“应用到全部”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应对演示文稿的任意幻灯片设置幻灯片切换速度为“1s”</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterSpeed</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>自定义放映1</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>自定义放映设置错误</strBackError>
+    <strDescrErr>应在自定义放映中新建“自定义放映1”，包含幻灯片3-8页</strDescrErr>
+    <strKey>CheckPPTIsSetAppointedCustomShowList</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>自定义放映1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>设置放映方式错误</strBackError>
+    <strDescrErr>应在“设置放映方式”中，“放映幻灯片”选择“自定义放映1”</strDescrErr>
+    <strKey>Huandengpian_FYFangSetProjectionMode</strKey>
+    <strSlider />
+    <strShape />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>WPP.zip</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>演示文稿打包压缩错误</strBackError>
+    <strDescrErr>应将演示文稿打包成压缩文件“WPP.zip”输出到考生文件夹</strDescrErr>
+    <strKey>CheckIsExistAppointedNameFile</strKey>
+    <strSlider />
+    <strShape />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>wanglie@mail.neea.edu.cn</strNew1>
+    <strNew2>jxms@mail.neea.edu.cn</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>收件人地址填写错误</strBackError>
+    <strDescrErr>没有向wanglie@mail.neea.edu.cn发送邮件，并抄送jxms@mail.neea.edu.cn</strDescrErr>
+    <strPoint>SendEmail_Address</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>王老师：根据学校要求，请按照附件表格要求统计学院教师任课信息，并于3日内返回，谢谢</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容编写为"王老师：根据学校要求，请按照附件表格要求统计学院教师任课信息，并于3日内返回，谢谢！"</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>\ncre_kswjj\14600001\22\</strNew1>
+    <strNew2>统计.xlsx</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>插入附件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下的“统计.xlsx”文件作为附件一并发送</strDescrErr>
+    <strPoint>RecepEmail_InstAnnex</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>王列</strNew1>
+    <strNew2>wanglie@mail.neea.edu.cn</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>保存联系人错误</strBackError>
+    <strDescrErr>没有将收件人wanglie@mail.neea.edu.cn保存至通讯簿，联系人“姓名”栏填写“王列”</strDescrErr>
+    <strPoint>RecepEmail_AddressBook</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

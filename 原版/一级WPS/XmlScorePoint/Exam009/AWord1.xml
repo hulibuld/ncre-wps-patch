@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>方案</strNew1>
+    <strNew2>13</strNew2>
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>文字替换错误</strBackError>
+    <strDescrErr>没有将文中所有“方按”替换为“方案”</strDescrErr>
+    <strKey>Wenben_tihuan</strKey>
+    <strStar>1</strStar>
+    <strEnd>0</strEnd>
+    <strOld>方按</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2>假</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为黑体</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小二</strNew1>
+    <strNew2>假</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为小二号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>FF0000</strNew1>
+    <strNew2>假</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为红色</strDescrErr>
+    <strKey>Wenben_yanse</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2>假</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为居中对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>假</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为加粗</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>标题</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>假</strNew1>
+    <strNew2>黄色</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>突出显示设置错误</strBackError>
+    <strDescrErr>没有为标题文字添加黄色作为突出显示</strDescrErr>
+    <strKey>WenBen_WenziTuChu</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2>顺</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将正文文字设置为仿宋</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>顺</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将正文文字设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>多倍行距</strNew1>
+    <strNew2>1.5</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落行距设置错误</strBackError>
+    <strDescrErr>没有将正文各段落段设置为1.5倍行距</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>1</strEnd>
+    <strOld>优</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>优</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文本缩进设置错误</strBackError>
+    <strDescrErr>没有将正文文字设置各段落文本之前缩进0.5字符</strDescrErr>
+    <strKey>CheckAppointedParagraphIndentInChar</strKey>
+    <strStar>0.5</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>20.9厘米</strNew1>
+    <strNew2>28.4厘米</strNew2>
+    <strNew3>整篇文档</strNew3>
+    <strfen>1</strfen>
+    <strBackError>纸张大小设置错误</strBackError>
+    <strDescrErr>没有设置页面纸张大小为“大16开”</strDescrErr>
+    <strKey>Yemian_Zhixingk</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>隶书</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>0.7厘米</strNew3>
+    <strfen>2</strfen>
+    <strBackError>首字下沉设置错误</strBackError>
+    <strDescrErr>没有正文第一段设置首字下沉，字体为“隶书”，下沉行数“2”，距正文“7毫米”</strDescrErr>
+    <strKey>Duanluo_Shouzixch</strKey>
+    <strStar>1</strStar>
+    <strEnd>Drop</strEnd>
+    <strOld>全</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将正文各段落设置为首行缩进2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>中国社会科学院法学研究</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>6</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文字转表格设置错误</strBackError>
+    <strDescrErr>没有将文中后6行文字转换为一个6行8列的表格，文字分隔为制表符</strDescrErr>
+    <strKey>Biaoge_LieShu</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1.94厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有设置表格列宽为55磅</strDescrErr>
+    <strKey>Biaoge_Liekuan</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-1-6</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>0.7厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格行高设置错误</strBackError>
+    <strDescrErr>没有设置表格行高为固定值7毫米</strDescrErr>
+    <strKey>Biaoge_Hanggao</strKey>
+    <strStar>1-2-1</strStar>
+    <strEnd>1-6-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小五</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>没有将表格中所有单元格文字设置为小五号</strDescrErr>
+    <strKey>Biaoge_WenZhizh</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-3-3</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>靠下居中</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>没有将表格内容设置为靠下居中对齐</strDescrErr>
+    <strKey>Biaoge_DanYuanGedq</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-3-3</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格对齐设置错误</strBackError>
+    <strDescrErr>没有设置表格居中</strDescrErr>
+    <strKey>Biaoge_DuiQifs</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>210135</strNew1>
+    <strNew2 />
+    <strNew3>关联</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格内容设置错误</strBackError>
+    <strDescrErr>没有计算方案一的合计值</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strStar>1-6-2</strStar>
+    <strEnd>1-6-2</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>139733</strNew1>
+    <strNew2 />
+    <strNew3>关联</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格内容设置错误</strBackError>
+    <strDescrErr>没有计算方案二的合计值</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strStar>1-6-4</strStar>
+    <strEnd>1-6-4</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>450557</strNew1>
+    <strNew2 />
+    <strNew3>关联</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格内容设置错误</strBackError>
+    <strDescrErr>没有计算方案三的合计值</strDescrErr>
+    <strKey>Biaoge_wenzi</strKey>
+    <strStar>1-6-6</strStar>
+    <strEnd>1-6-6</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,315 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3></strNew3>
+    <strfen>1</strfen>
+    <strBackError>占位符删除设置错误</strBackError>
+    <strDescrErr>应删除“两栏内容”版式的标题占位符</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderDoesExist</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>楷体</strNew3>
+    <strfen>1</strfen>
+    <strBackError>版式文字字体设置错误</strBackError>
+    <strDescrErr>应将“两栏内容”版式中的内容占位符设置字体为：楷体</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>27</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字字号设置错误</strBackError>
+    <strDescrErr>应将“两栏内容”版式中的内容占位符设置为字号27</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFontSize</strKey>
+    <strSlider>1</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符大小设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中的内容占位符宽度为16厘米</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderSizW</strKey>
+    <strSlider>3</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>14.5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符大小设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中的内容占位符高度为“14.5厘米”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderSizH</strKey>
+    <strSlider>3</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3></strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符位置设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中的内容占位符相对于幻灯片“垂直居中”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderVerticallyCenter</strKey>
+    <strSlider>3</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>0.5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符水平位置设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中的左内容占位符相对于左上角，水平位置为0.5cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftPosition</strKey>
+    <strSlider>3</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>17.2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>占位符水平位置设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中的右内容占位符相对于左上角，水平位置为17.2cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartPlaceholderLeftPosition</strKey>
+    <strSlider>3</strSlider>
+    <strShape>内容</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3>19.05</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>直线大小设置错误</strBackError>
+    <strDescrErr>应为“两栏内容”版式中添加一条垂直线，长为19.05cm</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartConnectionShapeSizH</strKey>
+    <strSlider>3</strSlider>
+    <strShape>直接连接符</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3></strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>直线位置设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中添加的垂直线的相对于幻灯片水平居中</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartConnecShapeHorizCenter</strKey>
+    <strSlider>3</strSlider>
+    <strShape>直接连接符</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Office 主题</strNew1>
+    <strNew2>两栏内容</strNew2>
+    <strNew3></strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>直线位置设置错误</strBackError>
+    <strDescrErr>应设置“两栏内容”版式中添加的垂直线的相对于幻灯片靠上对齐</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartConnecShapeVertiCenter</strKey>
+    <strSlider>3</strSlider>
+    <strShape>直接连接符</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>飘柳</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片背景设置错误</strBackError>
+    <strDescrErr>应全部幻灯片设置背景为“飘柳”图片，放置方式为拉伸</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>60000</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>背景透明度设置错误</strBackError>
+    <strDescrErr>应设置“飘柳”图片背景为：透明度为60%</strDescrErr>
+    <strKey>Huandengpian_WLTCBJTransparency</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>空白</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第9页幻灯片的版式修改为“空白”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>谢谢鉴赏</strNew1>
+    <strNew2>图案填充-50%，轮廓-着色1，清晰阴影-着色1</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有在第9页幻灯片中插入样式为“图案填充-50%，轮廓-着色1，清晰阴影-着色1”的艺术字“谢谢鉴赏”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第3张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第4张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第5张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第6张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>6</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第7张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>7</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>27</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为第8张幻灯片设置动画为“颜色打字机”，开始为“之后”，速度为“非常快”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>8</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>内容|内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>动画顺序设置错误</strBackError>
+    <strDescrErr>应设置动画顺序为先左内容占位符，后右内容占位符</strDescrErr>
+    <strKey>Huandengpian_Bofang</strKey>
+    <strSlider>7</strSlider>
+    <strShape>0</strShape>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wheel</strNew1>
+    <strNew2>spokes="4</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为所有的幻灯片添加“轮辐”切换效果，效果选项为“4根”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>10</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换速度设置错误</strBackError>
+    <strDescrErr>应设置所有幻灯片自动换片时间为10秒</strDescrErr>
+    <strKey>CheckEverySlidePartAdvanceAfterTime</strKey>
+    <strSlider>8</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>唐诗中的春天</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第1张幻灯片的标题设置超链接，单击时链接到第3张幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Kiosk</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片放映方式设置错误</strBackError>
+    <strDescrErr>应设置幻灯片放映类型为“展台自动循环放映（全屏幕）”</strDescrErr>
+    <strKey>Huandengpian_FYFangS</strKey>
+    <strSlider />
+    <strShape />
+    <strOld />
+  </ScorePoint>
+</ArrayOfScorePoint>

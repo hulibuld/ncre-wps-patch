@@ -1,0 +1,387 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>28.57</strNew1>
+    <strNew2>19.05</strNew2>
+    <strNew3>35mm</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片大小错误</strBackError>
+    <strDescrErr>没有设置幻灯片大小为“35毫米幻灯片”，并“确保适合”</strDescrErr>
+    <strKey>CheckAppointedPresentationFormat</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在第一张幻灯片前插入一张版式为“标题幻灯片”的新幻灯片</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>神奇的章鱼保罗</strNew1>
+    <strNew2>神奇的章鱼保罗</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有为第1张幻灯片主标题输入“神奇的章鱼保罗”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>神奇的章鱼保罗</strNew1>
+    <strNew2>黑体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片主标题字体为黑体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>神奇的章鱼保罗</strNew1>
+    <strNew2>48</strNew2>
+    <strNew3>标题</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片主标题为48磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>神奇的章鱼保罗</strNew1>
+    <strNew2>蓝色</strNew2>
+    <strNew3 />
+    <strfen>0.2</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片主标题为蓝色（标准色）</strDescrErr>
+    <strKey>Huandengpian_Wenzys</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>8次预测全部正确</strNew1>
+    <strNew2>8次预测全部正确</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有为第1张幻灯片副标题输入“8次预测全部正确”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>次预测全部正确</strNew1>
+    <strNew2>宋体</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>0.3</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片副标题字体为宋体</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>次预测全部正确</strNew1>
+    <strNew2>32</strNew2>
+    <strNew3 />
+    <strfen>0.2</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片副标题为32磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>次预测全部正确</strNew1>
+    <strNew2>红色</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片副标题为红色（标准色）</strDescrErr>
+    <strKey>Huandengpian_Wenzys</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片与标题</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第二张幻灯片的版式调整为“图片与标题”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>西班牙队夺冠</strNew1>
+    <strNew2>西班牙队夺冠</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有为第2张幻灯片标题为“西班牙队夺冠”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片文件“图片1.png”插入到左侧的内容区</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应设置图片高度设置为“8厘米”</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>宽度</strNew1>
+    <strNew2>10</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应设置图片宽度设置为“10厘米”</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>水平</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片位置设置错误</strBackError>
+    <strDescrErr>应设置图片水平位置为“3厘米”（相对于左上角）</strDescrErr>
+    <strKey>CheckAppointedPictureLocation</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为图片设置动画“进入/盒状”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>18</strNew2>
+    <strNew3>12</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为文本设置动画“进入/阶梯状”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片版式调整为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>又一次被它猜中了。2010年世界杯</strNew1>
+    <strNew2>2010年世界杯</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有将文本区的第二段文字移至标题区域</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>拆分</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>2010年世界杯</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>内容对齐错误</strBackError>
+    <strDescrErr>没有将第3张幻灯片标题内容居中对齐</strDescrErr>
+    <strKey>Huandengpian_ZitiDuiqfs</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片文件“图片2.png”插入到幻灯片右侧的内容区</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>高度</strNew1>
+    <strNew2>7.2</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>应设置图片高度设置为“7.2厘米”，且“锁定纵横比”</strDescrErr>
+    <strKey>CheckAppointedPictureSize</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>16</strNew2>
+    <strNew3>21</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将幻灯片中的文本动画设置为“进入/劈裂”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应为图片动画设置为“进入/飞入”、方向为“自右侧”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>空白</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第四张幻灯片的版式改为“空白”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>任意</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格样式错误</strBackError>
+    <strDescrErr>没有为第4张幻灯片的表格设置任意样式</strDescrErr>
+    <strKey>Huandengpian_TableYangShi</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格内容对齐错误</strBackError>
+    <strDescrErr>没有设置所有单元格对齐方式为居中对齐</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>9</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格内容对齐错误</strBackError>
+    <strDescrErr>没有设置所有单元格对齐方式为居中对齐</strDescrErr>
+    <strKey>Huandengpian_TableAlignment</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Center</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>pull</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应全部幻灯片切换效果设置为从左下“抽出”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>pull</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应全部幻灯片切换效果设置为从左下“抽出”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

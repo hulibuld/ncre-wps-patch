@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.html</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有浏览“李白”页面</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\LIBAI.jpg</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存图片名称错误</strBackError>
+    <strDescrErr>没有将页面中“李白”的图片保存到考生文件夹下，命名为“LIBAI.jpg”</strDescrErr>
+    <strPoint>WebPage_SaveCotePic</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\LBDBZ.txt</strNew1>
+    <strNew2>蜀道难</strNew2>
+    <strNew3>黄河之水天上来</strNew3>
+    <strfen>2</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有查找“代表作”的页面内容并将它以文本文件的格式保存到考生文件夹下，命名为“LBDBZ.txt”</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

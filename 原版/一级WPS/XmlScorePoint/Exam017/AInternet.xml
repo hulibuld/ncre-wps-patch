@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>HTTP://LOCALHOST/index.htm</strNew1>
+    <strNew2></strNew2>
+    <strNew3></strNew3>
+    <strfen>2</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有打开模拟网站“HTTP://LOCALHOST/index.htm”</strDescrErr>
+    <strPoint>WebPage_Brows</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Internet_ScorePoint">
+    <strNew1>\baoming.docx</strNew1>
+    <strNew2>登陆优酷网或下载优酷拍客客户端</strNew2>
+    <strNew3>大脑你最牛</strNew3>
+    <strfen>3</strfen>
+    <strBackError>保存网页错误</strBackError>
+    <strDescrErr>没有将报名方式的内容作为Word文档的内容，并将此Word文档保存到考生文件夹下</strDescrErr>
+    <strPoint>WebPage_SaveContent</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

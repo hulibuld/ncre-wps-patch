@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题幻灯片</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入幻灯片错误</strBackError>
+    <strDescrErr>没有在演示文稿的开始处插入一张幻灯片，版式设置为“标题幻灯片”，作为文稿的第一张幻灯片</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>美国亿万富翁筹划私人火星游</strNew1>
+    <strNew2>美国亿万富翁筹划私人火星游</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第1张幻灯片标题中输入“美国亿万富翁筹划私人火星游”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>美国亿万富翁筹划私人火星游</strNew1>
+    <strNew2>华文琥珀</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题设置为华文琥珀</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>美国亿万富翁筹划私人火星游</strNew1>
+    <strNew2>40</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题字号大小设置为40磅</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>美国亿万富翁筹划私人火星游</strNew1>
+    <strNew2>True</strNew2>
+    <strNew3>加粗</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将第1张幻灯片的标题设置为加粗</strDescrErr>
+    <strKey>Huandengpian_Zixing</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>美国亿万富翁筹划私人火星游</strNew1>
+    <strNew2>RGB(255000000)</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片标题为红色（自定义颜色：红255、绿0、蓝0）</strDescrErr>
+    <strKey>Huandengpian_Wenzys</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>两栏内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第4张幻灯片版式改变为“两栏内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>火星属于类地行星</strNew1>
+    <strNew2>隶书</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将第4张幻灯片的文本设置为隶书</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>4</strSlider>
+    <strShape>Book</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>火星属于类地行星</strNew1>
+    <strNew2>24</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将第4张幻灯片的文本字号大小设置为24磅</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片“火星.jpg”插入到第四张幻灯片中的图片位置</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>4</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>2</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应第三张幻灯片文本部分的动画效果自定义为“进入/飞入”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>3</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>checker</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应全部幻灯片的切换方式均设置为“棋盘”，效果选项为“横向”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>checker</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应全部幻灯片的切换方式均设置为“棋盘”，效果选项为“横向”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>checker</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应全部幻灯片的切换方式均设置为“棋盘”，效果选项为“横向”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>主题样式1-强调5</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>表格样式错误</strBackError>
+    <strDescrErr>没有将第七张幻灯片的表格样式设置为“主题样式1-强调5”</strDescrErr>
+    <strKey>Huandengpian_TableYangShi</strKey>
+    <strSlider>7</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>太空发射系统</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第二张幻灯片中的“太空发射系统”添加链接到第6张幻灯片的超链接</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />0
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>探测记录</strNew1>
+    <strNew2>7</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为第二张幻灯片中的“探测记录”添加链接到第7张幻灯片的超链接</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />0
+    <strOld>0</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

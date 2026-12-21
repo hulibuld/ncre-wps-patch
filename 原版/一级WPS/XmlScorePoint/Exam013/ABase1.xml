@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下LI\QIAN文件夹中的文件夹YANG复制到考生文件夹下WANG文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\LI\QIAN\YANG</strOld>
+    <strNow>\WANG\YANG</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是 </strNew1>
+    <strNew2>否</strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下TIAN文件夹中的文件ARJ.EXP设置成只读属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\TIAN\ARJ.EXP</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下ZHAO文件夹中建立一个名为GIRL的新文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\ZHAO\GIRL</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件移动错误</strBackError>
+    <strDescrErr>没有将考生文件夹下SHEN\KANG文件夹中的文件BIAN.ARJ移动到考生文件夹下HAN文件夹中，并改名为QULIU.ARJ</strDescrErr>
+    <strKey>Base_Yid</strKey>
+    <strOld>\SHEN\KANG\BIAN.ARJ</strOld>
+    <strNow>\HAN\QULIU.ARJ</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下FANG文件夹删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\FANG</strOld>
+    <strNow />
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>未收取邮件</strBackError>
+    <strDescrErr>没有将邮件收取</strDescrErr>
+    <strPoint>RecepEmail_SMTP</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>zhaoyu@ncre.com</strNew1>
+    <strNew2>生日快乐</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>接收邮件错误</strBackError>
+    <strDescrErr>没有接收并阅读来自朋友小赵的邮件(zhaoyu@ncre.com)，主题为：“生日快乐”</strDescrErr>
+    <strPoint>RecepEmail_Openread</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>是</strNew1>
+    <strNew2>\ncre_kswjj\14600001\</strNew2>
+    <strNew3>生日贺卡.jpg</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>保存附件错误</strBackError>
+    <strDescrErr>没有将邮件中的附件“生日贺卡.jpg”保存到考生文件夹下</strDescrErr>
+    <strPoint>RecepEmail_DownAnnex</strPoint>
+  </ScorePoint>
+  <ScorePoint xsi:type="Outlook_ScorePoint">
+    <strNew1>贺卡已收到，谢谢你的祝福，也祝你天天幸福快乐</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1.5</strfen>
+    <strBackError>邮件内容编写错误</strBackError>
+    <strDescrErr>没有将邮件内容设置为“贺卡已收到，谢谢你的祝福，也祝你天天幸福快乐！”</strDescrErr>
+    <strPoint>SendEmail_Content</strPoint>
+  </ScorePoint>
+</ArrayOfScorePoint>

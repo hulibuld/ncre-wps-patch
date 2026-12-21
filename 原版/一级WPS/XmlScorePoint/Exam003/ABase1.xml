@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下的MICRO文件夹中的文件SAK.PAS删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\MICRO\SAK.PAS</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下POP\PUT文件夹中建立一个名为HUM的新文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\POP\PUT\HUM</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下COON\FEW文件夹中的文件RAD.FOR复制到考生文件夹下ZUM文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\COON\FEW\RAD.FOR</strOld>
+    <strNow>\ZUM\RAD.FOR</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>是 </strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下UEM文件夹中的文件MACRO.NEW设置成隐藏和只读属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\UEM\MACRO.NEW</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件移动错误</strBackError>
+    <strDescrErr>没有将考生文件夹下MEP文件夹中的文件PGUP.FIP移动到考生文件夹下QEEN文件夹中，并改名为NEPA.JEP</strDescrErr>
+    <strKey>Base_Yid</strKey>
+    <strOld>\MEP\PGUP.FIP</strOld>
+    <strNow>\QEEN\NEPA.JEP</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,243 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>病毒防护</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>母版名称错误</strBackError>
+    <strDescrErr>应进入将幻灯片母版，将母版名称从“Office主题”重命名为“病毒防护”</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>病毒防护</strNew1>
+    <strNew2>节标题</strNew2>
+    <strNew3>00B0F0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应为“节标题”版式的标题设置文字颜色为“标准色-浅蓝”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatColor</strKey>
+    <strSlider>1</strSlider>
+    <strShape>CenteredTitle|ctrTitle|Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>病毒防护</strNew1>
+    <strNew2>节标题</strNew2>
+    <strNew3>黑体^Times New Roman</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字颜色设置错误</strBackError>
+    <strDescrErr>应为“节标题”版式的标题设置中文字体为“黑体”、西文字体为“Times New Roman”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatFont</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>病毒防护</strNew1>
+    <strNew2>节标题</strNew2>
+    <strNew3>b="1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>版式文字加粗设置错误</strBackError>
+    <strDescrErr>应为“节标题”版式的标题设置字形为“加粗”</strDescrErr>
+    <strKey>CheckAppointedSlideMasterPartThemeBySlidePartformatBold</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>11目录页.png</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>背景图片设置错误</strBackError>
+    <strDescrErr>应使用考生文件夹下“目录页.png”图片，作为第2页目录幻灯片的背景图片</strDescrErr>
+    <strKey>Huandengpian_WLTCBJ</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>流感病毒是什么</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为“流感病毒是什么”目录项的文本内容超链接第3页幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>感染流感病毒后的症状</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为“感染流感病毒后的症状”目录项的文本内容超链接第5页幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>如何预防流感病毒的感染</strNew1>
+    <strNew2>7</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为“如何预防流感病毒的感染”目录项的文本内容超链接第7页幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>编号</strNew2>
+    <strNew3>显示</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片编号设置错误</strBackError>
+    <strDescrErr>应为除了标题幻灯片外，给其他幻灯片在右下角显示幻灯片编号</strDescrErr>
+    <strKey>CheckAppointedSlidePartFrameIsContainAppointedText</strKey>
+    <strSlider>4</strSlider>
+    <strShape>sldnum</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>4</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第4张幻灯片对右侧图片设置“进入-基本型”动画“盒状”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Emphasis</strNew1>
+    <strNew2>18</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第4张幻灯片对文本设置“强调-细微型”动画“添加下划线”，动画文本由“按字母”修改为“整批发送”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>4</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>标题和内容</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>应将第6张幻灯片版式更改为“标题和内容”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>感染流感病毒后的症状</strNew1>
+    <strNew2 />
+    <strNew3>内容</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第6张幻灯片的标题占位符中输入标题“感染流感病毒后的症状”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>6</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>感染流感病毒后的症状</strNew1>
+    <strNew2>填充-亮天蓝色，着色2，轮廓-着色2</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将第6张幻灯片的标题设置文本艺术字效果：“填充-亮天蓝色，着色2，轮廓-着色2”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>乏力</strNew1>
+    <strNew2>酸痛</strNew2>
+    <strNew3>内容占位符</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第6张幻灯片中把原文本框中的六段内容“乏力、高热……”全部剪切粘贴到文本占位符</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>6</strSlider>
+    <strShape>0</strShape>
+    <strOld>均包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>寒</strNew1>
+    <strNew2>渐变填充-亮石板灰</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>艺术字设置错误</strBackError>
+    <strDescrErr>没有将第6张幻灯片的标题设置文本艺术字效果：“渐变填充-亮石板灰”</strDescrErr>
+    <strKey>Huandengpian_WordArt</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>音乐</strNew1>
+    <strNew2>6</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>背景音乐设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹中的“音乐.mp3”作为背景音乐，嵌入到当前幻灯片而非第一页幻灯片</strDescrErr>
+    <strKey>CheckAppointedSlidePartAudioName</strKey>
+    <strSlider>6</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wheel</strNew1>
+    <strNew2>chimes.wav</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为演示文稿中的幻灯片2-9页置幻灯片切换效果为“轮辐”，切换声音为“风铃”，并选择“播放下一段声音前一直循环”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>wheel</strNew1>
+    <strNew2>chimes.wav</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应为演示文稿中的幻灯片2-9页置幻灯片切换效果为“轮辐”，切换声音为“风铃”，并选择“播放下一段声音前一直循环”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1 />
+    <strNew2>Kiosk</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片放映方式设置错误</strBackError>
+    <strDescrErr>应在设置放映方式中，将文档的“放映类型”修改为“展台自动循环放映（全屏幕）”</strDescrErr>
+    <strKey>Huandengpian_FYFangS</strKey>
+    <strSlider>9</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

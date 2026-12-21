@@ -1,0 +1,351 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>隶书</strNew1>
+    <strNew2>窟</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为隶书</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小二</strNew1>
+    <strNew2>高</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为小二号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>煌</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为加粗</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>标题</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2>莫</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为居中对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段前</strNew1>
+    <strNew2>0.5行</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将标题段前间距设置为：0.5行</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>敦</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段后</strNew1>
+    <strNew2>0.5行</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将标题段后间距设置为：0.5行</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>煌</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2>槃</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将正文各段文字设置为：仿宋</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>怪</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将正文各段文字设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2>鼎</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将正文各段文字设置为：仿宋</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小四</strNew1>
+    <strNew2>科</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将正文各段文字设置为小四号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将正文各段落设置为：首行缩进、2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>隋至西夏的尊像画</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1.5倍行距</strNew1>
+    <strNew2>18</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落行距设置错误</strBackError>
+    <strDescrErr>没有将正文各段落段行距设置为：1.5倍行距</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>0</strEnd>
+    <strOld>幰</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有将正文各段落设置为：首行缩进、2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>从中国绘画美术的门类角度看</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1.5倍行距</strNew1>
+    <strNew2>18</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>段落行距设置错误</strBackError>
+    <strDescrErr>没有将正文各段落段行距设置为：1.5倍行距</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>0</strEnd>
+    <strOld>燕</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>敦煌</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将正文中所有的“敦煌”一词“加粗”显示</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>Normal</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>敦煌</strNew2>
+    <strNew3>3</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将正文中所有的“敦煌”一词“加粗”显示</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>Normal</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>敦煌</strNew2>
+    <strNew3>6</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将正文中所有的“敦煌”一词“加粗”显示</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>Normal</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>FF0000</strNew1>
+    <strNew2>敦煌</strNew2>
+    <strNew3>4</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有将正文中所有的“敦煌”一词字体颜色设置为：标准红色</strDescrErr>
+    <strKey>Wenben_yanse</strKey>
+    <strStar>2</strStar>
+    <strEnd>3</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>FF0000</strNew1>
+    <strNew2>敦煌</strNew2>
+    <strNew3>5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有将正文中所有的“敦煌”一词字体颜色设置为：标准红色</strDescrErr>
+    <strKey>Wenben_yanse</strKey>
+    <strStar>4</strStar>
+    <strEnd>6</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>历</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>白色，背景1，深色15%</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文字底纹颜色设置错误</strBackError>
+    <strDescrErr>没有为文中“蓝色、加粗”显示的“历史价值”设置底纹“白色,背景1,深色15%”</strDescrErr>
+    <strKey>Wenben_diwenys</strKey>
+    <strStar>D7D7D7</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>艺</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>白色，背景1，深色15%</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文字底纹颜色设置错误</strBackError>
+    <strDescrErr>没有为文中“蓝色、加粗”显示的“艺术价值”设置底纹“白色,背景1,深色15%”</strDescrErr>
+    <strKey>Wenben_diwenys</strKey>
+    <strStar>D7D7D7</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>科</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>白色，背景1，深色15%</strNew3>
+    <strfen>1</strfen>
+    <strBackError>文字底纹颜色设置错误</strBackError>
+    <strDescrErr>没有为文中“蓝色、加粗”显示的“科技价值”设置底纹“白色,背景1,深色15%”</strDescrErr>
+    <strKey>Wenben_diwenys</strKey>
+    <strStar>D7D7D7</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面上边距</strNew1>
+    <strNew2>2.8厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的上页边距设置为2.8厘米（28毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面下边距</strNew1>
+    <strNew2>2.8厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的下页边距设置为2.8厘米（28毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面左边距</strNew1>
+    <strNew2>3厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的左页边距设置为3厘米（30毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面右边距</strNew1>
+    <strNew2>3厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的右页边距设置为3厘米（30毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>2.25磅</strNew1>
+    <strNew2>绿色</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>页面边框设置错误</strBackError>
+    <strDescrErr>没有将页面边框为“宽度2.25磅，颜色为标准绿色”的实线</strDescrErr>
+    <strKey>Yemian_BianKuan</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>285窟</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>图片水印设置错误</strBackError>
+    <strDescrErr>没有以“图片水印”作为页面的背景。“图片水印”所使用的图片为“285窟.jpg”，且缩放200%，其余参数取默认值</strDescrErr>
+    <strKey>Yemian_ShuiYing</strKey>
+    <strStar>12839700</strStar>
+    <strEnd>9029065</strEnd>
+    <strOld>图片</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>底端居右</strNew1>
+    <strNew2>第1页</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入页码设置错误</strBackError>
+    <strDescrErr>没有在“底端居右”位置插入页码，且页码样式为“第1页”</strDescrErr>
+    <strKey>Yemian_FootePosition</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>First|Even|Default</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

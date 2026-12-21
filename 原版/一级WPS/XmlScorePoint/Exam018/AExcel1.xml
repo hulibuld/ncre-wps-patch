@@ -1,0 +1,328 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>H3|H4|H32|H100</strNew1>
+    <strNew2>0.00</strNew2>
+    <strNew3>#,##0.00</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将“销售金额”列的数值格式设置为保留2位小数</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>#,##0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>H3|H4|H32|H100</strNew1>
+    <strNew2>0.00</strNew2>
+    <strNew3>#,##0.00</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格格式设置错误</strBackError>
+    <strDescrErr>应将A列“销售日期”的格式设置为“3月7日”类型</strDescrErr>
+    <strKey>CheckAppointedCellArrayNumberingFormat</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>#,##0.00</strStart>
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将数据区域（A2:H191）的字体设置为：仿宋</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>A2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>16</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将数据区域（A2:H191）的字号设置为：16号字</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>B20</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>仿宋</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将数据区域（A2:H191）的字体设置为：仿宋</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>E100</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>16</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将数据区域（A2:H191）的字号设置为：16号字</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>H191</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>22</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应将A:H列的列宽设置为“最适合的列宽”</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>4</strNew1>
+    <strNew2>18.38</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>列宽设置错误</strBackError>
+    <strDescrErr>应将A:H列的列宽设置为“最适合的列宽”</strDescrErr>
+    <strKey>CheckAppointedRangeRowWidth</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>A2|A6|A8|A10|A18|A26</strNew1>
+    <strNew2>Left</strNew2>
+    <strNew3>double</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应为数据区域（A2:H191）设置边框线，其外框线为双线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>F2|F6|F8|F10|F18|F26</strNew1>
+    <strNew2>Right</strNew2>
+    <strNew3>thin</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格边框设置错误</strBackError>
+    <strDescrErr>应为数据区域（A2:H191）设置边框线，内框线为细实线</strDescrErr>
+    <strKey>CheckAppointedRangeCellIsSetAppointedKindBorder</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将标题行设置为：水平居中对齐</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>A2</strStart>
+    <strEnd>A2</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>Center</strNew1>
+    <strNew2>Center</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格合并错误</strBackError>
+    <strDescrErr>应将标题行设置为：水平居中对齐</strDescrErr>
+    <strKey>Danyuange_Heb</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>H2</strStart>
+   <strEnd>H2</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>C2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>True</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>单元格字形设置错误</strBackError>
+    <strDescrErr>应将标题行设置为：加粗</strDescrErr>
+    <strKey>CheckAppointedCellFontBold</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>G2</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>1:8</strNew2>
+    <strNew3>Center</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格对齐设置错误</strBackError>
+    <strDescrErr>应将A1单元格中的表格名称“2021年9月份销售明细表”居于表格中央</strDescrErr>
+    <strKey>CheckAppointedCellAcrossColumnMerge</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>A1</strStart>
+    <strEnd>H1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>楷体</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字体设置错误</strBackError>
+    <strDescrErr>应将A1单元格的字体设置为：楷体</strDescrErr>
+    <strKey>Danyuange_Zit</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>20</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>单元格字号设置错误</strBackError>
+    <strDescrErr>应将A1单元格的字号设置为：20号字</strDescrErr>
+    <strKey>Danyuange_Zih</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>A1</strStart>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>26.25</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1</strfen>
+    <strBackError>单元格行高设置错误</strBackError>
+    <strDescrErr>应将第1行的行高设置为“最适合的行高”</strDescrErr>
+    <strKey>CheckAppointedRangeRowHeight</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellis</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>蓝色</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将“销售数量”在100以上（含100）的所有数值显示为：蓝色</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>100</strStart>
+    <strEnd>G3:G191</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>containstext|cellis</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3>加粗</strNew3>
+    <strfen>1</strfen>
+    <strBackError>条件格式设置算错误</strBackError>
+    <strDescrErr>应将“销售数量”在100以上（含100）的所有数值显示为：粗体</strDescrErr>
+    <strKey>Biaoge_CondiFormatIconSets</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart>100</strStart>
+    <strEnd>G3:G191</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>78|79|80|81|82|83|84</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>打印宽度设置错误</strBackError>
+    <strDescrErr>应设置“页面”，将其调整为“将所有列打印在一页”</strDescrErr>
+    <strKey>CheckAppointedWorkSheetPartPageSetupIsSetFitToHeight</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>_xlnm.Print_Titles</strNew1>
+    <strNew2>!$1:$2</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>打印标题行设置错误</strBackError>
+    <strDescrErr>应设置每一页都需要打印的“顶端标题行”为表格名称和标题行内容</strDescrErr>
+    <strKey>CheckAppointedWorksheetPartIsSetPrintTitles</strKey>
+    <strSheet>销售数据</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>ColumnFields</strNew1>
+    <strNew2>部门</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在“透视表”的工作表，利用数据透视表统计“各部门、不同商品的销售数量总计值”，“列”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>透视表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>RowFields</strNew1>
+    <strNew2>商品名称</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在“透视表”的工作表，利用数据透视表统计“各部门、不同商品的销售数量总计值”，“行”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>透视表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Excel_ScorePoint">
+    <strNew1>DataFields</strNew1>
+    <strNew2>销售数量</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>数据透视表创建错误</strBackError>
+    <strDescrErr>应在“透视表”的工作表，利用数据透视表统计“各部门、不同商品的销售数量总计值”，“值”设置错误</strDescrErr>
+    <strKey>CheckAppointedSheetPivotTableDefinitionFieldsName</strKey>
+    <strSheet>透视表</strSheet>
+    <strStart />
+    <strEnd />
+    <strOld>6</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

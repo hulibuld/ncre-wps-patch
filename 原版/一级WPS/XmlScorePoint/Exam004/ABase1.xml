@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>否</strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下KEEN文件夹设置成隐藏属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\KEEN</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件移动错误</strBackError>
+    <strDescrErr>没有将考生文件夹下QEEN文件夹移动到考生文件夹下NEAR文件夹中，并改名为SUNE</strDescrErr>
+    <strKey>Base_Yid</strKey>
+    <strOld>\QEEN</strOld>
+    <strNow>\NEAR\SUNE</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下DEER\DAIR文件夹中的文件TOUR.PAS复制到考生文件夹下CRY\SUMMER文件夹中</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\DEER\DAIR\TOUR.PAS</strOld>
+    <strNow>\CRY\SUMMER\TOUR.PAS</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下的CREAM文件夹中的SOUP文件夹删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\CREAM\SOUP</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下建立一个名为TESE的文件夹</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\TESE</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>

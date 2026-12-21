@@ -1,0 +1,579 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>程序员</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>文字替换错误</strBackError>
+    <strDescrErr>没有将文中所有的错词“程序源”替换为“程序员”</strDescrErr>
+    <strKey>Wenben_tihuan</strKey>
+    <strStar>1</strStar>
+    <strEnd>0</strEnd>
+    <strOld>程序源</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>横向</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>纸张方向设置错误</strBackError>
+    <strDescrErr>没有设置纸张方向为横向</strDescrErr>
+    <strKey>Yemian_Zhixinfx</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>21厘米|29.7厘米</strNew1>
+    <strNew2>29.7厘米|21厘米</strNew2>
+    <strNew3>整篇文档</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>纸张大小设置错误</strBackError>
+    <strDescrErr>没有设置页面纸张大小为“A4”</strDescrErr>
+    <strKey>Yemian_Zhixingk</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面上边距</strNew1>
+    <strNew2>2.5厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的上页边距设置为2.5厘米（25毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面下边距</strNew1>
+    <strNew2>2.5厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的下页边距设置为2.5厘米（25毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面左边距</strNew1>
+    <strNew2>3厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的左页边距设置为3厘米（30毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>页面右边距</strNew1>
+    <strNew2>3厘米</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页边距设置错误</strBackError>
+    <strDescrErr>没有将页面的右页边距设置为3厘米（30毫米）</strDescrErr>
+    <strKey>Yemian_bianju</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>白色，背景1，深色5%</strNew1>
+    <strNew2>颜色</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>页面颜色设置错误</strBackError>
+    <strDescrErr>没有设置页面背景颜色为“白色，背景1，深色5%”</strDescrErr>
+    <strKey>Yemian_YMYanSe</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>员</strNew1>
+    <strNew2>1</strNew2>
+    <strNew3>填充-黑色，文本1，阴影</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>艺术字效果设置错误</strBackError>
+    <strDescrErr>应为标题内容添加“文字效果”中的“填充-黑色，文本1，阴影”艺术字效果”</strDescrErr>
+    <strKey>CheckAppointedTextPresetWrap</strKey>
+    <strStar/>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>微软雅黑</strNew1>
+    <strNew2>员</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有将标题文字字体设置为：微软雅黑</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar/>
+    <strEnd>EastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>小一</strNew1>
+    <strNew2>员</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有将标题文字字号设置为：小一号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>加粗</strNew1>
+    <strNew2>员</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字形设置错误</strBackError>
+    <strDescrErr>没有将标题文字字形设置为：加粗</strDescrErr>
+    <strKey>Wenben_Cuti</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>Normal</strEnd>
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>员</strNew1>
+    <strNew2>1|2</strNew2>
+    <strNew3>加宽</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字符间距设置错误</strBackError>
+    <strDescrErr>没有将标题字符间距为“加宽”、值为：0.05厘米</strDescrErr>
+    <strKey>Wenben_Wenzijianju</strKey>
+    <strStar>0.05</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>居中</strNew1>
+    <strNew2>员</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有将标题文字设置为居中对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>段后</strNew1>
+    <strNew2>10磅</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段间距设置错误</strBackError>
+    <strDescrErr>没有将标题段文字段前间距为0磅，段后间距10磅</strDescrErr>
+    <strKey>Duanluo_duanjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd />
+    <strOld>员</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>茶</strNew1>
+    <strNew2>反向双箭头</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>项目符号错误</strBackError>
+    <strDescrErr>没有为正文2-4段落添加自定义项目符号“«”（字体为Arial）</strDescrErr>
+    <strKey>Duanluo_xianmufh</strKey>
+    <strStar />
+    <strEnd>«</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>牌</strNew1>
+    <strNew2>反向双箭头</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>项目符号错误</strBackError>
+    <strDescrErr>没有为正文2-4段落添加自定义项目符号“«”（字体为Arial）</strDescrErr>
+    <strKey>Duanluo_xianmufh</strKey>
+    <strStar />
+    <strEnd>«</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2>拿</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落字体设置为：中文字体为：黑体，西文字体为：Arial</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar>Arial</strStar>
+    <strEnd>AsciiEastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>五号</strNew1>
+    <strNew2>拿</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落文字字号设置为：五号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>黑体</strNew1>
+    <strNew2>附</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落字体设置为：中文字体为：黑体，西文字体为：Arial</strDescrErr>
+    <strKey>Wenben_Zhiti</strKey>
+    <strStar>Arial</strStar>
+    <strEnd>AsciiEastAsia</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>五号</strNew1>
+    <strNew2>附</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落文字字号设置为：五号</strDescrErr>
+    <strKey>Wenben_zihao</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>多倍行距</strNew1>
+    <strNew2>1.5</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落行距设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落行距为：1.5倍行距</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>1</strEnd>
+    <strOld>拿</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>多倍行距</strNew1>
+    <strNew2>1.5</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落行距设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落行距为：1.5倍行距</strDescrErr>
+    <strKey>Duanluo_hangjj</strKey>
+    <strStar>Paragraph</strStar>
+    <strEnd>1</strEnd>
+    <strOld>附</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>首行缩进</strNew1>
+    <strNew2>2字符</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>首行缩进设置错误</strBackError>
+    <strDescrErr>没有设置正文1-15段落为：首行缩进、2字符</strDescrErr>
+    <strKey>Duanluo_Shouhangsj</strKey>
+    <strStar>2</strStar>
+    <strEnd>0</strEnd>
+    <strOld>拿</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>右对齐</strNew1>
+    <strNew2>金山行政办公室</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有设置正文14段落（落款）对齐方式为右对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>右对齐</strNew1>
+    <strNew2>2021</strNew2>
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>段落对齐方式设置错误</strBackError>
+    <strDescrErr>没有设置正文15段落（日期）对齐方式为右对齐</strDescrErr>
+    <strKey>Duanluo_duiq</strKey>
+    <strStar>1</strStar>
+    <strEnd>1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>6</strNew1>
+    <strNew2>3</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有将正文第6-11段落转化为一个6行3列的表格</strDescrErr>
+    <strKey>Biaoge_LieShu</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>Pct</strNew1>
+    <strNew2>60</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格列宽设置错误</strBackError>
+    <strDescrErr>没有设置表格尺寸为指定宽度60%</strDescrErr>
+    <strKey>Biaoge_Width</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>左对齐</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格对齐设置错误</strBackError>
+    <strDescrErr>没有设置整体表格左对齐</strDescrErr>
+    <strKey>Biaoge_DuiQifs</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格左缩进设置错误</strBackError>
+    <strDescrErr>没有设置表格左缩进1cm</strDescrErr>
+    <strKey>Biaoge_IndentationLeft</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>0.8厘米</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格行高设置错误</strBackError>
+    <strDescrErr>没有设置表格行高为固定值，指定高度0.8厘米</strDescrErr>
+    <strKey>Biaoge_Hanggao</strKey>
+    <strStar>1-2-1</strStar>
+    <strEnd>1-3-1</strEnd>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3>3</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>合并单元格错误</strBackError>
+    <strDescrErr>没有将第一行的三个单元格合并</strDescrErr>
+    <strKey>Biaoge_DanYuanGehb</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-1-3</strEnd>
+    <strOld>列</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3>Restart</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>合并单元格错误</strBackError>
+    <strDescrErr>没有将第三列第3-4行两个单元格合并</strDescrErr>
+    <strKey>Biaoge_DanYuanGehb</strKey>
+    <strStar>1-3-3</strStar>
+    <strEnd>1-4-3</strEnd>
+    <strOld>行</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3>Restart</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>合并单元格错误</strBackError>
+    <strDescrErr>没有将第三列第5-6行两个单元格合并</strDescrErr>
+    <strKey>Biaoge_DanYuanGehb</strKey>
+    <strStar>1-5-3</strStar>
+    <strEnd>1-6-3</strEnd>
+    <strOld>行</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>没有将第一行的三个单元格合并后的单元格设置为：水平居中对齐</strDescrErr>
+    <strKey>Biaoge_DanYuanGedq</strKey>
+    <strStar>1-1-1</strStar>
+    <strEnd>1-1-1</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>没有将第三列第3-4行两个单元格合并后的单元格设置为：水平居中对齐</strDescrErr>
+    <strKey>Biaoge_DanYuanGedq</strKey>
+    <strStar>1-3-3</strStar>
+    <strEnd>1-3-3</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>水平居中</strNew1>
+    <strNew2 />
+    <strNew3>2</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>单元格对齐方式错误</strBackError>
+    <strDescrErr>没有将第三列第5-6行两个单元格合并后的单元格设置为：水平居中对齐</strDescrErr>
+    <strKey>Biaoge_DanYuanGedq</strKey>
+    <strStar>1-5-3</strStar>
+    <strEnd>1-5-3</strEnd>
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>中度样式2</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>表格套用样式错误</strBackError>
+    <strDescrErr>没有为表格套用中色系样式：中度样式2</strDescrErr>
+    <strKey>Biaoge_AutoFormat</strKey>
+    <strStar>1</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>用户第一^坚持创新^诚信正直^乐观坚韧</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>页脚内容设置错误</strBackError>
+    <strDescrErr>没有插入内容为“用户第一/坚持创新/诚信正直/乐观坚韧”的页脚”</strDescrErr>
+    <strKey>CheckAppointedSectionFooterReferenceIsContainAppointedText</strKey>
+    <strStar />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>Center</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>页脚内容对齐方式错误</strBackError>
+    <strDescrErr>没有设置页脚内容居中对齐</strDescrErr>
+    <strKey>CheckAppointedTypeFooterReferenceJustification</strKey>
+    <strStar />
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>金山办公</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>页眉横线设置错误</strBackError>
+    <strDescrErr>没有添加一条单直线的页眉横线，输入内容“金山办公”</strDescrErr>
+    <strKey>CheckAppointedTypeHeaderReferenceHorizontalLine</strKey>
+    <strStar>bottomw:val="none</strStar>
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>First|Even|Default</strNew2>
+    <strNew3>金山办公</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>页眉内容对齐方式错误</strBackError>
+    <strDescrErr>没有设置页眉内容居中对齐</strDescrErr>
+    <strKey>CheckAppointedTypeHeaderReferenceJustification</strKey>
+    <strStar>Center</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>金小獴</strNew2>
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>没有在文档插入“金小獴”图片</strDescrErr>
+    <strKey>Duanluo_PictureName</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>1</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2>wrapNone</strNew2>
+    <strNew3>浮于文字上方</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图片环绕设置错误</strBackError>
+    <strDescrErr>没有设置环绕方式为“浮于文字上方”</strDescrErr>
+    <strKey>CheckAppointedDrawingIsSetWrapSquare</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>Width</strNew2>
+    <strNew3>5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>没有取消图片锁定纵横比，将图片大小设置为：宽度5厘米</strDescrErr>
+    <strKey>CheckAppointedDrawingSize</strKey>
+    <strStar>0</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2>Height</strNew2>
+    <strNew3>5</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图片大小设置错误</strBackError>
+    <strDescrErr>没有取消图片锁定纵横比，将图片大小设置为：高度5厘米</strDescrErr>
+    <strKey>CheckAppointedDrawingSize</strKey>
+    <strStar>0</strStar>
+    <strEnd />
+    <strOld />
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>图片</strNew1>
+    <strNew2></strNew2>
+    <strNew3>椭圆</strNew3>
+    <strfen>0.5</strfen>
+    <strBackError>图片裁剪设置错误</strBackError>
+    <strDescrErr>没有将图片裁剪为椭圆，移至文档右侧空白处</strDescrErr>
+    <strKey>CheckAppointedDrawingIsSetCropping</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="Word_ScorePoint">
+    <strNew1>节日快乐</strNew1>
+    <strNew2>文本框</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1</strfen>
+    <strBackError>插入文本框错误</strBackError>
+    <strDescrErr>没有在图片下方插入一个文本框，输入文字“节日快乐”，设置为无形状填充与边框</strDescrErr>
+    <strKey>Wenben_TextNeiRong</strKey>
+    <strStar />
+    <strEnd />
+    <strOld>包含</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>第一单元：侵略与反抗</strNew1>
+    <strNew2>第一单元:侵略与反抗</strNew2>
+    <strNew3>内容</strNew3>
+    <strfen>1</strfen>
+    <strBackError>内容错误</strBackError>
+    <strDescrErr>没有在第一张幻灯片的标题文本框中输入正标题“第一单元：侵略与反抗”</strDescrErr>
+    <strKey>Huandengpian_Neir</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>侵略与反抗</strNew1>
+    <strNew2>华文中宋</strNew2>
+    <strNew3>EastAsia</strNew3>
+    <strfen>1</strfen>
+    <strBackError>字体设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片标题字体为华文中宋</strDescrErr>
+    <strKey>Huandengpian_Zit</strKey>
+    <strSlider>1</strSlider>
+    <strShape>Title</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>侵略与反抗</strNew1>
+    <strNew2>48</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>字号设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片标题为48磅字</strDescrErr>
+    <strKey>Huandengpian_Zih</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>侵略与反抗</strNew1>
+    <strNew2>RGB(255000000)</strNew2>
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>文字颜色设置错误</strBackError>
+    <strDescrErr>没有设置第1张幻灯片标题为红色（自定义颜色：红255、绿0、蓝0）</strDescrErr>
+    <strKey>Huandengpian_Wenzys</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>37</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将该张幻灯片应用动画方案“升起”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>1</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>图片与标题</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>幻灯片版式错误</strBackError>
+    <strDescrErr>没有将第二张幻灯片的版式设为“图片与标题”</strDescrErr>
+    <strKey>Huandengpian_Bans</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>1</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>1</strfen>
+    <strBackError>插入图片错误</strBackError>
+    <strDescrErr>应将考生文件夹下的图片“圆明园.jpg”插入到右侧的图片框中</strDescrErr>
+    <strKey>CheckPicCountInAllSlidePart</strKey>
+    <strSlider>2</strSlider>
+    <strShape />
+    <strOld>2</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Emphasis</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3>0</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将该图片的动画效果自定义为“强调/陀螺旋”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>2</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>南京条约</strNew1>
+    <strNew2>circleNumDbPlain</strNew2>
+    <strNew3>1</strNew3>
+    <strfen>1.5</strfen>
+    <strBackError>项目编号错误</strBackError>
+    <strDescrErr>没有将第三张幻灯片中的“知识点二 鸦片战争”下方的两行内容向右缩进一级，并设定样式为“①、②......”的编号</strDescrErr>
+    <strKey>Huandengpian_buAutoNum</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>《南京条约》的主要内容及影响</strNew1>
+    <strNew2>5</strNew2>
+    <strNew3>ppaction://hlinksldjump</strNew3>
+    <strfen>1</strfen>
+    <strBackError>超链接设置错误</strBackError>
+    <strDescrErr>应为其中的文字“《南京条约》的主要内容及影响”添加超链接，链接到第五张幻灯片</strDescrErr>
+    <strKey>Huandengpian_ChaoLianJie</strKey>
+    <strSlider>3</strSlider>
+    <strShape />0
+    <strOld>0</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>Entrance</strNew1>
+    <strNew2>8</strNew2>
+    <strNew3>16</strNew3>
+    <strfen>1</strfen>
+    <strBackError>动画效果设置错误</strBackError>
+    <strDescrErr>应将第五张幻灯片中的表格的动画效果自定义为“进入/菱形”</strDescrErr>
+    <strKey>Huandengpian_Dongh</strKey>
+    <strSlider>5</strSlider>
+    <strShape>0</strShape>
+    <strOld>包含</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>newsflash</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“新闻快报”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>1</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>newsflash</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“新闻快报”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>3</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>newsflash</strNew1>
+    <strNew2 />
+    <strNew3 />
+    <strfen>0.5</strfen>
+    <strBackError>幻灯片切换方式设置错误</strBackError>
+    <strDescrErr>应将演示文稿中所有幻灯片的切换方式均设置为“新闻快报”</strDescrErr>
+    <strKey>Huandengpian_Qieh</strKey>
+    <strSlider>5</strSlider>
+    <strShape />
+    <strOld>True</strOld>
+  </ScorePoint>
+  <ScorePoint xsi:type="PPT_ScorePoint">
+    <strNew1>0</strNew1>
+    <strNew2>Office主题</strNew2>
+    <strNew3>任意</strNew3>
+    <strfen>1</strfen>
+    <strBackError>幻灯片主题设置错误</strBackError>
+    <strDescrErr>没有为整个演示文稿应用一种适当的设计模板</strDescrErr>
+    <strKey>Huandengpian_Mob</strKey>
+    <strSlider />
+    <strShape />
+    <strOld>5</strOld>
+  </ScorePoint>
+</ArrayOfScorePoint>

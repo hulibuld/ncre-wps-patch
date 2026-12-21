@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ArrayOfScorePoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1>否</strNew1>
+    <strNew2>是 </strNew2>
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件（夹）属性设置错误</strBackError>
+    <strDescrErr>没有将考生文件夹下EDIT\POPE文件夹中的的文件CENT.PAS设置为隐藏属性</strDescrErr>
+    <strKey>Base_Shezsx</strKey>
+    <strOld />
+    <strNow>\EDIT\POPE\CENT.PAS</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>删除文件错误</strBackError>
+    <strDescrErr>没有将考生文件夹下BROAD\BAND文件夹中的文件GRASS.FOR删除</strDescrErr>
+    <strKey>Base_Shancwj</strKey>
+    <strOld>\BROAD\BAND\GRASS.FOR</strOld>
+    <strNow />
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>建立文件（夹）错误</strBackError>
+    <strDescrErr>没有在考生文件夹下COMP文件夹中建立一个新文件夹COAL</strDescrErr>
+    <strKey>Base_Xinj</strKey>
+    <strOld />
+    <strNow>\COMP\COAL</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件复制错误</strBackError>
+    <strDescrErr>没有将考生文件夹下STUD\TEST文件夹中的文件夹SAM复制到考生文件夹下的KIDS\CARD文件夹中，并将文件夹改名为HALL</strDescrErr>
+    <strKey>Base_Fuz</strKey>
+    <strOld>\STUD\TEST\SAM</strOld>
+    <strNow>\KIDS\CARD\HALL</strNow>
+  </ScorePoint>
+  <ScorePoint xsi:type="Base_ScorePoint">
+    <strNew1 />
+    <strNew2 />
+    <strNew3 />
+    <strfen>2</strfen>
+    <strBackError>文件移动错误</strBackError>
+    <strDescrErr>没有将考生文件夹下CALIN\SUN文件夹中的文件夹MOON移动到考生文件夹下LION文件夹中</strDescrErr>
+    <strKey>Base_Yid</strKey>
+    <strOld>\CALIN\SUN\MOON</strOld>
+    <strNow>\LION\MOON</strNow>
+  </ScorePoint>
+</ArrayOfScorePoint>
