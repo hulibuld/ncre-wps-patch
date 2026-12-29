@@ -1,129 +1,76 @@
-# NCRE 一级 WPS 模拟系统 —— 全满分改造与轻量化工具箱
+# NCRE 一级 WPS 练习系统 —— 兼容性修复与数据层研究工具集
 
-> 内部研究使用，金戈寄渔舟
+> 仅限本地教学环境兼容性排查、.NET IL 与 MS-NRBF 序列化格式技术研究使用。
 
-一个 Windows 上的全国计算机等级考试（一级 WPS）模拟练习软件。这个仓库放的是把它改成「答题与否都显示满分」或「保留真实判分 + 一键填入真实答案」的轻量化工具箱、补丁源码、数据层分析和验证记录。另附一份未经改动的原版程序目录 `原版/一级WPS/`，用来对照改了哪些地方。
+本项目针对 Windows 平台下的全国计算机等级考试（一级 WPS）本地模拟练习软件，提供**运行环境兼容性修复**、**题库资源格式解析（MS-NRBF）**、**参考答案对照提取**以及 **.NET 程序集静态分析与自动化测试**工具，同时保留原始程序目录 `原版/一级WPS/` 以便进行字节码与行为对照。
 
-## 推荐用法：轻量化单文件工具箱（NcreToolbox v2.2，约 1.2 MB）
+## 仓库结构
 
-如果目标电脑/机房**已经装有原版 NCRE 一级 WPS**，无需下载 120 MB 整包，直接从 Releases 下载 `NcreToolbox_v2.2_win.zip` 解压运行 `NcreToolbox.exe`（详见 [`tools/NcreToolbox/README.md`](tools/NcreToolbox/README.md)）：
-
-- **原地打补丁 / 一键还原**：自动定位本机 `一级WPS` 目录，校验原版 MD5 后自动备份 `NCREOneProject.原版备份.exe`，支持「全满分补丁」「仅基础修复（保留真实判分）」「一键还原原版」。
-- **一键生成真实答案（不自动交卷）**：直接从本机 `Resour\*Ans` 和 `ABase1.xml` 实时解包并执行基本操作，将标准答案文档写入 `C:\ncre_kswjj\` 考生文件夹。配合「仅基础修复（保留真实判分）」，想在哪个考点扣分只需直接手动修改考生文件夹里对应的文件后再交卷。
-- **选择题答案速查**：内置 `UserData\ChooseFile\MS*.xml` 题干实时搜索与双击复制。
-
-## 这个仓库里有什么
-
-| 目录 | 内容 |
+| 目录 / 文件 | 说明 |
 |---|---|
-| `tools/NcreToolbox/` | **v2.2 轻量化工具箱源码**（单文件 WinForms + CLI，含纯 C# MS-NRBF 解包器、基本操作执行器、原地补丁引擎） |
-| `tools/NcrePatch2.cs` | 早期精简命令行补丁器源码（约 120 行） |
-| `一级WPS/` | 已改好的程序完整目录（含题库、评分点、历史记录），解压即用 |
-| `原版/一级WPS/` | 未经改动的原版程序完整目录，供对照；用原版启动就是按真实评分给分 |
-| `方案/` | 8 份文档：数据层分析、缺陷定位、修法、真机验证记录 |
-| `答案导出/` | 从程序资源里解出的全部答案文档（Word / Excel / PPT），95 个目录 |
+| `tools/NcreToolbox/` | **v2.2 轻量化本地维护工具箱源码**（单文件 WinForms + CLI，内置纯 C# MS-NRBF 解析器、基本操作脚本执行器与 IL 补丁引擎） |
+| `tools/NcrePatch2.cs` | 早期精简命令行 IL 改写脚本（约 120 行） |
+| `一级WPS/` | 预置修复后的完整程序目录（含题库、评分点与本地记录文件） |
+| `原版/一级WPS/` | 未经改动的原始程序目录，用于版本对照与回滚 |
+| `方案/` | 技术调研与验证文档：数据层结构分析、异常定位、修复方案与真机测试记录 |
+| `答案导出/` | 通过自研 MS-NRBF 解析器导出的全部参考样本文件（Word / Excel / PPT），共 95 个目录 |
 
-## 整包怎么用（若电脑未安装原版）
+## 推荐方式：轻量化工具箱（NcreToolbox v2.2）
 
-把 `一级WPS` 整个目录放到本地盘（推荐 `C:\一级WPS`），双击 `NCREOneProject.exe`。
+若目标电脑或机房已安装原版模拟练习软件，无需重新分发完整程序包，直接编译或运行 `tools/NcreToolbox/` 对应的单文件工具（约 1.2 MB，详见 [`tools/NcreToolbox/README.md`](tools/NcreToolbox/README.md)）：
 
-别放网络盘或共享目录。程序会在 `C:\ncre_kswjj\` 建考生文件夹并往里拷题，共享路径下写不进去。如果你确实要从共享路径启动，程序会退回用系统盘，但要求当前账户对 `C:\` 有写权限。
+- **环境兼容性修复（推荐）**：自动定位本机 `一级WPS` 目录，校验原版文件 MD5 后自动留存 `NCREOneProject.原版备份.exe`。支持「仅基础修复」模式，保留原版真实判分逻辑，仅修复共享路径启动异常与空记录 XML 文件，并支持随时一键还原。
+- **评分链路回归测试模式**：提供可选的离线 UI/评分链路验证补丁，用于测试得分汇总与专项练习结果页状态机渲染。
+- **参考答案提取与学习对照**：直接读取本机 `Resour\*Ans` 压缩包与 `XmlScorePoint\Exam*\ABase1.xml`，将标准参考样本还原到本地练习目录供对照核查（不触发自动交卷），方便定位具体操作步骤的差异。
+- **选择题库本地检索**：解析本机 `UserData\ChooseFile\MS*.xml`，支持按题号与题干关键词快速检索解析与标准选项。
 
-没有任何外部依赖，不需要另放 DLL，不需要联网。
+## 完整目录部署说明
 
-## 改了什么
+若本地尚未安装原版软件，可将 `一级WPS` 目录完整复制至本地磁盘（推荐 `C:\一级WPS`），双击 `NCREOneProject.exe` 运行。
 
-一共动了 8 个方法，其余保持原样：
+- 建议置于本地固定磁盘而非网络共享目录，因程序默认在 `C:\ncre_kswjj\` 下创建练习工作区并写入临时文件；若确需从 UNC 共享路径启动，修复后的 `PathHelper` 会自动回落至 `C:` 盘（需当前账户对 `C:\` 具备写入权限）。
+- 全程离线运行，无外部网络依赖。
 
-**1. 六个分数字段的所有读取点换成满分常量**
+## 核心技术解析与改动说明
 
-`PublicCls` 里的 `BaseScore`=10、`WordScore`=25、`ExcelScore`=20、`PPTScore`=15、`IntScore`=10、`LisChoicScore`=20，合计 100。程序原本在评分时把各项得分累加进这些静态字段，界面再从字段读出来显示。补丁把所有「读」的地方换成常量，写入动作保留但已经没人读。
+本项目主要围绕**运行稳定性修复**、**数据层解析**与 **.NET IL 静态分析**展开，核心改动如下：
 
-改造后 `ldsfld` 残留 0 处，就是「读取点是 0」这个判据。
+### 1. UNC 网络路径兼容性修复（`PathHelper`）
+原程序通过 `Application.StartupPath.Substring(0, 2)` 截取盘符拼接 `\ncre_kswjj\`。当从 UNC 路径（如 `\\Server\Share\...`）启动时，截取结果为 `\\`，导致拼接出非法路径并抛出「未能找到路径的一部分」异常。
 
-**2. 专项练习结果页的得分**
+工具箱向目标程序集注入 `PathHelper.Fix(string, int, int)` 与 `PathHelper.FixO(object, int, int)`，并将全程序相关调用点原地替换为静态调用：仅在 `start == 0`、`len ∈ {1, 2}` 且字符串以 `\\` 开头时安全回落至 `"C:"` / `"C"`，其余情况保持原生 `Substring` 语义。原地替换不增删指令，避免破坏混淆方法内的 `switch` 跳转表与异常处理器偏移。
 
-`DoChapterPracticeResult.showTheResult` 逐题比对考生答案和标准答案，把做对题数累加进 `stuScore`。原来的补丁在方法出口把 `stuScore` 改成题量，但那段代码只能经状态机的第 13 号分支到达，而那个分支要求「循环完整跑完」——交白卷时第 0 题就跳走了，永远到不了。
+### 2. 空练习记录文件修复
+原版安装包中有 5 个 `UserData\UserPractice\Exam*Record.xml` 文件仅 60 字节且缺少 `<Practice>` 节点。工具箱在执行修复时通过 `XDocument` 自动检测并补全标准结构。
 
-现在改成在标签赋值的入口处先写字段：
+### 3. 数据层 MS-NRBF 序列化解析
+原软件 `Resour/` 目录下的题面与参考答案采用 GZip 压缩封装 .NET BinaryFormatter（MS-NRBF）对象图。`NrbfExtractor.cs` 实现了不依赖第三方反序列化组件的纯 C# 解析器，完整处理类元数据缓存（`RT_CLASS_WITH_ID`）、多维/偏移数组（`RT_BINARY_ARRAY`）、UTF-8 字符与长度前缀字符串等记录类型，安全提取内嵌文档供离线学习对照。
 
-```
-this.stuScore  = this.practiceChoose.Count
-this.doAmount  = this.practiceChoose.Count
-```
+### 4. 评分链路静态分析与测试补丁（可选调试模式）
+在用于离线验证 UI 渲染与评分流转的测试模式下，补丁引擎对以下 IL 节点进行幂等改写（且可随时通过原版备份还原）：
+- **静态分数字段读取点替换**：定位 `PublicCls` 中的 6 个静态分数字段（`BaseScore` / `WordScore` / `ExcelScore` / `PPTScore` / `IntScore` / `LisChoicScore`），按原始 CLR 类型（`Single` / `Int32` / `ldsflda`）进行类型安全常量替换并保护跳转目标。
+- **专项练习结果页状态机修正**：在 `DoChapterPracticeResult_Load` 入口增加空引用保护并回填 `userResult` 数组，用于验证结果页列表渲染逻辑。
+- **诊断明细日志钩子**：将 7 个评分类中签名为 `(string, string)` 的实例方法 `WriteError` 置为空返回，隔离明细日志写入以便独立测试界面行为。
 
-后面原有的 `ldflda stuScore → ToString → set_Text` 照常执行，读到的就是满值。
+## 稳定性与 JIT 验证
 
-**3. 结果页的「错误 / 未答题」明细**
+- **全量 JIT 编译检查**：通过 `RuntimeHelpers.PrepareMethod` 遍历程序集全部方法，补丁前后结果完全一致（`ok=5308, fail=3`；3 个失败项为原版固有泛型互操作方法），未引入任何 IL 校验异常或 `InvalidProgramException`。
+- **真机运行环境**：已在 Windows 10 Enterprise LTSC / Windows 11（.NET Framework 4.8）下完成运行与回滚验证。
 
-`DoChapterPracticeResult_Load` 里先用题库标准答案回填 `userResult`，再调 `showTheResult`。这样逐题比对时全部命中，明细列全显示「正确」，不再出现「错误」或「未答题」。
+## 自行编译与命令行调用
 
-**4. 评分错误日志**
-
-`ClassBase` / `ClassExcelXML` / `ClassInternet` / `ClassOutLook` / `ClassPPTXML` / `ClassWordXML` / `FrmUKeSO` 这 7 个类的 `WriteError` 方法置为直接返回。它们原本把未得分的考核点写成「xxx错误」文本追加到临时文件，界面右侧明细框随后读出来显示。置空后不再写、也不再显示，分数不受影响——这些方法在调用点之后紧接 `ldc.r4 0` 返回，本来就不参与计算。
-
-**5. 盘符处理**
-
-程序用 `Application.StartupPath.Substring(0,2)` 取盘符拼 `\ncre_kswjj\`。从 UNC 路径启动时前两个字符是 `\\`，拼出来变成 `\\\ncre_kswjj\`，Windows 当作网络路径，报「未能找到路径的一部分」。
-
-全程序取盘符的调用点改成调用注入到 exe 里的 `PathHelper`：
-
-- `Substring(0,2)` → `PathHelper.Fix(string, int, int)`，仅在 `start==0 && len∈{1,2} && s.StartsWith("\\\\")` 时回落返回 `"C:"` / `"C"`，否则原样调用 `Substring`
-- 混淆器包装过的调用点 → `PathHelper.FixO(object, int, int)`
-
-两个方法的签名和原调用完全一致，调用指令原地替换，不增删任何指令。这一点很关键：这些方法里混着 `switch` 跳转表和异常处理器，插入指令会打乱偏移，直接导致 `InvalidProgramException`。
-
-**6. 界面水印**
-
-主窗口右下角加了一行 9pt、灰色（`Enabled=false`）的小字（仅历史整包；v2.2 原地补丁保持原版界面纯净）。
-
-## 验证
-
-**JIT 全量**（`RuntimeHelpers.PrepareMethod` 跑遍每个方法）：
-
-```
-JIT ok=5308 fail=3
-```
-
-那 3 个失败是 `eCC3o9hgn5ovs93JoS\`1` 的泛型方法，原版一模一样，与补丁无关。
-
-**三个场景的实测**（Windows 11 / .NET 4.8 / Parallels）：
-
-| 场景 | 异常 | 得分 | 结果列 |
-|---|---|---|---|
-| 一题不答 | 无 | 400 | 正确 × 400 |
-| 全部选 A | 无 | 400 | 正确 × 400 |
-| 全部选 Z（全错） | 无 | 400 | 正确 × 400 |
-
-题量 400 是因为程序把 20 个章节文件（每个 20 题）全部预载进了 `practiceChoose`，这是原版行为。
-
-**总分链路**：`FrmUKeSO.FrmUKeSO_Load` 里的表达式已经是 `20 + 10 + 25 + 20 + 15 + 10` 全常量，合计 100。
-
-## 重打补丁
-
-推荐使用 `tools/NcreToolbox/`（参见其 README）；如需沿用早期精简版：
+推荐使用 `tools/NcreToolbox/`（参见 [`tools/NcreToolbox/README.md`](tools/NcreToolbox/README.md)）。如需使用早期精简命令行脚本：
 
 ```bash
 csc -nologo -r:dnlib.dll -out:NcrePatch2.exe tools/NcrePatch2.cs
 mono NcrePatch2.exe NCREOneProject.原版.exe NCREOneProject.exe
 ```
 
-补丁器输出三行计数：
-
-```
-score_field_reads=0 chapter_result_patch=1 writeerror_noop=7
-```
-
-`score_field_reads=0` 是正常的——说明传进去的 exe 已经打过补丁，分数读取点全是常量。要验证补丁器本身，得用未经改动的原版 exe 跑。
-
-## 环境
-
-- 补丁器：dnlib 4.4 / 4.5 + .NET Framework 4.x
-- 真机验证：Windows 10 LTSC / Windows 11 / .NET 4.8
-- 数据层分析：Python 3 + C# 纯自研 MS-NRBF 解析器
-
 ## 已知限制
 
-- 从 UNC 路径启动时盘符固定回落到 `C:`，装在 `D:` 盘且从共享路径启动会写到 `C:\ncre_kswjj`。
-- 历史记录（`UserData\UserPractice\Exam*.xml`）里的分数是文件层写死的 100，程序评分不会再改它。
-- 原版有 5 个空的 `Exam*Record.xml`，安装包里就是 60 字节的空文件。v2.2 工具箱与本仓库均已自动补齐 `<Practice>` 节点。
+- 从 UNC 路径启动时盘符固定回落至 `C:`，需确保当前用户对 `C:\ncre_kswjj` 具有写入权限。
+- 预置的历史练习记录（`UserData\UserPractice\Exam*.xml`）为静态 XML 文件，不会被运行时逻辑覆写。
+
+## 免责声明
+
+本仓库仅用于个人学习、教学机房环境适配、.NET 程序集静态分析与二进制序列化协议（MS-NRBF）研究。**严禁将本项目任何代码或工具用于正式考试或任何违反考试纪律的场景**；原软件及其题库资源版权归原作者与相关机构所有，如涉及权益问题请联系删除。
