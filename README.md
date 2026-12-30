@@ -30,9 +30,10 @@
 
 ```powershell
 $Mirror = ""  # 如需加速可填自备镜像前缀，如 "https://mirror.example.com/"
-$Url = "${Mirror}https://github.com/hulibuld/ncre-wps-patch/releases/download/v2.2.0/NcreToolbox_v2.2_win.zip"
+$Url = "${Mirror}https://github.com/hulibuld/ncre-wps-patch/releases/download/v2.2.1/NcreToolbox_win.zip"
 Invoke-WebRequest -Uri $Url -OutFile "NcreToolbox.zip"
-Get-FileHash "NcreToolbox.zip" -Algorithm SHA256
+$Hash = (Get-FileHash "NcreToolbox.zip" -Algorithm SHA256).Hash
+if ($Hash -ne "B4BE4E72724A75E58D0B88BC3B870F552B86306FA260C67B6E4E500397DB0785") { throw "SHA-256 校验失败: $Hash" }
 Expand-Archive -Path "NcreToolbox.zip" -DestinationPath ".\NcreToolbox" -Force
 ```
 
