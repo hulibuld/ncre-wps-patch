@@ -1,0 +1,69 @@
+name: Build NcreToolbox
+
+on:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download dnlib (net45) from NuGet
+        shell: pwsh
+        run: |
+          $nupkg = "$env:RUNNER_TEMP\dnlib.4.4.0.nupkg"
+          $extract = "$env:RUNNER_TEMP\dnlib_pkg"
+          Invoke-WebRequest -Uri "https://api.nuget.org/v3-flatcontainer/dnlib/4.4.0/dnlib.4.4.0.nupkg" -OutFile $nupkg
+          Expand-Archive -Path $nupkg -DestinationPath $extract -Force
+          Copy-Item -Path "$extract\lib\net45\dnlib.dll" -Destination "tools\NcreToolbox\dnlib.dll" -Force
+
+      - name: Build NcreToolbox.exe
+        shell: cmd
+        working-directory: tools\NcreToolbox
+        run: build.bat
+
+      - name: Package zip and compute SHA-256
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          $exe = "tools\NcreToolbox\NcreToolbox.exe"
+          $zip = "dist\NcreToolbox_win.zip"
+          Compress-Archive -Path $exe -DestinationPath $zip -Force
+          $exeHash = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          $zipHash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          @(
+            "$zipHash  NcreToolbox_win.zip"
+            "$exeHash  NcreToolbox.exe"
+          ) | Set-Content -Path "dist\SHA256SUMS.txt" -Encoding UTF8
+          Get-Content "dist\SHA256SUMS.txt"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NcreToolbox-win
+          path: |
+            dist/NcreToolbox_win.zip
+            dist/SHA256SUMS.txt
+
+      - name: Publish to GitHub Release (on tag push)
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "${{ github.ref_name }}"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $tag dist\NcreToolbox_win.zip dist\SHA256SUMS.txt --title "$tag" --generate-notes
+          } else {
+            gh release upload $tag dist\NcreToolbox_win.zip dist\SHA256SUMS.txt --clobber
+          }
