@@ -215,28 +215,30 @@ namespace NcreToolbox
         public static PatchReport PatchAssembly(string srcExe, string dstExe, PatchMode mode)
         {
             var report = new PatchReport { TargetPath = dstExe };
-            var mod = ModuleDefMD.Load(srcExe);
-
-            // Step A: Smart PathHelper (UNC drive fallback) - enabled in BOTH FullScore and FixOnly modes
-            MethodDef phFix, phFixO;
-            EnsureSmartPathHelper(mod, out phFix, out phFixO);
-            PatchUncPathCalls(mod, phFix, phFixO, report);
-
-            if (mode == PatchMode.FullScore)
+            byte[] rawBytes = File.ReadAllBytes(srcExe);
+            using (var mod = ModuleDefMD.Load(rawBytes))
             {
-                // Step B: Type-safe score field read replacement
-                PatchScoreFieldReads(mod, report);
+                // Step A: Smart PathHelper (UNC drive fallback) - enabled in BOTH FullScore and FixOnly modes
+                MethodDef phFix, phFixO;
+                EnsureSmartPathHelper(mod, out phFix, out phFixO);
+                PatchUncPathCalls(mod, phFix, phFixO, report);
 
-                // Step C: Chapter practice result backfill (with null guard + MaxStack check)
-                report.ChapterResultPatched = PatchChapterResult(mod);
+                if (mode == PatchMode.FullScore)
+                {
+                    // Step B: Type-safe score field read replacement
+                    PatchScoreFieldReads(mod, report);
 
-                // Step D: WriteError no-op (instance methods with exact (string, string) signature)
-                report.WriteErrorNoop = PatchWriteError(mod);
+                    // Step C: Chapter practice result backfill (with null guard + MaxStack check)
+                    report.ChapterResultPatched = PatchChapterResult(mod);
+
+                    // Step D: WriteError no-op (instance methods with exact (string, string) signature)
+                    report.WriteErrorNoop = PatchWriteError(mod);
+                }
+
+                var opts = new ModuleWriterOptions(mod);
+                opts.MetadataOptions.Flags |= MetadataFlags.KeepOldMaxStack;
+                mod.Write(dstExe, opts);
             }
-
-            var opts = new ModuleWriterOptions(mod);
-            opts.MetadataOptions.Flags |= MetadataFlags.KeepOldMaxStack;
-            mod.Write(dstExe, opts);
             return report;
         }
 

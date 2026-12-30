@@ -25,14 +25,88 @@ namespace NcreToolbox
 
     public static class AnswerFiller
     {
-        // Auto-detects the most recently active candidate directory (14600001 vs Temp vs other subdirs).
-        public static string AutoDetectKswjjDir()
+        private static string TryGetLocalDriveRoot(string path)
         {
-            string baseRoot = @"C:\ncre_kswjj";
-            if (!Directory.Exists(baseRoot))
-                return @"C:\ncre_kswjj\14600001";
+            if (string.IsNullOrWhiteSpace(path)) return null;
+            try
+            {
+                string trimmed = path.Trim();
+                if (trimmed.StartsWith("\\\\")) return null;
+                if (trimmed.Length >= 2 && char.IsLetter(trimmed[0]) && trimmed[1] == ':')
+                    return trimmed.Substring(0, 2).ToUpperInvariant() + "\\";
+                string full = Path.GetFullPath(trimmed);
+                string root = Path.GetPathRoot(full);
+                if (!string.IsNullOrEmpty(root) && root.Length >= 2 && char.IsLetter(root[0]) && root[1] == ':')
+                    return root.Substring(0, 2).ToUpperInvariant() + "\\";
+            }
+            catch { }
+            return null;
+        }
 
-            string bestDir = @"C:\ncre_kswjj\14600001";
+        // Auto-detects the most recently active candidate directory (14600001 vs Temp vs other subdirs).
+        // Prioritizes ncreDir's drive letter (matching NCREOneProject's StartupPath.Substring(0,2) behavior),
+        // then falls back to C:\ncre_kswjj and other ready fixed drives.
+        public static string AutoDetectKswjjDir(string ncreDir = null)
+        {
+            string preferredDrive = TryGetLocalDriveRoot(ncreDir);
+            var candidateRoots = new List<string>();
+            if (!string.IsNullOrEmpty(preferredDrive))
+                candidateRoots.Add(Path.Combine(preferredDrive, "ncre_kswjj"));
+            candidateRoots.Add(@"C:\ncre_kswjj");
+
+            try
+            {
+                foreach (var d in DriveInfo.GetDrives())
+                {
+                    if (d.IsReady && d.DriveType == DriveType.Fixed)
+                        candidateRoots.Add(Path.Combine(d.RootDirectory.FullName, "ncre_kswjj"));
+                }
+            }
+            catch { }
+
+            string fallbackDir = !string.IsNullOrEmpty(preferredDrive)
+                ? Path.Combine(preferredDrive, "ncre_kswjj", "14600001")
+                : @"C:\ncre_kswjj\14600001";
+
+            // First prefer active subdirs on ncreDir's own drive so another drive's Temp does not override it
+            if (!string.IsNullOrEmpty(preferredDrive))
+            {
+                string prefRoot = Path.Combine(preferredDrive, "ncre_kswjj");
+                string prefBest = FindNewestSubdir(prefRoot);
+                if (!string.IsNullOrEmpty(prefBest)) return prefBest;
+            }
+
+            string bestDir = fallbackDir;
+            DateTime bestTime = DateTime.MinValue;
+
+            foreach (string baseRoot in candidateRoots.Distinct(StringComparer.OrdinalIgnoreCase))
+            {
+                if (!Directory.Exists(baseRoot)) continue;
+                try
+                {
+                    foreach (string sub in Directory.GetDirectories(baseRoot))
+                    {
+                        try
+                        {
+                            DateTime latest = GetTreeLatestWriteUtc(sub);
+                            if (latest > bestTime)
+                            {
+                                bestTime = latest;
+                                bestDir = sub;
+                            }
+                        }
+                        catch { }
+                    }
+                }
+                catch { }
+            }
+            return bestDir;
+        }
+
+        private static string FindNewestSubdir(string baseRoot)
+        {
+            if (!Directory.Exists(baseRoot)) return null;
+            string bestDir = null;
             DateTime bestTime = DateTime.MinValue;
             try
             {
@@ -97,12 +171,12 @@ namespace NcreToolbox
             }
             catch (Exception ex)
             {
-                logs.Add("[ERR] 无法创建或访问考生文件夹 (" + kswjjDir + "): " + ex.Message);
+                logs.Add("[ERR] 无法创建或访问练习目录 (" + kswjjDir + "): " + ex.Message);
                 return logs;
             }
 
             string id3 = examNo.ToString("D3");
-            logs.Add("=== 开始填入第 " + examNo + " 套真实答案到: " + kswjjDir + " ===");
+            logs.Add("=== 开始提取第 " + examNo + " 套标准参考样本到: " + kswjjDir + " ===");
 
             // 1. 基本操作 (Exam001..019 via ABase1.xml)
             if (opts.FillBase)
@@ -152,7 +226,7 @@ namespace NcreToolbox
                 }
             }
 
-            logs.Add("=== 答案填入完成（未自动交卷，可自行修改考生文件夹内任意文件后再提交） ===");
+            logs.Add("=== 参考样本提取完成（不自动交卷，可在练习目录内自行对照或修改） ===");
             return logs;
         }
 

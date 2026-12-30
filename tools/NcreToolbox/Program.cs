@@ -122,7 +122,7 @@ namespace NcreToolbox
                     case "--detect":
                     {
                         if (args.Length < 2) { Console.WriteLine("Usage: --detect <ncreDir> [kswjjDir]"); return 1; }
-                        string kswjj = args.Length >= 3 ? args[2] : AnswerFiller.AutoDetectKswjjDir();
+                        string kswjj = args.Length >= 3 ? args[2] : AnswerFiller.AutoDetectKswjjDir(args[1]);
                         var res = BaseOpExecutor.DetectExam(args[1], kswjj);
                         Console.WriteLine(string.Format("DETECT exam={0} method={1} kswjj={2} detail={3}", res.ExamNo, res.Method, kswjj, res.Detail));
                         return res.ExamNo > 0 ? 0 : 1;
@@ -131,7 +131,7 @@ namespace NcreToolbox
                     {
                         if (args.Length < 3) { Console.WriteLine("Usage: --fill <ncreDir> <examNo> [kswjjDir]"); return 1; }
                         int examNo = int.Parse(args[2]);
-                        string kswjj = args.Length >= 4 ? args[3] : AnswerFiller.AutoDetectKswjjDir();
+                        string kswjj = args.Length >= 4 ? args[3] : AnswerFiller.AutoDetectKswjjDir(args[1]);
                         foreach (var line in AnswerFiller.FillExamAnswers(args[1], examNo, kswjj, new FillOptions()))
                             Console.WriteLine(line);
                         return 0;

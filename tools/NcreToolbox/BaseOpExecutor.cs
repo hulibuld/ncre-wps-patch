@@ -15,6 +15,16 @@ namespace NcreToolbox
 
     public static class BaseOpExecutor
     {
+        private sealed class QueFingerprint
+        {
+            public long Size;
+            public string Sha256;
+        }
+
+        private static readonly object _queCacheLock = new object();
+        private static readonly Dictionary<string, Dictionary<int, List<QueFingerprint>>> _queIndexCache =
+            new Dictionary<string, Dictionary<int, List<QueFingerprint>>>(StringComparer.OrdinalIgnoreCase);
+
         private static string CombineRel(string root, string rel)
         {
             if (string.IsNullOrWhiteSpace(rel)) return root;
@@ -33,7 +43,95 @@ namespace NcreToolbox
             }
         }
 
-        // Multi-signal exam detector (supports Exam001..025 without ABase1.xml collision!):
+        private static bool IsSamePathIgnoreCase(string a, string b)
+        {
+            try
+            {
+                string fa = Path.GetFullPath(a).TrimEnd('\\', '/');
+                string fb = Path.GetFullPath(b).TrimEnd('\\', '/');
+                return string.Equals(fa, fb, StringComparison.OrdinalIgnoreCase);
+            }
+            catch
+            {
+                return string.Equals(a, b, StringComparison.OrdinalIgnoreCase);
+            }
+        }
+
+        private static bool IsSamePathExact(string a, string b)
+        {
+            try
+            {
+                string fa = Path.GetFullPath(a).TrimEnd('\\', '/');
+                string fb = Path.GetFullPath(b).TrimEnd('\\', '/');
+                return string.Equals(fa, fb, StringComparison.Ordinal);
+            }
+            catch
+            {
+                return string.Equals(a, b, StringComparison.Ordinal);
+            }
+        }
+
+        private static Dictionary<int, List<QueFingerprint>> GetOrBuildQueIndex(string resourDir)
+        {
+            string key;
+            try { key = Path.GetFullPath(resourDir).TrimEnd('\\', '/'); }
+            catch { key = resourDir; }
+
+            lock (_queCacheLock)
+            {
+                Dictionary<int, List<QueFingerprint>> cached;
+                if (_queIndexCache.TryGetValue(key, out cached))
+                    return cached;
+            }
+
+            var index = new Dictionary<int, List<QueFingerprint>>();
+            string[] prefixes = { "WPW", "WPE", "WPP" };
+            int totalEntries = 0;
+
+            for (int exam = 1; exam <= 25; exam++)
+            {
+                var list = new List<QueFingerprint>();
+                string id3 = exam.ToString("D3");
+                foreach (string pfx in prefixes)
+                {
+                    string qDir = Path.Combine(resourDir, pfx + id3 + "Que");
+                    if (!Directory.Exists(qDir)) continue;
+                    foreach (string qf in Directory.GetFiles(qDir))
+                    {
+                        try
+                        {
+                            var items = NrbfExtractor.ExtractFromFile(qf);
+                            foreach (var it in items)
+                            {
+                                if (it.FileName.StartsWith("~$")) continue;
+                                string ext = Path.GetExtension(it.FileName).ToLowerInvariant();
+                                if (ext != ".docx" && ext != ".xlsx" && ext != ".pptx") continue;
+                                list.Add(new QueFingerprint
+                                {
+                                    Size = it.Data.Length,
+                                    Sha256 = Sha256Bytes(it.Data)
+                                });
+                                totalEntries++;
+                            }
+                        }
+                        catch { }
+                    }
+                }
+                if (list.Count > 0) index[exam] = list;
+            }
+
+            if (totalEntries > 0)
+            {
+                lock (_queCacheLock)
+                {
+                    _queIndexCache[key] = index;
+                }
+            }
+            return index;
+        }
+
+        // Multi-signal exam detector (supports Exam001..025 without ABase1.xml collision!
+        // Uses size-first filtering + in-memory Resour/*Que fingerprint cache):
         // 1. Primary: match SHA-256 or exact size of candidate folder's wps.docx / Book.xlsx / ys.pptx against Resour/*Que.
         // 2. Fallback: score ABase1.xml path hits (warns if tied across sets like Exam001/011/013).
         public static DetectResult DetectExam(string ncreDir, string kswjjDir)
@@ -68,36 +166,25 @@ namespace NcreToolbox
             string resourDir = Path.Combine(ncreDir, "Resour");
             if (Directory.Exists(resourDir) && candHashes.Count > 0)
             {
+                var queIndex = GetOrBuildQueIndex(resourDir);
                 int bestExactHits = 0, bestSizeHits = 0;
                 var exactTied = new List<int>();
                 var sizeTied = new List<int>();
-                string[] prefixes = { "WPW", "WPE", "WPP" };
 
                 for (int exam = 1; exam <= 25; exam++)
                 {
+                    List<QueFingerprint> fps;
+                    if (!queIndex.TryGetValue(exam, out fps)) continue;
+
                     int exactHits = 0, sizeHits = 0;
-                    string id3 = exam.ToString("D3");
-                    foreach (string pfx in prefixes)
+                    foreach (var fp in fps)
                     {
-                        string qDir = Path.Combine(resourDir, pfx + id3 + "Que");
-                        if (!Directory.Exists(qDir)) continue;
-                        foreach (string qf in Directory.GetFiles(qDir))
-                        {
-                            try
-                            {
-                                var items = NrbfExtractor.ExtractFromFile(qf);
-                                foreach (var it in items)
-                                {
-                                    if (it.FileName.StartsWith("~$")) continue;
-                                    string ext = Path.GetExtension(it.FileName).ToLowerInvariant();
-                                    if (ext != ".docx" && ext != ".xlsx" && ext != ".pptx") continue;
-                                    if (candHashes.Contains(Sha256Bytes(it.Data))) exactHits++;
-                                    else if (candSizes.Contains(it.Data.Length)) sizeHits++;
-                                }
-                            }
-                            catch { }
-                        }
+                        // Size-first check: skip hash lookup immediately if byte length does not match
+                        if (!candSizes.Contains(fp.Size)) continue;
+                        if (candHashes.Contains(fp.Sha256)) exactHits++;
+                        else sizeHits++;
                     }
+
                     if (exactHits > bestExactHits) { bestExactHits = exactHits; exactTied.Clear(); exactTied.Add(exam); }
                     else if (exactHits == bestExactHits && exactHits > 0) exactTied.Add(exam);
 
@@ -279,6 +366,7 @@ namespace NcreToolbox
         {
             if (File.Exists(src))
             {
+                if (IsSamePathIgnoreCase(src, dst)) return;
                 string parent = Path.GetDirectoryName(dst);
                 if (!string.IsNullOrEmpty(parent)) Directory.CreateDirectory(parent);
                 if (File.Exists(dst)) ClearReadOnly(dst);
@@ -286,6 +374,7 @@ namespace NcreToolbox
             }
             else if (Directory.Exists(src))
             {
+                if (IsSamePathIgnoreCase(src, dst)) return;
                 CopyDirectory(src, dst);
             }
             else
@@ -309,10 +398,28 @@ namespace NcreToolbox
             }
         }
 
-        private static string MoveAny(string src, string dst)
+        public static string MoveAny(string src, string dst)
         {
             if (File.Exists(src))
             {
+                // Guard against case-only rename on case-insensitive filesystems (Windows NTFS)
+                if (IsSamePathIgnoreCase(src, dst))
+                {
+                    if (IsSamePathExact(src, dst)) return "already";
+                    ClearReadOnly(src);
+                    string tmp = src + "." + Guid.NewGuid().ToString("N").Substring(0, 8) + ".casetmp";
+                    File.Move(src, tmp);
+                    try
+                    {
+                        File.Move(tmp, dst);
+                    }
+                    catch
+                    {
+                        try { if (File.Exists(tmp) && !File.Exists(src)) File.Move(tmp, src); } catch { }
+                        throw;
+                    }
+                    return "moved";
+                }
                 string parent = Path.GetDirectoryName(dst);
                 if (!string.IsNullOrEmpty(parent)) Directory.CreateDirectory(parent);
                 if (File.Exists(dst)) { ClearReadOnly(dst); File.Delete(dst); }
@@ -322,6 +429,23 @@ namespace NcreToolbox
             }
             if (Directory.Exists(src))
             {
+                if (IsSamePathIgnoreCase(src, dst))
+                {
+                    if (IsSamePathExact(src, dst)) return "already";
+                    ClearReadOnly(src);
+                    string tmp = src.TrimEnd('\\', '/') + "." + Guid.NewGuid().ToString("N").Substring(0, 8) + ".casetmp";
+                    Directory.Move(src, tmp);
+                    try
+                    {
+                        Directory.Move(tmp, dst);
+                    }
+                    catch
+                    {
+                        try { if (Directory.Exists(tmp) && !Directory.Exists(src)) Directory.Move(tmp, src); } catch { }
+                        throw;
+                    }
+                    return "moved";
+                }
                 if (Directory.Exists(dst)) DeleteAny(dst);
                 string parent = Path.GetDirectoryName(dst);
                 if (!string.IsNullOrEmpty(parent)) Directory.CreateDirectory(parent);

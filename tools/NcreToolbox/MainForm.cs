@@ -30,7 +30,7 @@ namespace NcreToolbox
 
         public MainForm()
         {
-            Text = "NCRE 一级 WPS 轻量化工具箱 v2.2";
+            Text = "NCRE 一级 WPS 本地维护与学习辅助工具箱 v2.2";
             AutoScaleMode = AutoScaleMode.Dpi;
             Size = new Size(780, 600);
             MinimumSize = new Size(720, 520);
@@ -45,7 +45,16 @@ namespace NcreToolbox
                 Width = 480,
                 Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
             };
-            _txtNcreDir.Leave += (s, e) => { string cur = _txtNcreDir.Text.Trim(); if (!string.Equals(cur, _lastNcreDir, StringComparison.OrdinalIgnoreCase)) { RefreshStatus(); RefreshChoiceList(); } };
+            _txtNcreDir.Leave += (s, e) =>
+            {
+                string cur = _txtNcreDir.Text.Trim();
+                if (!string.Equals(cur, _lastNcreDir, StringComparison.OrdinalIgnoreCase))
+                {
+                    RefreshStatus();
+                    RefreshChoiceList();
+                    RefreshKswjjIfNeeded();
+                }
+            };
 
             var btnBrowse = new Button
             {
@@ -63,7 +72,12 @@ namespace NcreToolbox
                 Height = 26,
                 Anchor = AnchorStyles.Top | AnchorStyles.Right
             };
-            btnBrowse.Click += (s, e) => BrowseDir(_txtNcreDir, () => { RefreshStatus(); RefreshChoiceList(); });
+            btnBrowse.Click += (s, e) => BrowseDir(_txtNcreDir, () =>
+            {
+                RefreshStatus();
+                RefreshChoiceList();
+                RefreshKswjjIfNeeded();
+            });
             btnDetect.Click += (s, e) => AutoLocate();
             topPanel.Controls.AddRange(new Control[] { lblDir, _txtNcreDir, btnBrowse, btnDetect });
 
@@ -80,7 +94,7 @@ namespace NcreToolbox
 
         private TabPage BuildPatchTab()
         {
-            var tab = new TabPage("1. 原地补丁与修复");
+            var tab = new TabPage("1. 环境修复与版本管理");
             tab.Padding = new Padding(12);
 
             _lblStatus = new Label
@@ -91,21 +105,10 @@ namespace NcreToolbox
                 Text = "状态: 等待定位 NCRE 目录..."
             };
 
-            _btnFull = new Button
-            {
-                Text = "一键打全满分补丁",
-                Location = new Point(14, 64),
-                Size = new Size(170, 36),
-                BackColor = Color.FromArgb(30, 120, 210),
-                ForeColor = Color.White,
-                FlatStyle = FlatStyle.Flat
-            };
-            _btnFull.Click += (s, e) => RunPatchAsync(PatchMode.FullScore);
-
             _btnFixOnly = new Button
             {
                 Text = "仅基础修复（保留真实判分）",
-                Location = new Point(196, 64),
+                Location = new Point(14, 64),
                 Size = new Size(210, 36),
                 BackColor = Color.FromArgb(46, 139, 87),
                 ForeColor = Color.White,
@@ -113,19 +116,30 @@ namespace NcreToolbox
             };
             _btnFixOnly.Click += (s, e) => RunPatchAsync(PatchMode.FixOnly);
 
+            _btnFull = new Button
+            {
+                Text = "评分链路测试补丁（可选）",
+                Location = new Point(236, 64),
+                Size = new Size(190, 36),
+                BackColor = Color.FromArgb(30, 120, 210),
+                ForeColor = Color.White,
+                FlatStyle = FlatStyle.Flat
+            };
+            _btnFull.Click += (s, e) => RunPatchAsync(PatchMode.FullScore);
+
             _btnRestore = new Button
             {
                 Text = "一键还原原版",
-                Location = new Point(418, 64),
-                Size = new Size(130, 36)
+                Location = new Point(438, 64),
+                Size = new Size(125, 36)
             };
             _btnRestore.Click += (s, e) => RunRestore();
 
             _btnLaunch = new Button
             {
                 Text = "启动 NCRE",
-                Location = new Point(560, 64),
-                Size = new Size(130, 36)
+                Location = new Point(575, 64),
+                Size = new Size(120, 36)
             };
             _btnLaunch.Click += (s, e) => LaunchNcre();
 
@@ -135,7 +149,7 @@ namespace NcreToolbox
                 Size = new Size(720, 36),
                 Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
                 ForeColor = Color.DimGray,
-                Text = "提示：推荐「仅基础修复（保留真实判分）」后切到第 2 页一键生成真实答案（不自动交卷），想哪里扣分就直接改考生文件夹里的文件。"
+                Text = "提示：推荐「仅基础修复（保留真实判分）」，再切到第 2 页提取标准参考样本至本地练习目录进行对照自查（不触发自动交卷）。"
             };
 
             _txtPatchLog = new TextBox
@@ -149,19 +163,19 @@ namespace NcreToolbox
                 Font = new Font("Consolas", 9f)
             };
 
-            tab.Controls.AddRange(new Control[] { _lblStatus, _btnFull, _btnFixOnly, _btnRestore, _btnLaunch, lblHint, _txtPatchLog });
+            tab.Controls.AddRange(new Control[] { _lblStatus, _btnFixOnly, _btnFull, _btnRestore, _btnLaunch, lblHint, _txtPatchLog });
             return tab;
         }
 
         private TabPage BuildFillTab()
         {
-            var tab = new TabPage("2. 一键生成真实答案（不交卷）");
+            var tab = new TabPage("2. 标准参考答案提取（不交卷）");
             tab.Padding = new Padding(12);
 
-            var lblK = new Label { Text = "考生文件夹:", Location = new Point(14, 18), AutoSize = true };
+            var lblK = new Label { Text = "练习目录:", Location = new Point(14, 18), AutoSize = true };
             _txtKswjjDir = new TextBox
             {
-                Text = AnswerFiller.AutoDetectKswjjDir(),
+                Text = "",
                 Location = new Point(98, 15),
                 Width = 370,
                 Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
@@ -192,8 +206,8 @@ namespace NcreToolbox
             };
             btnDetectK.Click += (s, e) =>
             {
-                _txtKswjjDir.Text = AnswerFiller.AutoDetectKswjjDir();
-                AppendFillLog("已探测到最近活动的考生目录: " + _txtKswjjDir.Text);
+                _txtKswjjDir.Text = AnswerFiller.AutoDetectKswjjDir(_txtNcreDir.Text.Trim());
+                AppendFillLog("已探测到最近活动的练习目录: " + _txtKswjjDir.Text);
             };
             btnBrowseK.Click += (s, e) => BrowseDir(_txtKswjjDir, null);
             btnOpenK.Click += (s, e) =>
@@ -204,7 +218,7 @@ namespace NcreToolbox
                     if (Directory.Exists(target))
                         Process.Start("explorer.exe", "\"" + target + "\"");
                     else
-                        MessageBox.Show("考生文件夹尚不存在，请先在 NCRE 中进入考试。", "提示");
+                        MessageBox.Show("练习目录尚不存在，请先在 NCRE 中进入练习。", "提示");
                 }
                 catch (Exception ex)
                 {
@@ -252,7 +266,7 @@ namespace NcreToolbox
 
             _btnFill = new Button
             {
-                Text = "一键填入真实答案（不自动交卷）",
+                Text = "提取标准参考样本（不自动交卷）",
                 Location = new Point(14, 122),
                 Size = new Size(260, 36),
                 BackColor = Color.FromArgb(30, 120, 210),
@@ -284,7 +298,7 @@ namespace NcreToolbox
 
         private TabPage BuildChoiceTab()
         {
-            var tab = new TabPage("3. 选择题答案速查");
+            var tab = new TabPage("3. 选择题库本地检索");
             tab.Padding = new Padding(12);
 
             var lblF = new Label { Text = "题库文件:", Location = new Point(14, 16), AutoSize = true };
@@ -311,7 +325,7 @@ namespace NcreToolbox
             };
             _lvChoice.Columns.Add("题号", 52);
             _lvChoice.Columns.Add("答案", 52);
-            _lvChoice.Columns.Add("题干（双击复制答案）", 590);
+            _lvChoice.Columns.Add("题干（双击复制参考选项）", 590);
             _lvChoice.SelectedIndexChanged += (s, e) => ShowChoiceDetail();
             _lvChoice.DoubleClick += (s, e) => CopySelectedChoice();
 
@@ -357,6 +371,18 @@ namespace NcreToolbox
             catch { }
             RefreshStatus();
             RefreshChoiceList();
+            RefreshKswjjIfNeeded();
+        }
+
+        private void RefreshKswjjIfNeeded()
+        {
+            try
+            {
+                string cur = _txtKswjjDir.Text.Trim();
+                if (string.IsNullOrEmpty(cur) || !Directory.Exists(cur))
+                    _txtKswjjDir.Text = AnswerFiller.AutoDetectKswjjDir(_txtNcreDir.Text.Trim());
+            }
+            catch { }
         }
 
         private void RefreshStatus()
@@ -373,7 +399,7 @@ namespace NcreToolbox
             {
                 string md5 = PatchEngine.ComputeMd5(exe);
                 bool hasBak = File.Exists(Path.Combine(dir, PatchEngine.BackupFileName));
-                string kind = string.Equals(md5, PatchEngine.OrigExeMd5, StringComparison.OrdinalIgnoreCase) ? "原版未修改" : "已打补丁 / 改动版";
+                string kind = string.Equals(md5, PatchEngine.OrigExeMd5, StringComparison.OrdinalIgnoreCase) ? "原版未修改" : "已修复 / 改动版";
                 _lblStatus.Text = "状态: 已就绪 | 当前程序: " + kind + " (MD5: " + md5.Substring(0, 12) + "...)\r\n原版备份: " + (hasBak ? "已存在（支持随时一键还原）" : "尚未生成（检测到干净原版时将自动备份）");
             }
             catch (Exception ex)
@@ -395,7 +421,7 @@ namespace NcreToolbox
             string dir = _txtNcreDir.Text.Trim();
             _txtPatchLog.Clear();
             SetPatchButtonsEnabled(false);
-            AppendPatchLog("正在后台执行 [" + (mode == PatchMode.FullScore ? "全满分补丁" : "仅基础修复") + "] -> " + dir);
+            AppendPatchLog("正在后台执行 [" + (mode == PatchMode.FullScore ? "评分链路测试补丁" : "仅基础修复") + "] -> " + dir);
 
             Task.Run(() =>
             {
@@ -410,7 +436,7 @@ namespace NcreToolbox
                             r.WriteErrorNoop, r.PathHelperFixCalls, r.PathHelperFixOCalls, r.EmptyXmlFixed));
                         RefreshStatus();
                         SetPatchButtonsEnabled(true);
-                        MessageBox.Show("补丁执行成功！", "NCRE 工具箱", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("操作执行成功！", "NCRE 工具箱", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     });
                 }
                 catch (Exception ex)
@@ -419,7 +445,7 @@ namespace NcreToolbox
                     {
                         AppendPatchLog("[ERR] " + ex.Message);
                         SetPatchButtonsEnabled(true);
-                        MessageBox.Show("补丁失败: " + ex.Message, "错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show("执行失败: " + ex.Message, "错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     });
                 }
             });
@@ -472,7 +498,7 @@ namespace NcreToolbox
 
             _txtFillLog.Clear();
             _btnFill.Enabled = false;
-            AppendFillLog("正在生成第 " + examNo + " 套真实答案...");
+            AppendFillLog("正在提取第 " + examNo + " 套标准参考样本...");
 
             Task.Run(() =>
             {
@@ -547,7 +573,7 @@ namespace NcreToolbox
             if (_lvChoice.SelectedItems.Count == 0) return;
             var c = _lvChoice.SelectedItems[0].Tag as ChoiceItem;
             if (c == null) return;
-            _txtChoiceDetail.Text = string.Format("第 {0} 题 | 答案：{1}\r\n{2}\r\n{3}", c.No, c.Answer, c.Title, c.Desc);
+            _txtChoiceDetail.Text = string.Format("第 {0} 题 | 参考选项：{1}\r\n{2}\r\n{3}", c.No, c.Answer, c.Title, c.Desc);
         }
 
         private void CopySelectedChoice()

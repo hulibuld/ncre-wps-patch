@@ -9,7 +9,7 @@
 | 目录 / 文件 | 说明 |
 |---|---|
 | `tools/NcreToolbox/` | **v2.2 轻量化本地维护工具箱源码**（单文件 WinForms + CLI，内置纯 C# MS-NRBF 解析器、基本操作脚本执行器与 IL 补丁引擎） |
-| `tools/NcrePatch2.cs` | 早期精简命令行 IL 改写脚本（约 120 行） |
+| `tools/NcrePatch2.cs` | 早期精简命令行 IL 改写脚本（约 120 行，已由 `NcreToolbox` 取代，仅作历史参考） |
 | `一级WPS/` | 预置修复后的完整程序目录（含题库、评分点与本地记录文件） |
 | `原版/一级WPS/` | 未经改动的原始程序目录，用于版本对照与回滚 |
 | `Md.zip` | 归档的技术调研、变更日志与验证文档压缩包（含原 `方案/`、`CHANGELOG` 与 `原版/说明.md`） |
@@ -17,18 +17,30 @@
 
 ## 推荐方式：轻量化工具箱（NcreToolbox v2.2）
 
-若目标电脑或机房已安装原版模拟练习软件，无需重新分发完整程序包，直接编译或运行 `tools/NcreToolbox/` 对应的单文件工具（约 1.2 MB，详见 [`tools/NcreToolbox/README.md`](tools/NcreToolbox/README.md)）：
+若目标电脑或机房已安装原版模拟练习软件，无需重新分发完整程序包，直接从 Releases 下载或自行编译 `tools/NcreToolbox/` 对应的单文件工具（约 1.2 MB，详见 [`tools/NcreToolbox/README.md`](tools/NcreToolbox/README.md)）：
 
 - **环境兼容性修复（推荐）**：自动定位本机 `一级WPS` 目录，校验原版文件 MD5 后自动留存 `NCREOneProject.原版备份.exe`。支持「仅基础修复」模式，保留原版真实判分逻辑，仅修复共享路径启动异常与空记录 XML 文件，并支持随时一键还原。
 - **评分链路回归测试模式**：提供可选的离线 UI/评分链路验证补丁，用于测试得分汇总与专项练习结果页状态机渲染。
-- **参考答案提取与学习对照**：直接读取本机 `Resour\*Ans` 压缩包与 `XmlScorePoint\Exam*\ABase1.xml`，将标准参考样本还原到本地练习目录供对照核查（不触发自动交卷），方便定位具体操作步骤的差异。
+- **参考答案提取与学习对照**：直接读取本机 `Resour\*Ans` 压缩包与 `XmlScorePoint\Exam*\ABase1.xml`，按安装盘符优先探测 `ncre_kswjj` 练习目录并将标准参考样本还原到本地供对照核查（不触发自动交卷），方便定位具体操作步骤的差异。
 - **选择题库本地检索**：解析本机 `UserData\ChooseFile\MS*.xml`，支持按题号与题干关键词快速检索解析与标准选项。
+
+### 机房命令行快速下载与校验（PowerShell）
+
+机房网络直连 GitHub 较慢时，可在 PowerShell 中替换前缀 `$Mirror`（留空则直连 GitHub）一键下载、校验 SHA-256 并解压：
+
+```powershell
+$Mirror = ""  # 如需加速可填自备镜像前缀，如 "https://mirror.example.com/"
+$Url = "${Mirror}https://github.com/hulibuld/ncre-wps-patch/releases/download/v2.2.0/NcreToolbox_v2.2_win.zip"
+Invoke-WebRequest -Uri $Url -OutFile "NcreToolbox.zip"
+Get-FileHash "NcreToolbox.zip" -Algorithm SHA256
+Expand-Archive -Path "NcreToolbox.zip" -DestinationPath ".\NcreToolbox" -Force
+```
 
 ## 完整目录部署说明
 
 若本地尚未安装原版软件，可将 `一级WPS` 目录完整复制至本地磁盘（推荐 `C:\一级WPS`），双击 `NCREOneProject.exe` 运行。
 
-- 建议置于本地固定磁盘而非网络共享目录，因程序默认在 `C:\ncre_kswjj\` 下创建练习工作区并写入临时文件；若确需从 UNC 共享路径启动，修复后的 `PathHelper` 会自动回落至 `C:` 盘（需当前账户对 `C:\` 具备写入权限）。
+- 建议置于本地固定磁盘而非网络共享目录，因程序默认在对应盘符下的 `\ncre_kswjj\` 创建练习工作区并写入临时文件；若确需从 UNC 共享路径启动，修复后的 `PathHelper` 会自动回落至 `C:` 盘（需当前账户对 `C:\` 具备写入权限）。
 - 全程离线运行，无外部网络依赖。
 
 ## 核心技术解析与改动说明
